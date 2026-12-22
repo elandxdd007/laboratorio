@@ -1,0 +1,28 @@
+# Entornos y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Modelos, videos y salidas pesadas
+modelos/
+models/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+reportes/
+build/
+dist/
+*.zip
+
+# Copias de seguridad y descartes
+*.bak-*
+_to_delete/
+
+# Secretos (por las dudas)
+.env
+*.key
+*.pem
