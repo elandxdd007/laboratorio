@@ -1,7 +1,10 @@
 # Hoja de ruta del Laboratorio
 
-**Regla: un proyecto pequeño por día.** Todos los días a las 6 de la tarde (hora de Texas) una tarea
-programada arma una herramienta chica y completa en una sola sesión: código, prueba, README y subida a GitHub.
+**Lunes a viernes: un proyecto pequeño por día.** A las 6 de la tarde (hora de Texas) una tarea programada arma
+una herramienta chica y completa en una sola sesión: código, prueba, README y subida a GitHub.
+
+**Sábado y domingo: un proyecto grande.** Un programa que lleve los dos días, o una investigación tipo tesis.
+El sábado se planifica y se arma la primera mitad; el domingo se termina, se prueba y se publica.
 
 ## Hechos
 
@@ -30,6 +33,17 @@ programada arma una herramienta chica y completa en una sola sesión: código, p
 10. Tiempo de lectura de guiones: calcula cuánto dura un guion leído en voz alta (Python)
 
 Si se terminan, se agregan ideas nuevas del mismo tipo: útiles para creadores o para la PC, que entren en una sesión.
+
+## Banco de proyectos de fin de semana (se toma el primero que no esté hecho)
+
+1. Subtítulos IA v1: terminar la herramienta de subtítulos (ver subtitulos-ia/PLAN.md), con transcripción real probada y subtítulos pegados al video
+2. Investigación: "Whisper en español en una PC común": precisión y velocidad de cada modelo medidas en esta PC, con conclusiones y gráficos
+3. Investigación: "IA local con una placa de video de 6 GB": qué modelos de texto, voz e imagen corren, cuánto tardan y para qué sirven, con pruebas propias
+4. Panel de salud de la PC en el navegador: una página local que muestra disco, memoria, temperaturas y procesos, actualizada sola
+5. Gestor de gastos personal sin internet: cargar gastos, categorías y un resumen mensual con gráfico, guardado en un archivo local
+6. Editor rápido para creadores, parte 1: una sola ventana que encadena las herramientas de video ya hechas
+
+Las investigaciones van en Markdown con fuentes enlazadas y mediciones propias reproducibles; nada inventado.
 
 ## Reglas para todo lo que se sube (el repositorio es público)
 
