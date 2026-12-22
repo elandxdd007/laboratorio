@@ -26,3 +26,8 @@ _to_delete/
 .env
 *.key
 *.pem
+
+# Herramientas descargadas (ffmpeg, etc.)
+herramientas/
+*.exe
+*.dll
