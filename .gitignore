@@ -31,3 +31,6 @@ _to_delete/
 herramientas/
 *.exe
 *.dll
+
+# Carpetas temporales de pruebas
+_prueba_*/
