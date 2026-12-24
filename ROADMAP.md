@@ -11,8 +11,6 @@ El sábado se planifica y se arma la primera mitad; el domingo se termina, se pr
 | Fecha | Proyecto | Qué hace |
 |---|---|---|
 | 2026-12-13 | [Kit PC](kit-pc-ia/) | 6 scripts de PowerShell para liberar disco, no suspender y chequear la salud de la PC |
-| 2026-12-22 | [Cortador de silencios](cortador-silencios/) | Saca las pausas de un video o audio con FFmpeg y guarda una copia nueva (con modo solo-analizar) |
-| 2026-12-23 | [Vertical 9:16](vertical-9-16/) | Pasa un video horizontal a vertical 1080x1920 con fondo desenfocado, franjas negras o recorte (FFmpeg) |
 
 ## En pausa
 
@@ -23,8 +21,8 @@ El sábado se planifica y se arma la primera mitad; el domingo se termina, se pr
 
 ## Banco de ideas (se toma la primera que no esté hecha)
 
-1. ~~Cortador de silencios: saca las pausas de un video (auto-editor, Unlicense, o FFmpeg)~~ — hecho el 2026-12-22
-2. ~~Vertical 9:16: pasa un video horizontal a vertical con fondo desenfocado (FFmpeg)~~ — hecho el 2026-12-23
+1. Cortador de silencios: saca las pausas de un video (auto-editor, Unlicense, o FFmpeg)
+2. Vertical 9:16: pasa un video horizontal a vertical con fondo desenfocado (FFmpeg)
 3. Compresor para redes: achica un video para WhatsApp, Discord o Instagram (FFmpeg)
 4. Extractor de audio: saca el audio de uno o muchos videos a MP3 (FFmpeg)
 5. Renombrador por fecha: renombra fotos y videos con la fecha en que se tomaron (Python)
@@ -38,12 +36,13 @@ Si se terminan, se agregan ideas nuevas del mismo tipo: útiles para creadores o
 
 ## Banco de proyectos de fin de semana (se toma el primero que no esté hecho)
 
-1. Subtítulos IA v1: terminar la herramienta de subtítulos (ver subtitulos-ia/PLAN.md), con transcripción real probada y subtítulos pegados al video
-2. Investigación: "Whisper en español en una PC común": precisión y velocidad de cada modelo medidas en esta PC, con conclusiones y gráficos
-3. Investigación: "IA local con una placa de video de 6 GB": qué modelos de texto, voz e imagen corren, cuánto tardan y para qué sirven, con pruebas propias
-4. Panel de salud de la PC en el navegador: una página local que muestra disco, memoria, temperaturas y procesos, actualizada sola
-5. Gestor de gastos personal sin internet: cargar gastos, categorías y un resumen mensual con gráfico, guardado en un archivo local
-6. Editor rápido para creadores, parte 1: una sola ventana que encadena las herramientas de video ya hechas
+1. Mini-SEAL (prioridad): réplica a escala chica de "Self-Adapting Language Models" del MIT en la RTX 4050, en inglés (ver mini-seal/PLAN.md)
+2. Subtítulos IA v1: terminar la herramienta de subtítulos (ver subtitulos-ia/PLAN.md), con transcripción real probada y subtítulos pegados al video
+3. Investigación: "Whisper en español en una PC común": precisión y velocidad de cada modelo medidas en esta PC, con conclusiones y gráficos
+4. Investigación: "IA local con una placa de video de 6 GB": qué modelos de texto, voz e imagen corren, cuánto tardan y para qué sirven, con pruebas propias
+5. Panel de salud de la PC en el navegador: una página local que muestra disco, memoria, temperaturas y procesos, actualizada sola
+6. Gestor de gastos personal sin internet: cargar gastos, categorías y un resumen mensual con gráfico, guardado en un archivo local
+7. Editor rápido para creadores, parte 1: una sola ventana que encadena las herramientas de video ya hechas
 
 Las investigaciones van en Markdown con fuentes enlazadas y mediciones propias reproducibles; nada inventado.
 
