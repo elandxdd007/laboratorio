@@ -8,7 +8,7 @@ Todo en español, pensado para Windows.
 | [Kit PC](kit-pc-ia/) | 6 scripts de PowerShell: diagnóstico de disco, limpieza de cachés, mover carpetas verificando la copia, que la PC no se suspenda, OneDrive solo en la nube y chequeo de salud | v1 lista |
 | [Subtítulos IA](subtitulos-ia/) | Le pasás un video y te devuelve subtítulos en español estilo Shorts/TikTok/Reels | En desarrollo |
 | [Cortador de silencios](cortador-silencios/) | Saca las pausas de un video o audio y guarda una copia nueva, sin tocar el original | v1 lista |
-| Vertical 9:16 | Convierte un video horizontal en vertical con fondo desenfocado | Próximo |
+| [Vertical 9:16](vertical-9-16/) | Convierte un video horizontal en vertical 9:16 para Shorts/Reels/TikTok, con fondo desenfocado, franjas negras o recorte, sin tocar el original | v1 lista |
 | Compresor para redes | Achica un video para WhatsApp, Discord o Instagram sin que se vea mal | Próximo |
 | **Editor rápido para creadores** | Una sola app que une los anteriores: cortar silencios → vertical → subtítulos → comprimir | El proyecto grande |
 
