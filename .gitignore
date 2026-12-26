@@ -37,3 +37,4 @@ _prueba_*/
 
 # Registros
 *.log
+_logs/
