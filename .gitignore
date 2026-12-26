@@ -34,3 +34,6 @@ herramientas/
 
 # Carpetas temporales de pruebas
 _prueba_*/
+
+# Registros
+*.log

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de salud de la PC</title>
+<style>
+  :root {
+    --fondo: #0d1117; --tarjeta: #161b22; --borde: #262d36; --texto: #e6edf3; --suave: #8b949e;
+    --ok: #3fb950; --atencion: #d29922; --critico: #f85149; --acento: #58a6ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto);
+         font: 15px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;
+           padding: 20px 24px 8px; }
+  h1 { margin: 0; font-size: 22px; font-weight: 600; }
+  .sub { color: var(--suave); font-size: 13px; }
+  #avisos { padding: 0 24px; display: flex; flex-direction: column; gap: 8px; }
+  .aviso { padding: 10px 14px; border-radius: 8px; border: 1px solid; font-weight: 500; }
+  .aviso.atencion { border-color: var(--atencion); background: rgba(210,153,34,.1); }
+  .aviso.critico { border-color: var(--critico); background: rgba(248,81,73,.12); }
+  main { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; padding: 14px 24px 28px; }
+  .tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 16px; min-width: 0; }
+  .tarjeta h2 { margin: 0 0 10px; font-size: 13px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; }
+  .grande { font-size: 34px; font-weight: 600; font-variant-numeric: tabular-nums; }
+  .fila { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; }
+  .fila + .fila { margin-top: 4px; }
+  .fila span:first-child { color: var(--suave); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .barra { height: 8px; background: #21262d; border-radius: 4px; overflow: hidden; margin: 8px 0 4px; }
+  .barra i { display: block; height: 100%; background: var(--ok); border-radius: 4px; transition: width .4s; }
+  .barra i.atencion { background: var(--atencion); } .barra i.critico { background: var(--critico); }
+  svg.linea { width: 100%; height: 48px; margin-top: 8px; display: block; }
+  svg.linea polyline { fill: none; stroke: var(--acento); stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .disco + .disco { margin-top: 12px; }
+  .ancha { grid-column: span 2; }
+  @media (max-width: 640px) { .ancha { grid-column: auto; } header, main, #avisos { padding-left: 16px; padding-right: 16px; } }
+  #error { display: none; margin: 0 24px; color: var(--critico); }
+  footer { color: var(--suave); font-size: 12px; padding: 0 24px 24px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Panel de salud de la PC</h1>
+  <div class="sub" id="estado">Conectando…</div>
+</header>
+<div id="error">No se pudo leer el estado. ¿Sigue abierta la ventana del panel?</div>
+<div id="avisos"></div>
+<main>
+  <section class="tarjeta"><h2>Procesador</h2>
+    <div class="grande" id="cpu">–</div>
+    <div class="barra"><i id="cpu-barra"></i></div>
+    <div class="fila"><span>Núcleos</span><span id="cpu-nucleos">–</span></div>
+    <div class="fila"><span>Frecuencia</span><span id="cpu-mhz">–</span></div>
+    <svg class="linea" id="cpu-hist" viewBox="0 0 120 100" preserveAspectRatio="none"><polyline/></svg>
+  </section>
+  <section class="tarjeta"><h2>Memoria RAM</h2>
+    <div class="grande" id="ram">–</div>
+    <div class="barra"><i id="ram-barra"></i></div>
+    <div class="fila"><span>En uso</span><span id="ram-usada">–</span></div>
+    <div class="fila"><span>Disponible</span><span id="ram-libre">–</span></div>
+    <svg class="linea" id="ram-hist" viewBox="0 0 120 100" preserveAspectRatio="none"><polyline/></svg>
+  </section>
+  <section class="tarjeta" id="tarjeta-gpu"><h2>Placa de video</h2>
+    <div class="grande" id="gpu-temp">–</div>
+    <div class="fila"><span id="gpu-nombre">Sin placa NVIDIA detectada</span><span></span></div>
+    <div class="fila"><span>Uso</span><span id="gpu-uso">–</span></div>
+    <div class="fila"><span>Memoria de video</span><span id="gpu-vram">–</span></div>
+    <div class="fila"><span>Consumo</span><span id="gpu-w">–</span></div>
+    <svg class="linea" id="gpu-hist" viewBox="0 0 120 100" preserveAspectRatio="none"><polyline/></svg>
+  </section>
+  <section class="tarjeta"><h2>Red y disco ahora</h2>
+    <div class="fila"><span>Bajada</span><span id="red-bajada">–</span></div>
+    <div class="fila"><span>Subida</span><span id="red-subida">–</span></div>
+    <div class="fila"><span>Lectura de disco</span><span id="disco-lee">–</span></div>
+    <div class="fila"><span>Escritura de disco</span><span id="disco-escribe">–</span></div>
+    <svg class="linea" id="red-hist" viewBox="0 0 120 100" preserveAspectRatio="none"><polyline/></svg>
+  </section>
+  <section class="tarjeta"><h2>Discos</h2><div id="discos"></div></section>
+  <section class="tarjeta"><h2>Lo que más memoria usa</h2><div id="procesos"></div></section>
+  <section class="tarjeta"><h2>Sistema</h2>
+    <div class="fila"><span>Encendida hace</span><span id="encendida">–</span></div>
+    <div class="fila"><span>Batería</span><span id="bateria">–</span></div>
+    <div class="fila"><span>Archivo de paginación</span><span id="swap">–</span></div>
+  </section>
+</main>
+<footer>Se actualiza cada 2 segundos. Solo lee datos: no cambia nada de la PC. Los gráficos muestran los últimos 2 minutos.</footer>
+
+<script>
+const HISTORIA = 60;
+const hist = { cpu: [], ram: [], gpu: [], red: [] };
+const $ = (id) => document.getElementById(id);
+
+function bytes(n) {
+  if (n == null) return "–";
+  const u = ["B", "KB", "MB", "GB", "TB"]; let i = 0;
+  while (Math.abs(n) >= 1024 && i < u.length - 1) { n /= 1024; i++; }
+  return (i === 0 ? n.toFixed(0) : n.toFixed(1)).replace(".", ",") + " " + u[i];
+}
+function duracion(s) {
+  const d = Math.floor(s / 86400), h = Math.floor(s % 86400 / 3600), m = Math.floor(s % 3600 / 60);
+  return (d ? d + " d " : "") + (d || h ? h + " h " : "") + m + " min";
+}
+function barra(id, pct, nivel) { const b = $(id); b.style.width = Math.min(100, pct) + "%"; b.className = nivel || ""; }
+function empujar(lista, v) { lista.push(v); if (lista.length > HISTORIA) lista.shift(); }
+function dibujar(id, lista, max) {
+  const tope = max || Math.max(1, ...lista);
+  const pts = lista.map((v, i) => `${(i * 120 / (HISTORIA - 1)).toFixed(1)},${(100 - (v / tope) * 96).toFixed(1)}`).join(" ");
+  $(id).querySelector("polyline").setAttribute("points", pts);
+}
+function fila(etiqueta, valor) {
+  const f = document.createElement("div"); f.className = "fila";
+  const a = document.createElement("span"); a.textContent = etiqueta;
+  const b = document.createElement("span"); b.textContent = valor;
+  f.append(a, b); return f;
+}
+
+function pintar(d) {
+  $("cpu").textContent = d.cpu.pct.toFixed(0) + "%";
+  barra("cpu-barra", d.cpu.pct, d.cpu.nivel);
+  $("cpu-nucleos").textContent = d.cpu.nucleos;
+  $("cpu-mhz").textContent = d.cpu.mhz ? d.cpu.mhz + " MHz" : "–";
+  empujar(hist.cpu, d.cpu.pct); dibujar("cpu-hist", hist.cpu, 100);
+
+  $("ram").textContent = d.ram.pct.toFixed(0) + "%";
+  barra("ram-barra", d.ram.pct, d.ram.nivel);
+  $("ram-usada").textContent = bytes(d.ram.usada) + " de " + bytes(d.ram.total);
+  $("ram-libre").textContent = bytes(d.ram.disponible);
+  empujar(hist.ram, d.ram.pct); dibujar("ram-hist", hist.ram, 100);
+
+  const g = d.gpus[0];
+  if (g) {
+    $("gpu-temp").textContent = g.temp_c != null ? g.temp_c.toFixed(0) + " °C" : "–";
+    $("gpu-nombre").textContent = g.nombre;
+    $("gpu-uso").textContent = g.uso_pct != null ? g.uso_pct.toFixed(0) + "%" : "–";
+    $("gpu-vram").textContent = g.vram_usada_mb != null ? (g.vram_usada_mb / 1024).toFixed(1).replace(".", ",") + " de " + (g.vram_total_mb / 1024).toFixed(1).replace(".", ",") + " GB" : "–";
+    $("gpu-w").textContent = g.potencia_w != null ? g.potencia_w.toFixed(0) + " W" : "–";
+    empujar(hist.gpu, g.temp_c || 0); dibujar("gpu-hist", hist.gpu, 100);
+  }
+
+  const v = d.velocidades;
+  $("red-bajada").textContent = bytes(v.red_bajada_bps) + "/s";
+  $("red-subida").textContent = bytes(v.red_subida_bps) + "/s";
+  $("disco-lee").textContent = bytes(v.disco_lectura_bps) + "/s";
+  $("disco-escribe").textContent = bytes(v.disco_escritura_bps) + "/s";
+  empujar(hist.red, v.red_bajada_bps + v.red_subida_bps); dibujar("red-hist", hist.red);
+
+  const cont = $("discos"); cont.replaceChildren();
+  for (const k of d.discos) {
+    const box = document.createElement("div"); box.className = "disco";
+    box.append(fila(k.unidad, k.pct.toFixed(0) + "%"));
+    const b = document.createElement("div"); b.className = "barra";
+    const i = document.createElement("i"); i.style.width = k.pct + "%"; i.className = k.nivel;
+    b.append(i); box.append(b, fila("Libre", bytes(k.libre) + " de " + bytes(k.total)));
+    cont.append(box);
+  }
+
+  const pr = $("procesos"); pr.replaceChildren();
+  for (const p of d.procesos) pr.append(fila(p.nombre, bytes(p.ram)));
+
+  $("encendida").textContent = duracion(d.encendida_seg);
+  $("bateria").textContent = d.bateria ? d.bateria.pct.toFixed(0) + "%" + (d.bateria.enchufada ? " · enchufada" : " · con batería") : "Sin batería";
+  $("swap").textContent = bytes(d.swap.usada) + " de " + bytes(d.swap.total);
+
+  const av = $("avisos"); av.replaceChildren();
+  for (const a of d.avisos) {
+    const div = document.createElement("div"); div.className = "aviso " + a.nivel;
+    div.textContent = (a.nivel === "critico" ? "⛔ " : "⚠️ ") + a.texto; av.append(div);
+  }
+  $("estado").textContent = "Actualizado " + new Date().toLocaleTimeString("es");
+}
+
+async function actualizar() {
+  try {
+    const r = await fetch("/api/estado", { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    pintar(await r.json());
+    $("error").style.display = "none";
+  } catch (e) {
+    $("error").style.display = "block";
+  }
+}
+actualizar();
+setInterval(actualizar, 2000);
+</script>
+</body>
+</html>
