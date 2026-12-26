@@ -13,6 +13,7 @@ El sábado se planifica y se arma la primera mitad; el domingo se termina, se pr
 | 2026-12-13 | [Kit PC](kit-pc-ia/) | 6 scripts de PowerShell para liberar disco, no suspender y chequear la salud de la PC |
 | 2026-12-22 | [Cortador de silencios](cortador-silencios/) | Saca las pausas de un video o audio con FFmpeg y guarda una copia nueva (con modo solo-analizar) |
 | 2026-12-23 | [Vertical 9:16](vertical-9-16/) | Pasa un video horizontal a vertical 1080x1920 con fondo desenfocado, franjas negras o recorte (FFmpeg) |
+| 2026-12-25 | [Compresor para redes](compresor-redes/) | Achica un video para WhatsApp, Discord o Instagram (o a los MB que pidas) en dos pasadas con FFmpeg, sin tocar el original |
 
 ## En curso (fin de semana)
 
@@ -31,7 +32,7 @@ El sábado se planifica y se arma la primera mitad; el domingo se termina, se pr
 
 1. ~~Cortador de silencios: saca las pausas de un video (auto-editor, Unlicense, o FFmpeg)~~ — hecho el 2026-12-22
 2. ~~Vertical 9:16: pasa un video horizontal a vertical con fondo desenfocado (FFmpeg)~~ — hecho el 2026-12-23
-3. Compresor para redes: achica un video para WhatsApp, Discord o Instagram (FFmpeg)
+3. ~~Compresor para redes: achica un video para WhatsApp, Discord o Instagram (FFmpeg)~~ — hecho el 2026-12-25
 4. Extractor de audio: saca el audio de uno o muchos videos a MP3 (FFmpeg)
 5. Renombrador por fecha: renombra fotos y videos con la fecha en que se tomaron (Python)
 6. Buscador de duplicados: encuentra archivos repetidos por contenido y los lista, sin borrar (Python)

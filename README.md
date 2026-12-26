@@ -9,7 +9,8 @@ Todo en español, pensado para Windows.
 | [Subtítulos IA](subtitulos-ia/) | Le pasás un video y te devuelve subtítulos en español estilo Shorts/TikTok/Reels | En desarrollo |
 | [Cortador de silencios](cortador-silencios/) | Saca las pausas de un video o audio y guarda una copia nueva, sin tocar el original | v1 lista |
 | [Vertical 9:16](vertical-9-16/) | Convierte un video horizontal en vertical 9:16 para Shorts/Reels/TikTok, con fondo desenfocado, franjas negras o recorte, sin tocar el original | v1 lista |
-| Compresor para redes | Achica un video para WhatsApp, Discord o Instagram sin que se vea mal | Próximo |
+| [Compresor para redes](compresor-redes/) | Achica un video para WhatsApp, Discord o Instagram (o a los MB que pidas) sin que se vea mal y sin tocar el original | v1 lista |
+| Extractor de audio | Saca el audio de uno o muchos videos a MP3 | Próximo |
 | **Editor rápido para creadores** | Una sola app que une los anteriores: cortar silencios → vertical → subtítulos → comprimir | El proyecto grande |
 
 La hoja de ruta completa está en [ROADMAP.md](ROADMAP.md).
