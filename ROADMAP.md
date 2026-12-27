@@ -46,7 +46,7 @@ Si se terminan, se agregan ideas nuevas del mismo tipo: útiles para creadores o
 
 ## Banco de proyectos de fin de semana (se toma el primero que no esté hecho)
 
-1. Mini-SEAL (prioridad): réplica a escala chica de "Self-Adapting Language Models" del MIT en la RTX 4050, en inglés (ver mini-seal/PLAN.md)
+1. Mini-SEAL (prioridad): réplica a escala chica de "Self-Adapting Language Models" del MIT en la RTX 4050, en inglés (ver mini-seal/PLAN.md) — en curso desde 2026-12-26
 2. Subtítulos IA v1: terminar la herramienta de subtítulos (ver subtitulos-ia/PLAN.md), con transcripción real probada y subtítulos pegados al video
 3. Investigación: "Whisper en español en una PC común": precisión y velocidad de cada modelo medidas en esta PC, con conclusiones y gráficos
 4. Investigación: "IA local con una placa de video de 6 GB": qué modelos de texto, voz e imagen corren, cuánto tardan y para qué sirven, con pruebas propias

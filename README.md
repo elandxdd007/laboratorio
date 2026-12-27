@@ -11,6 +11,7 @@ Todo en español, pensado para Windows.
 | [Vertical 9:16](vertical-9-16/) | Convierte un video horizontal en vertical 9:16 para Shorts/Reels/TikTok, con fondo desenfocado, franjas negras o recorte, sin tocar el original | v1 lista |
 | [Compresor para redes](compresor-redes/) | Achica un video para WhatsApp, Discord o Instagram (o a los MB que pidas) sin que se vea mal y sin tocar el original | v1 lista |
 | Extractor de audio | Saca el audio de uno o muchos videos a MP3 | Próximo |
+| [Mini-SEAL](mini-seal/) | Réplica chica de "Self-Adapting Language Models" (MIT): un modelo de IA escribe sus propios datos de estudio y se reentrena con ellos. Investigación en inglés | En curso (finde) |
 | **Editor rápido para creadores** | Una sola app que une los anteriores: cortar silencios → vertical → subtítulos → comprimir | El proyecto grande |
 
 La hoja de ruta completa está en [ROADMAP.md](ROADMAP.md).

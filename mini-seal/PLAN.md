@@ -55,3 +55,28 @@ Written in English so it can be shared as-is.
 ## Daily log
 
 - 2026-12-23: plan written. Not started.
+- 2026-12-26 (Saturday, session 1):
+  - venv with Python 3.14.6, torch 2.16.0, transformers 5.27.1, peft 0.22.0, datasets 5.2.0 (all from PyPI).
+    **No GPU:** the PyPI torch wheel for Windows is CPU-only (`2.16.0+cpu`); the CUDA build is only on
+    download.pytorch.org, which is outside this lab's "PyPI only" rule. Everything today ran on CPU (fast enough
+    for 0.5B: ~6 s per passage for A/D, ~15-20 s for B, ~35-90 s for C).
+  - Code: `mini_seal/` (metrics, data selection, self-edit prompt/parsing, model + LoRA), `run_experiment.py`,
+    `run_batch.ps1`, `make_report.py`; 13 unit tests pass (`python -m unittest`).
+  - Selection: 40 SQuAD v1.1 validation passages with >= 4 questions, seed 42, up to 5 questions each = 189 questions.
+  - Full runs: A (closed-book) EM 0.026 / contains 0.053 / F1 0.119; D (passage in context) EM 0.534 / contains 0.651 / F1 0.652.
+  - Smoke runs, first 5 passages (25 questions), LoRA r=16, alpha=32, lr 1e-3, 5 epochs, batch 1:
+    | Run | EM | Contains | F1 |
+    |---|---|---|---|
+    | A on the same 5 passages | 0.000 | 0.000 | 0.026 |
+    | B, no grad clipping | 0.080 | 0.200 | 0.231 |
+    | B, grad clipping 1.0 | 0.040 | 0.120 | 0.168 |
+    | C, no grad clipping | 0.080 | 0.200 | 0.175 |
+    | C, grad clipping 1.0 | 0.000 | 0.040 | 0.037 |
+    | D on the same 5 passages | 0.440 | 0.520 | 0.566 |
+  - Observations (5 passages only, not conclusions): the 0.5B model often copies the passage instead of writing
+    implications, and some generated implications are wrong (e.g. invents who scored). Without clipping one passage
+    diverged (loss 6.3 -> 12.2); with clipping training is too slow to memorize in 5 epochs.
+    The base model is restored exactly after every LoRA run (fixed-sentence loss check, all True).
+  - Next (Sunday): pick ONE training setting for both B and C (try 10 epochs with clipping 1.0 on the 5 smoke
+    passages; else no clipping), say it was chosen on those 5 passages, run B and C on all 40, `make_report.py`,
+    final README. 1.5B model and condition E only if time allows (CPU is ~3x slower for 1.5B).

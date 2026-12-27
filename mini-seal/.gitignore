@@ -1,0 +1,4 @@
+# Hugging Face cache (models + SQuAD download), logs, venv: never uploaded
+_cache/
+_logs/
+.venv/
