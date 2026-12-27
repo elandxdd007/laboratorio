@@ -15,12 +15,12 @@ El sábado se planifica y se arma la primera mitad; el domingo se termina, se pr
 | 2026-12-23 | [Vertical 9:16](vertical-9-16/) | Pasa un video horizontal a vertical 1080x1920 con fondo desenfocado, franjas negras o recorte (FFmpeg) |
 | 2026-12-26 | [Panel de salud de la PC](panel-salud/) | Página local que muestra en vivo CPU, RAM, placa NVIDIA, discos, red, procesos y avisos (Python + psutil) |
 | 2026-12-25 | [Compresor para redes](compresor-redes/) | Achica un video para WhatsApp, Discord o Instagram (o a los MB que pidas) en dos pasadas con FFmpeg, sin tocar el original |
+| 2026-12-27 | [Mini-SEAL](https://github.com/elandxdd007/mini-seal) | Investigación: réplica chica de SEAL (Qwen2.5 0.5B y 1.5B, LoRA, 40 pasajes de SQuAD). Entrenar con el pasaje gana a los self-edits del propio modelo a estas escalas; verificado por GLaDOS (410 chequeos, re-corrida exacta) |
 
 ## En curso (fin de semana)
 
 | Desde | Proyecto | Estado |
 |---|---|---|
-| 2026-12-26 | [Mini-SEAL](mini-seal/) | Sábado: código, pruebas y primeras corridas en CPU. Domingo: corridas completas, reporte con gráfico y README final |
 
 ## En pausa
 
@@ -46,7 +46,7 @@ Si se terminan, se agregan ideas nuevas del mismo tipo: útiles para creadores o
 
 ## Banco de proyectos de fin de semana (se toma el primero que no esté hecho)
 
-1. Mini-SEAL (prioridad): réplica a escala chica de "Self-Adapting Language Models" del MIT en la RTX 4050, en inglés (ver mini-seal/PLAN.md) — en curso desde 2026-12-26
+1. ~~Mini-SEAL~~ (hecho el 2026-12-27): réplica a escala chica de "Self-Adapting Language Models" del MIT en la RTX 4050, en inglés (ver mini-seal/PLAN.md) — en curso desde 2026-12-26
 2. Subtítulos IA v1: terminar la herramienta de subtítulos (ver subtitulos-ia/PLAN.md), con transcripción real probada y subtítulos pegados al video
 3. Investigación: "Whisper en español en una PC común": precisión y velocidad de cada modelo medidas en esta PC, con conclusiones y gráficos
 4. Investigación: "IA local con una placa de video de 6 GB": qué modelos de texto, voz e imagen corren, cuánto tardan y para qué sirven, con pruebas propias

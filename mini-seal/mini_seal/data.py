@@ -6,6 +6,9 @@ seeded random subset so every run uses exactly the same passages.
 """
 import random
 
+# Exact Hugging Face Hub commit of rajpurkar/squad used for the published results.
+SQUAD_REVISION = "7b6d24c440a36b6815f21b70d25016731768db1f"
+
 
 def group_by_context(records):
     """records: iterable of dicts with id, title, context, question, answers{'text': [...]}.
@@ -52,5 +55,23 @@ def load_squad_passages(n=40, min_questions=4, max_questions=5, seed=42):
     """Download (or read from cache) SQuAD v1.1 validation and return the fixed selection."""
     from datasets import load_dataset  # imported here so the tests do not need the package
 
-    ds = load_dataset("rajpurkar/squad", split="validation")
+    ds = load_dataset("rajpurkar/squad", split="validation", revision=SQUAD_REVISION)  # nosec B615: pinned
     return select_passages(group_by_context(ds), n, min_questions, max_questions, seed)
+
+
+def select_disjoint_passages(passages, n, exclude_ids, min_questions=4, max_questions=5, seed=1234):
+    """Like select_passages, but never returns a passage whose id (first question id) is in exclude_ids.
+
+    Used to pick the training pool for condition E so it never overlaps the evaluation passages.
+    """
+    exclude_ids = set(exclude_ids)
+    pool = [p for p in passages if p["questions"] and p["questions"][0]["id"] not in exclude_ids]
+    return select_passages(pool, n, min_questions, max_questions, seed)
+
+
+def load_squad_train_pool(n, exclude_ids, min_questions=4, max_questions=5, seed=1234):
+    """Training passages for the ReST-EM round (condition E), disjoint from the evaluation passages."""
+    from datasets import load_dataset
+
+    ds = load_dataset("rajpurkar/squad", split="validation", revision=SQUAD_REVISION)  # nosec B615: pinned
+    return select_disjoint_passages(group_by_context(ds), n, exclude_ids, min_questions, max_questions, seed)

@@ -1,0 +1,17 @@
+# Exact versions used for the published results (Python 3.14.6, Windows 11, `pip freeze` of the project's .venv,
+# filtered to what the project uses). Install with:
+#   python -m pip install -r requirements.txt
+# torch 2.16.0+cu132 (CUDA 13.2 build) is only on the official PyTorch index, hence the extra index below; its
+# nvidia-* CUDA runtime packages come from there too. For a CPU-only machine, replace the torch line with
+# torch==2.16.0 and drop the --extra-index-url line (PyPI build; C and E will then give other numbers, see README).
+--extra-index-url https://download.pytorch.org/whl/cu132
+torch==2.16.0+cu132
+transformers==5.27.1
+peft==0.22.0
+datasets==5.2.0
+accelerate==1.16.0
+huggingface_hub==2.8.0
+tokenizers==0.23.3
+safetensors==0.8.0
+numpy==2.5.5
+matplotlib==3.11.2

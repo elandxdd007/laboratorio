@@ -39,7 +39,7 @@ Written in English so it can be shared as-is.
 1. Create the venv, install torch (CUDA), transformers, peft, datasets; check the GPU is used.
 2. Data loader + evaluation function + tests (tests/ with python -m unittest).
 3. Run A and D on all passages; save results to results/*.json.
-4. Implement B and C (LoRA train → evaluate → reset), run on 5 passages as a smoke test.
+4. Implement B and C (LoRA train -> evaluate -> reset), run on 5 passages as a smoke test.
 
 **Sunday**
 5. Run B and C on all passages; E only if time allows.
@@ -80,3 +80,31 @@ Written in English so it can be shared as-is.
   - Next (Sunday): pick ONE training setting for both B and C (try 10 epochs with clipping 1.0 on the 5 smoke
     passages; else no clipping), say it was chosen on those 5 passages, run B and C on all 40, `make_report.py`,
     final README. 1.5B model and condition E only if time allows (CPU is ~3x slower for 1.5B).
+- 2026-12-26/27 (session 2):
+  - Training setting chosen on the same 5 smoke passages (CPU): 10 epochs + clipping 1.0 helped B
+    (EM/contains/F1 0.160/0.240/0.231) but hurt C (0.000/0.160/0.053), so by mean F1 over B and C the winner is
+    **5 epochs, lr 1e-3, no clipping** (B 0.080/0.200/0.231, C 0.080/0.200/0.175). Now the default in
+    `run_experiment.py`. Stated in the README that it was tuned on 5 of the 40 evaluation passages.
+    All smoke runs are in `results/smoke/` (+ `summary.md`).
+  - GPU: download.pytorch.org has torch 2.16.0+cu132 for Python 3.14 on Windows, installed in `.venv` from that
+    index only (with its nvidia-* dependencies). Transformers 5 tried to fetch "hub kernels" (liger, needs triton)
+    when training on CUDA; disabled with `USE_HUB_KERNELS=NO` in the scripts. A and D re-run on GPU give the same
+    189 predictions as on CPU (CPU files kept in `results/cpu_session1/`).
+  - Full runs, Qwen2.5-0.5B-Instruct, 40 passages / 189 questions (EM / contains / F1):
+    A 0.026 / 0.053 / 0.119; B 0.116 / 0.317 / 0.274; C 0.058 / 0.122 / 0.107; D 0.534 / 0.651 / 0.652;
+    E 0.069 / 0.212 / 0.179.
+  - Condition E done (`rest_em.py`): one ReST-EM round on 24 passages disjoint from the 40, 3 self-edits each,
+    29/72 kept (reward = F1 gain > 0), writer fine-tuned on them (LoRA, merged), then E = C with the new writer's
+    self-edits on the original base model. E beats C (paired F1 +0.072 [+0.021, +0.121]) but stays below B.
+    The new writer copies more of the passage (8-gram overlap 0.492 vs 0.265; `analyze_selfedits.py`).
+  - Qwen2.5-1.5B-Instruct (bfloat16 to fit 6 GB), A-D: A 0.090 / 0.127 / 0.185; B 0.249 / 0.349 / 0.391;
+    C 0.132 / 0.217 / 0.242; D 0.651 / 0.852 / 0.835. E not run for 1.5B.
+  - `make_report.py`: tables with 95% passage-level bootstrap intervals, paired differences, bar chart.
+    New `analyze_selfedits.py`. 27 unit tests pass. README final (status, results, limitations, credits, license).
+  - Housekeeping: failed B/C logs (triton), a 2-passage GPU check and the first GPU A/D files (run with hub kernels
+    on) moved to `_to_delete/`. The session-1 CPU log `_logs/run_A.txt` was overwritten by the new A run (the
+    result JSON is kept); `_logs/cpu_session1_run_D.txt` keeps the CPU D log.
+  - GLaDOS round 2 (4 yellow items, no re-runs): `requirements.txt` with the exact .venv versions; Hub commits of
+    both Qwen models and SQuAD pinned in code (checked: same 40 passages, 189 questions and 24 ReST-EM passages);
+    README wording on the borderline 1.5B C-A interval, the CPU/GPU difference for C/E, the 1e-4 loss check and the
+    20-line cap; tool caches in `.gitignore`; `tests/test_model.py` (tiny random Qwen2, no download). 32 tests pass.

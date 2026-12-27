@@ -1,0 +1,2508 @@
+{
+ "condition": "A",
+ "config": {
+  "condition": "A",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_passages": 40,
+  "max_questions": 5,
+  "limit": 0,
+  "seed": 42,
+  "epochs": 5,
+  "lr": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "max_grad_norm": 1.0,
+  "device": "cpu"
+ },
+ "environment": {
+  "python": "3.14.6",
+  "torch": "2.16.0+cpu",
+  "cuda_available": false,
+  "gpu": null,
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "finished_utc": "2026-12-26T23:54:58+00:00",
+ "total_seconds": 140.2,
+ "summary": {
+  "n": 189,
+  "em": 0.026455026455026454,
+  "contains": 0.05291005291005291,
+  "f1": 0.11931524754161055
+ },
+ "passages": [
+  {
+   "passage_id": "572800b03acd2414000df1f1",
+   "title": "Doctor_Who",
+   "questions": [
+    {
+     "id": "572800b03acd2414000df1f1",
+     "question": "How many seasons did the original Doctor Who run?",
+     "answers": [
+      "26"
+     ],
+     "prediction": "4 seasons",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f2",
+     "question": "When was the last episode of the original series?",
+     "answers": [
+      "6 December 1989"
+     ],
+     "prediction": "2023",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f3",
+     "question": "How many episodes were in The Daleks' Master Plan?",
+     "answers": [
+      "12"
+     ],
+     "prediction": "10",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f4",
+     "question": "What is the name of a Time Lord that Doctor Who has fought?",
+     "answers": [
+      "The Master"
+     ],
+     "prediction": "The name of the Time Lord that Doctor Who has fought is the Daleks.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f5",
+     "question": "What was the focus of Season 20 of Doctor Who?",
+     "answers": [
+      "Black Guardian Trilogy"
+     ],
+     "prediction": "Time travel",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.3
+  },
+  {
+   "passage_id": "56e7560937bdd419002c3e8b",
+   "title": "Teacher",
+   "questions": [
+    {
+     "id": "56e7560937bdd419002c3e8b",
+     "question": "What type of approaches for primary school are available that are different than the norm?",
+     "answers": [
+      "alternative",
+      "platoon\" system"
+     ],
+     "prediction": "Art-based, experiential, and inquiry-based approaches are available.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8c",
+     "question": "What type of system takes students from one specialist to another for each subject?",
+     "answers": [
+      "platoon",
+      "platoon\" system"
+     ],
+     "prediction": "Assisted learning system",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    },
+    {
+     "id": "56e7560937bdd419002c3e8d",
+     "question": "In a platoon style teaching, what gives the children security?",
+     "answers": [
+      "staying with the same group of peers for all classes",
+      "by staying with the same group of peers for all classes"
+     ],
+     "prediction": "Structured curriculum and clear expectations",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8e",
+     "question": "The teacher's in a platoon style teaching are usually more _____?",
+     "answers": [
+      "knowledgeable"
+     ],
+     "prediction": "hands-on",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8f",
+     "question": "What country is this teaching subject discussing?",
+     "answers": [
+      "United States"
+     ],
+     "prediction": "Japan",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.3
+  },
+  {
+   "passage_id": "56beca913aeaaa14008c946d",
+   "title": "Super_Bowl_50",
+   "questions": [
+    {
+     "id": "56beca913aeaaa14008c946d",
+     "question": "On what yard line did Carolina begin with 4:51 left in the game?",
+     "answers": [
+      "24",
+      "their own 24"
+     ],
+     "prediction": "End zone",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946e",
+     "question": "Who fumbled the ball on 3rd-and-9?",
+     "answers": [
+      "Newton"
+     ],
+     "prediction": "The fumble occurred on 3rd-and-9.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946f",
+     "question": "What Panther defender was called for holding on third down?",
+     "answers": [
+      "Josh Norman",
+      "Norman"
+     ],
+     "prediction": "Derek Carr",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9470",
+     "question": "What player punched the ball in from the 2?",
+     "answers": [
+      "Anderson"
+     ],
+     "prediction": "The player who punched the ball from the 2 was Michael Jordan.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9471",
+     "question": "Who was the receiver on the successful 2-point conversion?",
+     "answers": [
+      "Bennie Fowler",
+      "Fowler"
+     ],
+     "prediction": "The receiver on the successful 2-point conversion was Mike Evans.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.9
+  },
+  {
+   "passage_id": "572963221d04691400779385",
+   "title": "Chloroplast",
+   "questions": [
+    {
+     "id": "572963221d04691400779385",
+     "question": "What is another word for cryptophytes?",
+     "answers": [
+      "cryptomonads"
+     ],
+     "prediction": "fungi",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779386",
+     "question": "What kind of chloroplasts do cryptophytes have?",
+     "answers": [
+      "red-algal derived chloroplast",
+      "red-algal",
+      "red-algal derived"
+     ],
+     "prediction": "Photophyta",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779387",
+     "question": "What part of cryptophyte chloroplasts is similar to chlorarachniophytes?",
+     "answers": [
+      "nucleomorph"
+     ],
+     "prediction": "Fusarium.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779388",
+     "question": "Where do cryptophyte chloroplasts store starch?",
+     "answers": [
+      "in granules found in the periplastid space",
+      "granules"
+     ],
+     "prediction": "Cell membrane",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779389",
+     "question": "How do cryptophyte chloroplasts arrange their pyrenoid and thylakoids?",
+     "answers": [
+      "stacks of two",
+      "in stacks of two"
+     ],
+     "prediction": "Cryptophytes arrange their pyrenoids and thylakoids in a specific pattern.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.15384615384615383
+    }
+   ],
+   "seconds": 3.8
+  },
+  {
+   "passage_id": "571ccd9b5efbb31900334df8",
+   "title": "Oxygen",
+   "questions": [
+    {
+     "id": "571ccd9b5efbb31900334df8",
+     "question": "What mechanism can be used to make oxygen?",
+     "answers": [
+      "zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen"
+     ],
+     "prediction": "Oxygen is produced through photosynthesis.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.09523809523809523
+    },
+    {
+     "id": "571ccd9b5efbb31900334df9",
+     "question": "What percentage of oxygen will a zeolite sieve produce?",
+     "answers": [
+      "90% to 93%"
+     ],
+     "prediction": "100%",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfa",
+     "question": "While producing oxygen, what gas does a zeolite sieve absorb?",
+     "answers": [
+      "nitrogen"
+     ],
+     "prediction": "Water",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfb",
+     "question": "What type of technology is the non organic separating of gases?",
+     "answers": [
+      "non-cryogenic"
+     ],
+     "prediction": "Gas chromatography",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfc",
+     "question": "How much is the sieve method of gas production used?",
+     "answers": [
+      "major method",
+      "increasingly"
+     ],
+     "prediction": "100 gallons",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.8
+  },
+  {
+   "passage_id": "571144d1a58dae1900cd6d6e",
+   "title": "Steam_engine",
+   "questions": [
+    {
+     "id": "571144d1a58dae1900cd6d6e",
+     "question": "What is the usual source of heat for boiling water in the steam engine?",
+     "answers": [
+      "burning combustible materials"
+     ],
+     "prediction": "Water from a boiler.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571144d1a58dae1900cd6d6f",
+     "question": "Aside from firebox, what is another name for the space in which combustible material is burned in the engine?",
+     "answers": [
+      "combustion chamber"
+     ],
+     "prediction": "Cylinder",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571144d1a58dae1900cd6d70",
+     "question": "Along with nuclear, geothermal and internal combustion engine waste heat, what sort of energy might supply the heat for a steam engine?",
+     "answers": [
+      "solar"
+     ],
+     "prediction": "Water as a coolant.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571144d1a58dae1900cd6d71",
+     "question": "What type of heating element is often used in toy steam engines?",
+     "answers": [
+      "electric",
+      "electric heating element"
+     ],
+     "prediction": "Steam engine heating element.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5714285714285715
+    }
+   ],
+   "seconds": 2.5
+  },
+  {
+   "passage_id": "57108073b654c5140001f927",
+   "title": "Huguenot",
+   "questions": [
+    {
+     "id": "57108073b654c5140001f927",
+     "question": "When did these rebellions take place?",
+     "answers": [
+      "between 1621 and 1629"
+     ],
+     "prediction": "1919-1920",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57108073b654c5140001f926",
+     "question": "Where did these uprisings take place?",
+     "answers": [
+      "southwestern France",
+      "mainly in southwestern France"
+     ],
+     "prediction": "In the cities of Egypt and Syria.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.2
+    },
+    {
+     "id": "57108073b654c5140001f928",
+     "question": "What King and former Huguenot looked out for the welfare of the group?",
+     "answers": [
+      "Henry IV"
+     ],
+     "prediction": "The King and former Huguenot looked out for the welfare of the group by providing support and resources.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57108073b654c5140001f929",
+     "question": "Which successor to Henry resumed persecution of the Huguenots?",
+     "answers": [
+      "Louis XIII"
+     ],
+     "prediction": "Louis XIV",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "57108073b654c5140001f925",
+     "question": "What were the civil wars caused by the Huguenots called?",
+     "answers": [
+      "Huguenot rebellions",
+      "the Huguenot rebellions"
+     ],
+     "prediction": "The civil wars were called the Protestant Wars.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 5.3
+  },
+  {
+   "passage_id": "56f80604a6d7ea1400e17387",
+   "title": "Martin_Luther",
+   "questions": [
+    {
+     "id": "56f80604a6d7ea1400e17387",
+     "question": "What story has little foundation in truth?",
+     "answers": [
+      "the posting on the door",
+      "posting on the door"
+     ],
+     "prediction": "The Little Prince",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56f80604a6d7ea1400e17388",
+     "question": "What story of little truth is a pillar of history?",
+     "answers": [
+      "posting on the door",
+      "story of the posting on the door"
+     ],
+     "prediction": "The story of Little Truth is a pillar of history.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3076923076923077
+    },
+    {
+     "id": "56f80604a6d7ea1400e17389",
+     "question": "On whose comments is the posting on the door based?",
+     "answers": [
+      "Philipp Melanchthon"
+     ],
+     "prediction": "The posting is on the door of the owner.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56f80604a6d7ea1400e1738a",
+     "question": "Where was Melanchthon at the time?",
+     "answers": [
+      "not in Wittenberg"
+     ],
+     "prediction": "In the 14th century, Melanchthon was a student at the University of Tübingen.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.15384615384615383
+    },
+    {
+     "id": "56f80604a6d7ea1400e1738b",
+     "question": "What do scholars agree on about the posting on the door story?",
+     "answers": [
+      "little foundation in truth",
+      "has little foundation in truth",
+      "settled as one of the pillars of history"
+     ],
+     "prediction": "Scholars generally agree that the posting on the door story is a metaphorical representation of the speaker's thoughts and feelings.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.08695652173913043
+    }
+   ],
+   "seconds": 7.0
+  },
+  {
+   "passage_id": "5729544c3f37b31900478257",
+   "title": "Chloroplast",
+   "questions": [
+    {
+     "id": "5729544c3f37b31900478257",
+     "question": "How do chloroplasts reproduce?",
+     "answers": [
+      "pinch in two"
+     ],
+     "prediction": "Mitosis occurs in chloroplasts.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.28571428571428575
+    },
+    {
+     "id": "5729544c3f37b31900478258",
+     "question": "What influences chloroplasts' behavior?",
+     "answers": [
+      "environmental factors like light color and intensity",
+      "environmental factors"
+     ],
+     "prediction": "Light intensity and temperature influence chloroplast behavior.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.42857142857142855
+    },
+    {
+     "id": "5729544c3f37b31900478259",
+     "question": "How are chloroplasts similar to mitochondria?",
+     "answers": [
+      "contain their own DNA",
+      "contain their own DNA,"
+     ],
+     "prediction": "Both contain chlorophyll and are involved in photosynthesis.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.16666666666666666
+    },
+    {
+     "id": "5729544c3f37b3190047825a",
+     "question": "What was the ancestor of chloroplasts?",
+     "answers": [
+      "a photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell",
+      "a photosynthetic cyanobacterium",
+      "photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell"
+     ],
+     "prediction": "Blue-green algae",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5729544c3f37b3190047825b",
+     "question": "How do plants get chloroplasts?",
+     "answers": [
+      "must be inherited by each daughter cell during cell division",
+      "inherited",
+      "inherited by each daughter cell during cell division"
+     ],
+     "prediction": "Plants obtain chloroplasts through photosynthesis.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.5
+  },
+  {
+   "passage_id": "56e1efa0e3433e140042321a",
+   "title": "Computational_complexity_theory",
+   "questions": [
+    {
+     "id": "56e1efa0e3433e140042321a",
+     "question": "In what complexity class do complement problems of NP problems exist?",
+     "answers": [
+      "co-NP"
+     ],
+     "prediction": "NP-completeness class",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1efa0e3433e140042321b",
+     "question": "How do the yes/no answers of a complement problem of NP appear?",
+     "answers": [
+      "reversed"
+     ],
+     "prediction": "Yes/No answers indicate the problem is in NP.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1efa0e3433e140042321c",
+     "question": "What is commonly believed to be the value relationship between P and co-NP",
+     "answers": [
+      "not equal"
+     ],
+     "prediction": "P is worth more than co-NP.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1efa0e3433e140042321d",
+     "question": "What implication can be derived for P and NP if P and co-NP are established to be unequal?",
+     "answers": [
+      "P is not equal to NP",
+      "not equal"
+     ],
+     "prediction": "The implication is that P is not equal to co-NP.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666667
+    }
+   ],
+   "seconds": 4.3
+  },
+  {
+   "passage_id": "57286951ff5b5019007da20e",
+   "title": "University_of_Chicago",
+   "questions": [
+    {
+     "id": "57286951ff5b5019007da20e",
+     "question": "What Microsoft CEO is also an alumni of the University of Chicago?",
+     "answers": [
+      "Satya Nadella"
+     ],
+     "prediction": "Satya P. Gandhi",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    },
+    {
+     "id": "57286951ff5b5019007da20f",
+     "question": "Who was the founder of the Oracle Corporation?",
+     "answers": [
+      "Larry Ellison"
+     ],
+     "prediction": "Cyrus the Great",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da210",
+     "question": "Who is the third riches man in America?",
+     "answers": [
+      "Larry Ellison"
+     ],
+     "prediction": "Benjamin Franklin",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da211",
+     "question": "What Goldman Sachs CEO is also an alumni of the University of Chicago?",
+     "answers": [
+      "Jon Corzine"
+     ],
+     "prediction": "Michael E. Goldman",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da212",
+     "question": "Who founded McKinsey & Company?",
+     "answers": [
+      "James O. McKinsey"
+     ],
+     "prediction": "Frank A. McKenna",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.9
+  },
+  {
+   "passage_id": "572961f61d04691400779359",
+   "title": "Chloroplast",
+   "questions": [
+    {
+     "id": "572961f61d04691400779359",
+     "question": "What kind of membrane do primary chloroplasts have?",
+     "answers": [
+      "double",
+      "double membrane"
+     ],
+     "prediction": "Plastid membrane",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "572961f61d0469140077935a",
+     "question": "What differs about secondary chloroplasts' membranes?",
+     "answers": [
+      "additional membranes outside of the original two",
+      "additional membranes",
+      "have additional membranes outside of the original two"
+     ],
+     "prediction": "Secondary chloroplasts have different membrane structures.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.15384615384615383
+    },
+    {
+     "id": "572961f61d0469140077935b",
+     "question": "What was the secondary endosymbiotic event?",
+     "answers": [
+      "a nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it",
+      "nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it"
+     ],
+     "prediction": "Redevelopment of ancient DNA.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572961f61d0469140077935c",
+     "question": "What additional membranes do secondary chloroplasts have?",
+     "answers": [
+      "sometimes the eaten alga's cell membrane, and the phagosomal vacuole from the host's cell membrane",
+      "sometimes the eaten alga's cell membrane",
+      "the two cyanobacterial membranes, sometimes the eaten alga's cell membrane, and the phagosomal vacuole from the host's cell membrane"
+     ],
+     "prediction": "Outer membrane",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.28571428571428575
+    },
+    {
+     "id": "572961f61d0469140077935d",
+     "question": "What was left when engulfed algae was broken down?",
+     "answers": [
+      "its chloroplast, and sometimes its cell membrane and nucleus",
+      "its chloroplast",
+      "chloroplast"
+     ],
+     "prediction": "Water",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "passage_id": "573776eec3c5551400e51ee9",
+   "title": "Force",
+   "questions": [
+    {
+     "id": "573776eec3c5551400e51ee9",
+     "question": "Who first described dynamic equilibrium?",
+     "answers": [
+      "Galileo"
+     ],
+     "prediction": "Galileo Galilei",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "573776eec3c5551400e51eea",
+     "question": "What does motion at a constant velocity equal?",
+     "answers": [
+      "rest"
+     ],
+     "prediction": "Kinetic energy equals potential energy.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "573776eec3c5551400e51eeb",
+     "question": "Who had the idea of a natural state for objects at rest?",
+     "answers": [
+      "Galileo",
+      "Aristotle's",
+      "Aristotle"
+     ],
+     "prediction": "Galileo Galilei",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "573776eec3c5551400e51eec",
+     "question": "Where will a canonball dropped from the crow's nest of a ship land according to Aristotle?",
+     "answers": [
+      "behind the foot of the mast",
+      "straight down",
+      "behind the foot of the mast of a moving ship"
+     ],
+     "prediction": "The canonball will land on the deck.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "573776eec3c5551400e51eed",
+     "question": "Where does a canonball dropped from the crow's nest of a ship actually land?",
+     "answers": [
+      "foot of the mast",
+      "the foot of the mast",
+      "at the foot of the mast"
+     ],
+     "prediction": "The canonball lands on the deck.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.0
+  },
+  {
+   "passage_id": "5729efab3f37b319004785cf",
+   "title": "Immune_system",
+   "questions": [
+    {
+     "id": "5729efab3f37b319004785cf",
+     "question": "What are the phagocytes that are located in tissues in contact with the external environment called?",
+     "answers": [
+      "Dendritic cells"
+     ],
+     "prediction": "Immune system cells",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    },
+    {
+     "id": "5729efab3f37b319004785d0",
+     "question": "Dendritic cells are named that because they resemble what?",
+     "answers": [
+      "neuronal dendrites"
+     ],
+     "prediction": "Bacterial colonies",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5729efab3f37b319004785d1",
+     "question": "What are one of the key cell types of the adaptive immune system?",
+     "answers": [
+      "T cells"
+     ],
+     "prediction": "B cells",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "5729efab3f37b319004785d2",
+     "question": "Dendritic cells present antigens to what cells of the adaptive nervous system?",
+     "answers": [
+      "T cells"
+     ],
+     "prediction": "T cells",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    }
+   ],
+   "seconds": 1.9
+  },
+  {
+   "passage_id": "56e122dacd28a01900c67639",
+   "title": "Nikola_Tesla",
+   "questions": [
+    {
+     "id": "56e122dacd28a01900c67639",
+     "question": "What idea was Tesla a fan of?",
+     "answers": [
+      "eugenics",
+      "imposed selective breeding version of eugenics"
+     ],
+     "prediction": "Tesla was a fan of electric vehicles.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.16666666666666666
+    },
+    {
+     "id": "56e122dacd28a01900c6763a",
+     "question": "What was his belief as to what nature was supposed to be?",
+     "answers": [
+      "ruthless",
+      "ruthless workings"
+     ],
+     "prediction": "Plato believed nature was a reflection of rationality.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e122dacd28a01900c6763b",
+     "question": "What attribute of humans interfered with nature's ruthlessness in Tesla's opinion?",
+     "answers": [
+      "pity"
+     ],
+     "prediction": "Perseverance",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e122dacd28a01900c6763c",
+     "question": "When did he talk about his beliefs in an interview?",
+     "answers": [
+      "1937"
+     ],
+     "prediction": "2010",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "passage_id": "572754dd708984140094dc3b",
+   "title": "Private_school",
+   "questions": [
+    {
+     "id": "572754dd708984140094dc3b",
+     "question": "As of 2008, about what percentage of Swedish students attended private schools?",
+     "answers": [
+      "10",
+      "10%"
+     ],
+     "prediction": "About 20% of Swedish students attended private schools in 2008.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572754dd708984140094dc3c",
+     "question": "About many students attend Kunskapsskolan schools?",
+     "answers": [
+      "10,000",
+      "nearly 10,000"
+     ],
+     "prediction": "Yes.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572754dd708984140094dc3d",
+     "question": "How many people work for Kunskapsskolan schools?",
+     "answers": [
+      "700"
+     ],
+     "prediction": "1000",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572754dd708984140094dc3e",
+     "question": "What is the English translation of Kunskapsskolan?",
+     "answers": [
+      "The Knowledge School"
+     ],
+     "prediction": "University of Technology",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572754dd708984140094dc3f",
+     "question": "What school model is Sweden notable for?",
+     "answers": [
+      "voucher",
+      "pupils are free to choose a private school"
+     ],
+     "prediction": "Public school system",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.2
+    }
+   ],
+   "seconds": 3.7
+  },
+  {
+   "passage_id": "57268885dd62a815002e886a",
+   "title": "Newcastle_upon_Tyne",
+   "questions": [
+    {
+     "id": "57268885dd62a815002e886a",
+     "question": "How far is Newcastle's airport from the center of town?",
+     "answers": [
+      "6 miles",
+      "6"
+     ],
+     "prediction": "10 miles",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "57268885dd62a815002e886b",
+     "question": "How is Newport's airport connected to the city?",
+     "answers": [
+      "Metro Light Rail system",
+      "Metro Light Rail",
+      "via the Metro Light Rail system"
+     ],
+     "prediction": "By road",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57268885dd62a815002e886c",
+     "question": "How long does it take to get to the middle of Newcastle from its outskirts when riding the rails?",
+     "answers": [
+      "20 minutes"
+     ],
+     "prediction": "10 minutes",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "57268885dd62a815002e886d",
+     "question": "How many passengers per year does Newcastle's airport handle?",
+     "answers": [
+      "over five million",
+      "over five million passengers"
+     ],
+     "prediction": "10 million",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    },
+    {
+     "id": "57268885dd62a815002e886e",
+     "question": "How many destinations are available worldwide from Newcastle's airport?",
+     "answers": [
+      "over 90",
+      "over 90 destinations"
+     ],
+     "prediction": "100 destinations",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    }
+   ],
+   "seconds": 2.3
+  },
+  {
+   "passage_id": "57339eb9d058e614000b5ef6",
+   "title": "Warsaw",
+   "questions": [
+    {
+     "id": "57339eb9d058e614000b5ef6",
+     "question": "What does the world's first Museum of Posters have one of the largest collections of in the world?",
+     "answers": [
+      "art posters"
+     ],
+     "prediction": "The World Museum of Posters.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3333333333333333
+    },
+    {
+     "id": "57339eb9d058e614000b5ef7",
+     "question": "How many museums are in Warsaw?",
+     "answers": [
+      "60"
+     ],
+     "prediction": "10 museums",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339eb9d058e614000b5ef8",
+     "question": "Warsaw's National Museum is one of the most what?",
+     "answers": [
+      "prestigious"
+     ],
+     "prediction": "art museums",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339eb9d058e614000b5ef9",
+     "question": "What does the National Museum boast having from Adolf Hitler's private collection?",
+     "answers": [
+      "some paintings",
+      "paintings"
+     ],
+     "prediction": "A vast collection of Hitler memorabilia.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339eb9d058e614000b5efa",
+     "question": "What does the Museum of the Polish Army portray the history of?",
+     "answers": [
+      "arms",
+      "history of arms"
+     ],
+     "prediction": "Warsaw.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.0
+  },
+  {
+   "passage_id": "57339a554776f41900660e74",
+   "title": "Warsaw",
+   "questions": [
+    {
+     "id": "57339a554776f41900660e74",
+     "question": "Where are some of the best medical facilities in East-Central Europe located?",
+     "answers": [
+      "Warsaw"
+     ],
+     "prediction": "Bratislava, Slovakia",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339a554776f41900660e75",
+     "question": "What is the highest reference hospital in all of Poland?",
+     "answers": [
+      "Children's Memorial Health Institute"
+     ],
+     "prediction": "Warsaw University Hospital",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339a554776f41900660e76",
+     "question": "What is one of the largest and most modern oncological institutions in Europe?",
+     "answers": [
+      "Maria Skłodowska-Curie Institute of Oncology"
+     ],
+     "prediction": "University of Barcelona",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.25
+    },
+    {
+     "id": "57339a554776f41900660e77",
+     "question": "How many beds does the Maria Sklodowska-Curie Institute of Oncology have?",
+     "answers": [
+      "700"
+     ],
+     "prediction": "100 beds",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339a554776f41900660e78",
+     "question": "What has the infrastructure done a lot of over the past years?",
+     "answers": [
+      "developed"
+     ],
+     "prediction": "Renovated and upgraded",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "passage_id": "56e1b169cd28a01900c67a72",
+   "title": "Computational_complexity_theory",
+   "questions": [
+    {
+     "id": "56e1b169cd28a01900c67a72",
+     "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
+     "answers": [
+      "random access machines"
+     ],
+     "prediction": "Turing machine with a single tape",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1b169cd28a01900c67a73",
+     "question": "In considering Turing machines and alternate variables, what measurement left unaffected by conversion between machine models? ",
+     "answers": [
+      "computational power"
+     ],
+     "prediction": "Bit length",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1b169cd28a01900c67a74",
+     "question": "What two resources commonly consumed by alternate models are typically known to vary?",
+     "answers": [
+      "time and memory",
+      "time and memory consumption"
+     ],
+     "prediction": "Battery and processor.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3333333333333333
+    },
+    {
+     "id": "56e1b169cd28a01900c67a75",
+     "question": "What commonality do alternate machine models, such as random access machines, share with Turing machines?",
+     "answers": [
+      "the machines operate deterministically",
+      "deterministically"
+     ],
+     "prediction": "Turing machines.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    }
+   ],
+   "seconds": 2.5
+  },
+  {
+   "passage_id": "57105da9a58dae1900cd699e",
+   "title": "Huguenot",
+   "questions": [
+    {
+     "id": "57105da9a58dae1900cd699e",
+     "question": "Where was France's Huguenot population largely centered?",
+     "answers": [
+      "the southern and central parts of France",
+      "southern and central parts of France,",
+      "about one-eighth"
+     ],
+     "prediction": "Paris",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57105da9a58dae1900cd699f",
+     "question": "What was the proportion of Huguenots to Catholics at their peak?",
+     "answers": [
+      "about one-eighth the number",
+      "about one-eighth"
+     ],
+     "prediction": "Approximately 10% of the population was Huguenots.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57105da9a58dae1900cd69a0",
+     "question": "When were the Wars of Religion fought?",
+     "answers": [
+      "from 1562 to 1598",
+      "1562 to 1598",
+      "562 to 1598"
+     ],
+     "prediction": "16th century",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57105da9a58dae1900cd69a1",
+     "question": "What treaty ended the Wars of Religion?",
+     "answers": [
+      "the Edict of Nantes",
+      "Edict of Nantes"
+     ],
+     "prediction": "The Treaty of Tordesillas ended the Wars of Religion.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.2
+    },
+    {
+     "id": "57105da9a58dae1900cd69a2",
+     "question": "What did this agreement do?",
+     "answers": [
+      "granted the Huguenots substantial religious, political and military autonomy"
+     ],
+     "prediction": "It created a new company.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.4
+  },
+  {
+   "passage_id": "5710ed7bb654c5140001fa2b",
+   "title": "Huguenot",
+   "questions": [
+    {
+     "id": "5710ed7bb654c5140001fa2b",
+     "question": "When was the Dutch Revolt?",
+     "answers": [
+      "1568–1609"
+     ],
+     "prediction": "16世纪末至17世纪初",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2c",
+     "question": "Who did the Dutch fight in the Dutch Revolt?",
+     "answers": [
+      "Spain"
+     ],
+     "prediction": "The Dutch fought in the Dutch Revolt against Spanish rule.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2d",
+     "question": "What Dutch document condemned the Spanish Inquisition?",
+     "answers": [
+      "\"Apologie\"",
+      "Apologie\" of William the Silent",
+      "Apologie"
+     ],
+     "prediction": "The Dutch Reformed Bible",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2e",
+     "question": "What leader led the Dutch Revolt and wrote Apologie?",
+     "answers": [
+      "William the Silent",
+      "Pierre L'Oyseleur"
+     ],
+     "prediction": "Willem-Alexander",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2f",
+     "question": "What was the Dutch leader's religious affiliation?",
+     "answers": [
+      "Calvinist",
+      "Walloon"
+     ],
+     "prediction": "Johannes Batavian",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.0
+  },
+  {
+   "passage_id": "5726a9ed5951b619008f7969",
+   "title": "Genghis_Khan",
+   "questions": [
+    {
+     "id": "5726a9ed5951b619008f7969",
+     "question": "How many sons did Börte bear Genghis Khan after Jochi?",
+     "answers": [
+      "three"
+     ],
+     "prediction": "Four sons",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796a",
+     "question": "What was the name of Börte's second male child?",
+     "answers": [
+      "Chagatai",
+      "Ögedei"
+     ],
+     "prediction": "Börte's second male child was Kjartan.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796b",
+     "question": "What year did two of Ghengis Khan and Börte's sons die?",
+     "answers": [
+      "1241"
+     ],
+     "prediction": "1227",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796c",
+     "question": "Which male child of Ghengis Khan and Börte was born last?",
+     "answers": [
+      "Tolui"
+     ],
+     "prediction": "Khan Tamerlane",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796d",
+     "question": "How many names of Ghengis Khan's daughters are known?",
+     "answers": [
+      "six"
+     ],
+     "prediction": "10",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.3
+  },
+  {
+   "passage_id": "5727cd7dff5b5019007d958e",
+   "title": "Jacksonville,_Florida",
+   "questions": [
+    {
+     "id": "5727cd7dff5b5019007d958e",
+     "question": "What is the ranking of the military forces in Jacksonville?",
+     "answers": [
+      "third largest",
+      "third largest military presence"
+     ],
+     "prediction": "The ranking of military forces in Jacksonville is the U.S. Army.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.15384615384615383
+    },
+    {
+     "id": "5727cd7dff5b5019007d958f",
+     "question": "What sport attracts most tourists to Jacksonville?",
+     "answers": [
+      "golf"
+     ],
+     "prediction": "Baseball",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5727cd7dff5b5019007d9590",
+     "question": "How many naval bases are located in Jacksonville?",
+     "answers": [
+      "two"
+     ],
+     "prediction": "10",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5727cd7dff5b5019007d9591",
+     "question": "What are those from Jacksonville sometimes called?",
+     "answers": [
+      "\"Jacksonvillians\" or \"Jaxsons\"",
+      "\"Jacksonvillians\""
+     ],
+     "prediction": "Jaxjets",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.5
+  },
+  {
+   "passage_id": "5733a5f54776f41900660f45",
+   "title": "Warsaw",
+   "questions": [
+    {
+     "id": "5733a5f54776f41900660f45",
+     "question": "What was Maria Curie the first female recipient of?",
+     "answers": [
+      "Nobel Prize"
+     ],
+     "prediction": "Fellow Nobel Prize in Physics",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.5714285714285715
+    },
+    {
+     "id": "5733a5f54776f41900660f48",
+     "question": "What year was Casimir Pulaski born in Warsaw?",
+     "answers": [
+      "1745"
+     ],
+     "prediction": "1746",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f44",
+     "question": "Who was one of the most famous people born in Warsaw?",
+     "answers": [
+      "Maria Skłodowska-Curie"
+     ],
+     "prediction": "Leo Tolstoy",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f46",
+     "question": "Who was Frédéric Chopin?",
+     "answers": [
+      "Famous musicians",
+      "musicians"
+     ],
+     "prediction": "Frédéric Chopin was a French composer and pianist.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f47",
+     "question": "How old was Chopin when he moved to Warsaw with his family?",
+     "answers": [
+      "seven months old"
+     ],
+     "prediction": "20 years old",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3333333333333333
+    }
+   ],
+   "seconds": 3.7
+  },
+  {
+   "passage_id": "57271f125951b619008f8635",
+   "title": "Civil_disobedience",
+   "questions": [
+    {
+     "id": "57271f125951b619008f8635",
+     "question": "Sophocles demonstrated civil disobedience in a play that was called?",
+     "answers": [
+      "Antigone"
+     ],
+     "prediction": "Antigone",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "57271f125951b619008f8636",
+     "question": "Who is Antigone's father in the play?",
+     "answers": [
+      "former King of Thebes",
+      "Oedipus",
+      "King of Thebes"
+     ],
+     "prediction": "The father of Antigone in the play is Creon.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.2
+    },
+    {
+     "id": "57271f125951b619008f8637",
+     "question": "What is the name of the current King of Thebes in the play?",
+     "answers": [
+      "Creon"
+     ],
+     "prediction": "Menelaus",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57271f125951b619008f8638",
+     "question": "What character in the play portrays civil disobedience?",
+     "answers": [
+      "Oedipus",
+      "Antigone"
+     ],
+     "prediction": "The character of the drunkard in \"The Crucible\" portrays civil disobedience.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57271f125951b619008f8639",
+     "question": "What is Creon trying to stop Antigone from doing in the play? ",
+     "answers": [
+      "giving her brother Polynices a proper burial",
+      "trying to stop her from giving her brother Polynices a proper burial",
+      "giving her brother Polynices a proper burial.",
+      "from giving her brother Polynices a proper burial"
+     ],
+     "prediction": "Antigone is trying to stop Creon from killing her brother.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5714285714285713
+    }
+   ],
+   "seconds": 5.3
+  },
+  {
+   "passage_id": "570961aa200fba1400367f15",
+   "title": "Sky_(United_Kingdom)",
+   "questions": [
+    {
+     "id": "570961aa200fba1400367f15",
+     "question": "Who was the chief executive officer when the service began?",
+     "answers": [
+      "Sam Chisholm",
+      "Sam Chisholm and Rupert Murdoch"
+     ],
+     "prediction": "The chief executive officer when the service began was the CEO of the company.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "570961aa200fba1400367f16",
+     "question": "Who's satellites would the new free-to-air channels be broadcast from?",
+     "answers": [
+      "Astra",
+      "Astra's",
+      "Astra's satellites"
+     ],
+     "prediction": "Space stations",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "570961aa200fba1400367f17",
+     "question": "When did BSkyB end their analogue service?",
+     "answers": [
+      "27 September 2001",
+      "September 2001"
+     ],
+     "prediction": "2014",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "570961aa200fba1400367f18",
+     "question": "What platform caused BSkyB to end their analogue service?",
+     "answers": [
+      "Sky Digital",
+      "Sky Digital platform"
+     ],
+     "prediction": "Virgin Media",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "570961aa200fba1400367f19",
+     "question": "How many households had BSkyB service in 1994?",
+     "answers": [
+      "3.5 million"
+     ],
+     "prediction": "10 million",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    }
+   ],
+   "seconds": 3.2
+  },
+  {
+   "passage_id": "57291beb1d04691400779053",
+   "title": "Kenya",
+   "questions": [
+    {
+     "id": "57291beb1d04691400779053",
+     "question": "What country is the most industrially developed country in the African Great Lakes Region?",
+     "answers": [
+      "Kenya"
+     ],
+     "prediction": "Kenya",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "57291beb1d04691400779054",
+     "question": "How much of GDP does manufactoriing account for?",
+     "answers": [
+      "14%"
+     ],
+     "prediction": "Manufacturing contributes significantly to GDP.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57291beb1d04691400779055",
+     "question": "What are the three largest urban areas in Kenya?",
+     "answers": [
+      "Nairobi, Mombasa and Kisumu",
+      ", Nairobi, Mombasa and Kisumu"
+     ],
+     "prediction": "Mombasa, Nairobi, and Kisumu",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 1.0
+    },
+    {
+     "id": "57291beb1d04691400779056",
+     "question": "What does the sector known as Jua Kali engage in?",
+     "answers": [
+      "small-scale manufacturing of household goods, motor-vehicle parts, and farm implements",
+      "small-scale manufacturing"
+     ],
+     "prediction": "Pest control",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.6
+  },
+  {
+   "passage_id": "5728185f3acd2414000df45b",
+   "title": "Doctor_Who",
+   "questions": [
+    {
+     "id": "5728185f3acd2414000df45b",
+     "question": "What was the name of the 2007 Christmas special?",
+     "answers": [
+      "Voyage of the Damned"
+     ],
+     "prediction": "\"The Christmas Special\"",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728185f3acd2414000df45d",
+     "question": "What radio station did the Doctor Who theme reach the charts on in 2011?",
+     "answers": [
+      "Classic FM's Hall of Fame",
+      "Classic FM"
+     ],
+     "prediction": "The Doctor Who theme reached the charts on Radio 4 in 2011.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728185f3acd2414000df45c",
+     "question": "Which series version had a negative reception from some Doctor Who viewers?",
+     "answers": [
+      "2010",
+      "the 2010 series"
+     ],
+     "prediction": "\"Doctor Who: The Original Series\"",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3333333333333333
+    },
+    {
+     "id": "5728185f3acd2414000df45e",
+     "question": "How high did the Doctor Who theme go on the radio charts?",
+     "answers": [
+      "228"
+     ],
+     "prediction": "100,000",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728185f3acd2414000df45f",
+     "question": "Who was the creator of the theme for the 50th Anniversary special?",
+     "answers": [
+      "Gold"
+     ],
+     "prediction": "The creator of the theme for the 50th Anniversary special was Walt Disney.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 5.8
+  },
+  {
+   "passage_id": "5728848cff5b5019007da298",
+   "title": "Yuan_dynasty",
+   "questions": [
+    {
+     "id": "5728848cff5b5019007da298",
+     "question": "Who thought that the Yuan's social class system shouldn't be called social classes?",
+     "answers": [
+      "Frederick W. Mote"
+     ],
+     "prediction": "Wang Yangming",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728848cff5b5019007da299",
+     "question": "What did Mote think the Yuan class system really represented?",
+     "answers": [
+      "degrees of privilege"
+     ],
+     "prediction": "Class struggle",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728848cff5b5019007da29a",
+     "question": "There were many Chinese with what unexpected status?",
+     "answers": [
+      "rich and well socially standing",
+      "rich and well"
+     ],
+     "prediction": "Foreigner",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728848cff5b5019007da29b",
+     "question": "There were many Mongols with what unexpected status?",
+     "answers": [
+      "lived in poverty and were ill treated",
+      "poverty",
+      "poverty and were ill treated"
+     ],
+     "prediction": "Tamerlan",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 1.8
+  },
+  {
+   "passage_id": "5726847f708984140094c8ab",
+   "title": "Newcastle_upon_Tyne",
+   "questions": [
+    {
+     "id": "5726847f708984140094c8ab",
+     "question": "What genre of music is Lindisfarne classified as?",
+     "answers": [
+      "folk-rock"
+     ],
+     "prediction": "Anglo-Saxon folk",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8ac",
+     "question": "What year was the song Fog on the Tyne released?",
+     "answers": [
+      "1971"
+     ],
+     "prediction": "1970",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8ad",
+     "question": "What band is considered by many to be the first black metal group?",
+     "answers": [
+      "Venom"
+     ],
+     "prediction": "Black Sabbath",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8ae",
+     "question": "What band is often regarded as the first folk metal group?",
+     "answers": [
+      "Skyclad"
+     ],
+     "prediction": "Guns N' Roses",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8af",
+     "question": "What group is Newcastle native Andy Taylor the former lead guitarist of?",
+     "answers": [
+      "Duran Duran"
+     ],
+     "prediction": "The group is The Beatles.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.9
+  },
+  {
+   "passage_id": "571077ecb654c5140001f909",
+   "title": "Huguenot",
+   "questions": [
+    {
+     "id": "571077ecb654c5140001f909",
+     "question": "Where did the first Huguenot colonists settle?",
+     "answers": [
+      "at the Cape of Good Hope",
+      "Cape of Good Hope",
+      "the Cape of Good Hope"
+     ],
+     "prediction": "Paris, France",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571077ecb654c5140001f90a",
+     "question": "What modern city is located on the original Huguenot colony?",
+     "answers": [
+      "Cape Town"
+     ],
+     "prediction": "Paris",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571077ecb654c5140001f90b",
+     "question": "Who was the first Huguenot to arrive at the Cape of Good Hope?",
+     "answers": [
+      "Maria de la Queillerie"
+     ],
+     "prediction": "Nicolas de Condé",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.28571428571428575
+    },
+    {
+     "id": "571077ecb654c5140001f90c",
+     "question": "What trading company helped settle Huguenots near the Cape?",
+     "answers": [
+      "Dutch East India Company"
+     ],
+     "prediction": "Johannesburg Trading Company",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.28571428571428575
+    },
+    {
+     "id": "571077ecb654c5140001f90d",
+     "question": "The number of new Huguenot colonists declined after what year?",
+     "answers": [
+      "1700"
+     ],
+     "prediction": "1789",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.7
+  },
+  {
+   "passage_id": "5726e4eedd62a815002e9438",
+   "title": "Victoria_and_Albert_Museum",
+   "questions": [
+    {
+     "id": "5726e4eedd62a815002e9438",
+     "question": "When did the V&A acquired the Costiff collection?",
+     "answers": [
+      "2002"
+     ],
+     "prediction": "1997",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e9439",
+     "question": "The Costiff collection comprised costumes designed by which British fashion icon?",
+     "answers": [
+      "Vivienne Westwood",
+      "Coco Chanel"
+     ],
+     "prediction": "Hawkins",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e943a",
+     "question": "How many costumes were in the Costiff collection?",
+     "answers": [
+      "178"
+     ],
+     "prediction": "100 costumes",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e943b",
+     "question": "What costumes collection did the V&A acquired in 2002?",
+     "answers": [
+      "Costiff",
+      "Vivienne Westwood"
+     ],
+     "prediction": "The V&A acquired the \"The Last of the Mohicans\" in 2002.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e943c",
+     "question": "Which examples of fashion does the museum continue to acquire for its collection?",
+     "answers": [
+      "modern",
+      "modern fashion"
+     ],
+     "prediction": "The museum continues to acquire examples of fashion.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.22222222222222224
+    }
+   ],
+   "seconds": 4.5
+  },
+  {
+   "passage_id": "57274f49f1498d1400e8f61e",
+   "title": "Private_school",
+   "questions": [
+    {
+     "id": "57274f49f1498d1400e8f61e",
+     "question": "What denomination is the Diocesan School for Girls in Auckland affiliated with?",
+     "answers": [
+      "Anglican"
+     ],
+     "prediction": "Catholic",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f61f",
+     "question": "Where is Samuel Marsden Collegiate School located?",
+     "answers": [
+      "Wellington"
+     ],
+     "prediction": "New York, New York",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f620",
+     "question": "What denomination is associated with Saint Kentigern College?",
+     "answers": [
+      "Presbyterian"
+     ],
+     "prediction": "Catholic",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f621",
+     "question": "In what city is Rangi Ruru Girls' School?",
+     "answers": [
+      "Christchurch"
+     ],
+     "prediction": "Wellington",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f622",
+     "question": "What group operates St Dominic's College in Wanganui?",
+     "answers": [
+      "Society of St Pius X",
+      "the Society of St Pius X",
+      "Catholic schismatic"
+     ],
+     "prediction": "St. Dominic's College operates in the Waikato region.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.16666666666666666
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "passage_id": "571cd88ddd7acb1400e4c18d",
+   "title": "Oxygen",
+   "questions": [
+    {
+     "id": "571cd88ddd7acb1400e4c18d",
+     "question": "What event would necessitate airline passengers to need a supplemental supply of oxygen? ",
+     "answers": [
+      "cabin depressurization",
+      "depressurization"
+     ],
+     "prediction": "Flight delay or cancellation",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571cd88ddd7acb1400e4c18e",
+     "question": "What is the type of oxygen production for emergency oxygen in airlines?",
+     "answers": [
+      "chemical",
+      "chemical oxygen",
+      "chemical oxygen generators"
+     ],
+     "prediction": "Aerobic combustion",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571cd88ddd7acb1400e4c18f",
+     "question": "What type of reaction is present in the emergency oxygen generator of an airplane?",
+     "answers": [
+      "exothermic",
+      "exothermic reaction"
+     ],
+     "prediction": "Chemical combustion",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571cd88ddd7acb1400e4c190",
+     "question": "What gas does the airline exothermic reaction produce?",
+     "answers": [
+      "oxygen gas",
+      "oxygen"
+     ],
+     "prediction": "Carbon dioxide (CO2)",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "passage_id": "572fc5a1947a6a140053cc8a",
+   "title": "Scottish_Parliament",
+   "questions": [
+    {
+     "id": "572fc5a1947a6a140053cc8a",
+     "question": "What can often be predicted beforehand?",
+     "answers": [
+      "votes",
+      "outcome of most votes",
+      "outcome"
+     ],
+     "prediction": "Weather conditions",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8b",
+     "question": "Who normally instructs members how to vote?",
+     "answers": [
+      "political parties"
+     ],
+     "prediction": "Voting supervisor",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8c",
+     "question": "Who has the task of ensuring party members vote according to the party line?",
+     "answers": [
+      "whips"
+     ],
+     "prediction": "Party Central Committee",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8e",
+     "question": "What type of issues are members typically allowed to vote as they please?",
+     "answers": [
+      "moral",
+      "moral issues"
+     ],
+     "prediction": "Corporate governance",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8d",
+     "question": "What happens if a member doesn't vote the party line?",
+     "answers": [
+      "deselected as official party candidates during future elections",
+      "deselected as official party candidates"
+     ],
+     "prediction": "They are expelled.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.2
+  },
+  {
+   "passage_id": "5730de74f6cb411900e244fc",
+   "title": "United_Methodist_Church",
+   "questions": [
+    {
+     "id": "5730de74f6cb411900e244fc",
+     "question": "Unlike confirmation and profession of faith, what is a sacrament in the UMC?",
+     "answers": [
+      "Baptism"
+     ],
+     "prediction": "Eucharist",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5730de74f6cb411900e244fd",
+     "question": "How do students learn about the church?",
+     "answers": [
+      "confirmation and membership preparation classes",
+      "In confirmation and membership preparation classes,"
+     ],
+     "prediction": "Through religious texts, lectures, and discussions.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.1818181818181818
+    },
+    {
+     "id": "5730de74f6cb411900e244fe",
+     "question": "What directions the local church to offer membership preparation to all people?",
+     "answers": [
+      "The Book of Discipline",
+      "The Book of Discipline of the United Methodist Church"
+     ],
+     "prediction": "Open door for all.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5730de74f6cb411900e244ff",
+     "question": "What do students learn about in confirmation and membership preparation classes?",
+     "answers": [
+      "Church and the Methodist-Christian theological tradition",
+      "learn about Church and the Methodist-Christian theological tradition in order to profess their ultimate faith in Christ."
+     ],
+     "prediction": "The curriculum covers various subjects to prepare for membership.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.08333333333333333
+    }
+   ],
+   "seconds": 3.1
+  },
+  {
+   "passage_id": "56beb57b3aeaaa14008c9279",
+   "title": "Super_Bowl_50",
+   "questions": [
+    {
+     "id": "56beb57b3aeaaa14008c9279",
+     "question": "What was Peyton Manning's passer rating for the season?",
+     "answers": [
+      "67.9"
+     ],
+     "prediction": "800.0",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927a",
+     "question": "How many picks did Peyton Manning throw in the season?",
+     "answers": [
+      "17"
+     ],
+     "prediction": "27",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927b",
+     "question": "Who registered the most receptions on the Broncos?",
+     "answers": [
+      "Demaryius Thomas",
+      "Thomas"
+     ],
+     "prediction": "Ben Roethlisberger",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927c",
+     "question": "Who had the most rushing yards on the Broncos?",
+     "answers": [
+      "C. J. Anderson",
+      "Anderson"
+     ],
+     "prediction": "John Elway",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927d",
+     "question": "How many touchdowns did Brock Osweiler throw in the season?",
+     "answers": [
+      "10"
+     ],
+     "prediction": "10",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "passage_id": "572974923f37b3190047840b",
+   "title": "Chloroplast",
+   "questions": [
+    {
+     "id": "572974923f37b3190047840b",
+     "question": "What is the most important role of chloroplasts?",
+     "answers": [
+      "photosynthesis",
+      "its role in photosynthesis"
+     ],
+     "prediction": "Photosynthesis role.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "572974923f37b3190047840c",
+     "question": "What is the process of changing light into chemical energy?",
+     "answers": [
+      "photosynthesis"
+     ],
+     "prediction": "Photolysis",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572974923f37b3190047840d",
+     "question": "What is chemical energy used to produce in plants?",
+     "answers": [
+      "food in the form of sugars",
+      "light"
+     ],
+     "prediction": "Photosynthesis produces chemical energy.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572974923f37b3190047840e",
+     "question": "What are the molecular inputs for photosynthesis?",
+     "answers": [
+      "Water (H2O) and carbon dioxide (CO2)"
+     ],
+     "prediction": "Water, carbon dioxide, and sunlight are the primary inputs for photosynthesis.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "572974923f37b3190047840f",
+     "question": "What are the molecular outputs for photosynthesis?",
+     "answers": [
+      "sugar and oxygen (O2)"
+     ],
+     "prediction": "Carbon dioxide, water, and sunlight.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.22222222222222224
+    }
+   ],
+   "seconds": 4.2
+  },
+  {
+   "passage_id": "572fbb04a23a5019007fc8f7",
+   "title": "Scottish_Parliament",
+   "questions": [
+    {
+     "id": "572fbb04a23a5019007fc8f7",
+     "question": "Who is responsible for ensuring the Parliament works smoothly?",
+     "answers": [
+      "Presiding Officer",
+      "the Presiding Officer"
+     ],
+     "prediction": "The Parliament's Chief Whip is responsible for ensuring smooth functioning.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fbb04a23a5019007fc8f8",
+     "question": "Who sets the work agenda and allocates time in the chamber?",
+     "answers": [
+      "the Parliamentary Bureau",
+      "Presiding Officer"
+     ],
+     "prediction": "The Speaker of the House sets the work agenda and allocates time in the chamber.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fbb04a23a5019007fc8f9",
+     "question": "How many seats must a political party have to be represented on the Parliamentary Bureau?",
+     "answers": [
+      "five",
+      "five or more",
+      "five or more seats"
+     ],
+     "prediction": "Five",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "572fbb04a23a5019007fc8fa",
+     "question": "Who represents the Scottish Parliament at home and abroad in an official capacity?",
+     "answers": [
+      "The Presiding Officer",
+      "Presiding Officer"
+     ],
+     "prediction": "The Scottish Parliament's representative is the Scottish Parliament's Secretary to the Home Office.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.7
+  }
+ ]
+}

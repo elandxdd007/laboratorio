@@ -1,0 +1,32 @@
+{
+ "Qwen2.5-0.5B-Instruct_C": {
+  "n": 40,
+  "mean_lines": 7.625,
+  "mean_copied_line_share": 0.2335001803751804,
+  "mean_ngram_overlap": 0.26495703207278865
+ },
+ "Qwen2.5-1.5B-Instruct_C": {
+  "n": 40,
+  "mean_lines": 6.05,
+  "mean_copied_line_share": 0.055625,
+  "mean_ngram_overlap": 0.06604877472514356
+ },
+ "Qwen2.5-0.5B-Instruct_E": {
+  "n": 40,
+  "mean_lines": 3.875,
+  "mean_copied_line_share": 0.175,
+  "mean_ngram_overlap": 0.4921031674174201
+ },
+ "Qwen2.5-0.5B-Instruct_E_restem (kept)": {
+  "n": 29,
+  "mean_lines": 3.7241379310344827,
+  "mean_copied_line_share": 0.18793103448275864,
+  "mean_ngram_overlap": 0.32764912896684056
+ },
+ "Qwen2.5-0.5B-Instruct_E_restem (not kept)": {
+  "n": 43,
+  "mean_lines": 7.744186046511628,
+  "mean_copied_line_share": 0.22871992348736536,
+  "mean_ngram_overlap": 0.21839548262682093
+ }
+}

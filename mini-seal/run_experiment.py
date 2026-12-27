@@ -5,6 +5,7 @@ Conditions (see PLAN.md):
   B  LoRA fine-tune on the raw passage, then closed-book
   C  model writes a self-edit ("implications"), LoRA fine-tune on it, then closed-book
   D  passage in the prompt, no training (upper bound)
+  E  like C, but the self-edits were written by the writer after one ReST-EM round (run rest_em.py first)
 
 Examples:
   .venv\\Scripts\\python.exe run_experiment.py --condition A
@@ -23,6 +24,8 @@ ROOT = Path(__file__).resolve().parent
 # Models and datasets are cached inside the project, in a folder ignored by git.
 os.environ.setdefault("HF_HOME", str(ROOT / "_cache"))
 os.environ.setdefault("HF_HUB_DISABLE_SYMLINKS_WARNING", "1")
+# Transformers can fetch optimized "hub kernels" (code) for training on CUDA; keep to plain PyTorch.
+os.environ.setdefault("USE_HUB_KERNELS", "NO")
 
 import torch  # noqa: E402
 
@@ -35,7 +38,7 @@ from mini_seal.selfedit import parse_self_edit  # noqa: E402
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--condition", required=True, choices=["A", "B", "C", "D"])
+    ap.add_argument("--condition", required=True, choices=["A", "B", "C", "D", "E"])
     ap.add_argument("--model", default="Qwen/Qwen2.5-0.5B-Instruct")
     ap.add_argument("--n-passages", type=int, default=40)
     ap.add_argument("--max-questions", type=int, default=5)
@@ -45,8 +48,13 @@ def main():
     ap.add_argument("--lr", type=float, default=1e-3)
     ap.add_argument("--rank", type=int, default=16)
     ap.add_argument("--alpha", type=int, default=32)
-    ap.add_argument("--max-grad-norm", type=float, default=1.0, help="0 disables gradient clipping")
+    ap.add_argument("--max-grad-norm", type=float, default=0.0,
+                    help="gradient clipping norm; 0 (default, the setting chosen on the smoke test) disables it")
     ap.add_argument("--device", default=None, help="cuda or cpu (default: cuda if available)")
+    ap.add_argument("--dtype", default="float32", choices=["float32", "bfloat16"], help="weights dtype of the base model")
+    ap.add_argument("--self-edits", default=None,
+                    help="condition E: JSON {passage_id: self-edit} written by rest_em.py (default: results/<model>_E_selfedits.json)")
+    ap.add_argument("--tag", default="", help="extra suffix for the output file name (e.g. a smoke-test variant)")
     args = ap.parse_args()
 
     device = args.device or pick_device()
@@ -56,7 +64,11 @@ def main():
 
     print(f"[mini-seal] condition={args.condition} model={args.model} device={device} passages={len(passages)}",
           flush=True)
-    tok, model = load_model(args.model, device)
+    self_edits = None
+    if args.condition == "E":
+        se_path = Path(args.self_edits) if args.self_edits else ROOT / "results" / f"{args.model.split('/')[-1]}_E_selfedits.json"
+        self_edits = json.loads(se_path.read_text(encoding="utf-8"))
+    tok, model = load_model(args.model, device, args.dtype)
     base_fp = fingerprint(tok, model)
 
     rows = []
@@ -73,8 +85,11 @@ def main():
         else:
             if cond == "B":
                 texts = [p["context"]]
-            else:  # C
-                raw = write_self_edit(tok, model, p["title"], p["context"], seed=args.seed + k)
+            else:  # C: the model writes its own self-edit now; E: written beforehand by the ReST-EM-updated writer
+                if cond == "E":
+                    raw = self_edits[p["passage_id"]]
+                else:
+                    raw = write_self_edit(tok, model, p["title"], p["context"], seed=args.seed + k)
                 texts = parse_self_edit(raw)
                 row["self_edit_raw"] = raw
                 row["self_edit_lines"] = len(texts)
@@ -130,6 +145,8 @@ def main():
     out_dir.mkdir(exist_ok=True)
     short = args.model.split("/")[-1]
     suffix = f"_smoke{args.limit}" if args.limit else ""
+    if args.tag:
+        suffix += "_" + "".join(ch if ch.isalnum() or ch in "-." else "-" for ch in args.tag)
     out = out_dir / f"{short}_{args.condition}{suffix}.json"
     out.write_text(json.dumps(result, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"[mini-seal] done: EM={summary['em']:.3f} contains={summary['contains']:.3f} "

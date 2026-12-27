@@ -1,6 +1,6 @@
 import unittest
 
-from mini_seal.data import group_by_context, select_passages
+from mini_seal.data import group_by_context, select_disjoint_passages, select_passages
 from mini_seal.selfedit import parse_self_edit
 
 
@@ -41,6 +41,14 @@ class TestData(unittest.TestCase):
         with self.assertRaises(ValueError):
             select_passages(groups, 9, min_questions=5)
 
+    def test_disjoint_selection_never_overlaps(self):
+        groups = group_by_context(_fake_records(n_contexts=30))
+        evaluation = select_passages(groups, 8, min_questions=4, seed=42)
+        eval_ids = [p["passage_id"] for p in evaluation]
+        train = select_disjoint_passages(groups, 8, eval_ids, min_questions=4, seed=1234)
+        self.assertEqual(len(train), 8)
+        self.assertFalse(set(eval_ids) & {p["passage_id"] for p in train})
+        self.assertFalse({p["context"] for p in evaluation} & {p["context"] for p in train})
 
 class TestSelfEditParsing(unittest.TestCase):
     def test_parse(self):

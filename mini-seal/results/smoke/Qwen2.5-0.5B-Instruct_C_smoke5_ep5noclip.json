@@ -1,0 +1,386 @@
+{
+ "condition": "C",
+ "config": {
+  "condition": "C",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_passages": 40,
+  "max_questions": 5,
+  "limit": 5,
+  "seed": 42,
+  "epochs": 5,
+  "lr": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "device": "cpu"
+ },
+ "environment": {
+  "python": "3.14.6",
+  "torch": "2.16.0+cpu",
+  "cuda_available": false,
+  "gpu": null,
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "finished_utc": "2026-12-26T23:50:45+00:00",
+ "total_seconds": 325.1,
+ "summary": {
+  "n": 25,
+  "em": 0.08,
+  "contains": 0.2,
+  "f1": 0.17495238095238094
+ },
+ "passages": [
+  {
+   "passage_id": "572800b03acd2414000df1f1",
+   "title": "Doctor_Who",
+   "self_edit_raw": "- Doctor Who ran for 26 seasons\n- Each weekly episode was part of a story (serial)\n- Notable exceptions included Dalek's Master Plan and The Trial of a Time Lord\n- 10-episode serials were notable exceptions\n- The War Games was notable exception\n- Season 23 had 14 episode serials\n- Doctor Who originally aired on BBC One\n- Notable exceptions included Dalek's Master Plan and The Trial of a Time Lord",
+   "self_edit_lines": 7,
+   "train_steps": 35,
+   "loss_first": 5.4525,
+   "loss_last": 4.956,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572800b03acd2414000df1f1",
+     "question": "How many seasons did the original Doctor Who run?",
+     "answers": [
+      "26"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f2",
+     "question": "When was the last episode of the original series?",
+     "answers": [
+      "6 December 1989"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f3",
+     "question": "How many episodes were in The Daleks' Master Plan?",
+     "answers": [
+      "12"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f4",
+     "question": "What is the name of a Time Lord that Doctor Who has fought?",
+     "answers": [
+      "The Master"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f5",
+     "question": "What was the focus of Season 20 of Doctor Who?",
+     "answers": [
+      "Black Guardian Trilogy"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 52.6
+  },
+  {
+   "passage_id": "56e7560937bdd419002c3e8b",
+   "title": "Teacher",
+   "self_edit_raw": "Implications:\n- Teacher: Alternative approaches exist for primary education.\n- United States: This is true throughout most of the United States.\n- Platoon system: Sometimes referred to as a \"platoon\" system.\n- Platoon: involves placing a group of students together in one class.\n- Platoon system: moves from one specialist to another for every subject.\n- Platoon system: places students in one class for every subject.\n- Platoon system: results in students learning from teachers who specialize in one subject.\n- Platoon system: tends to be more knowledgeable in that one area.\n- Platoon system: involves staying with the same group of peers for all classes.",
+   "self_edit_lines": 9,
+   "train_steps": 45,
+   "loss_first": 6.2887,
+   "loss_last": 12.1766,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56e7560937bdd419002c3e8b",
+     "question": "What type of approaches for primary school are available that are different than the norm?",
+     "answers": [
+      "alternative",
+      "platoon\" system"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8c",
+     "question": "What type of system takes students from one specialist to another for each subject?",
+     "answers": [
+      "platoon",
+      "platoon\" system"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8d",
+     "question": "In a platoon style teaching, what gives the children security?",
+     "answers": [
+      "staying with the same group of peers for all classes",
+      "by staying with the same group of peers for all classes"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8e",
+     "question": "The teacher's in a platoon style teaching are usually more _____?",
+     "answers": [
+      "knowledgeable"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8f",
+     "question": "What country is this teaching subject discussing?",
+     "answers": [
+      "United States"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 72.7
+  },
+  {
+   "passage_id": "56beca913aeaaa14008c946d",
+   "title": "Super_Bowl_50",
+   "self_edit_raw": "Implications from the passage:\n\n1. Carolina's 4:51 remaining time on the clock led to an opportunity to mount a game-winning drive.\n2. A 3rd-and-9 on the Carolina team's own 24-yard line set up a game-winning drive.\n3. The 24-yard line on the Carolina team's own 24-yard line was the goal line.\n4. The 24-yard line was a key spot for the Carolina team to get possession.\n5. The touchdown run by Anderson put Carolina up by 2 touchdowns.\n6. The 2-point conversion by Manning put Carolina up by 2 points.\n7. Carolina's possession was essentially put to bed by the time it went to the end zone.\n8. Denver's defense was kept out of the end zone for three plays, but a holding penalty on Josh Norman gave the Broncos a new set of downs.\n9. The 24–10 lead with 3:08 left showed that the game was almost over.\n10. The game was almost over when Anderson scored the winning touchdown.\n11. The game was almost over when Manning completed the pass to Bennie Fowler for a 2-point conversion.\n12. The game was almost over when the touchdown run by Anderson put Carolina up by 2 touchdowns.",
+   "self_edit_lines": 12,
+   "train_steps": 60,
+   "loss_first": 6.1531,
+   "loss_last": 1.7619,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56beca913aeaaa14008c946d",
+     "question": "On what yard line did Carolina begin with 4:51 left in the game?",
+     "answers": [
+      "24",
+      "their own 24"
+     ],
+     "prediction": "The game was almost over when the time was over.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946e",
+     "question": "Who fumbled the ball on 3rd-and-9?",
+     "answers": [
+      "Newton"
+     ],
+     "prediction": "The game was almost over when the touchdown run by Anderson put the game over by the time it went to the end.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946f",
+     "question": "What Panther defender was called for holding on third down?",
+     "answers": [
+      "Josh Norman",
+      "Norman"
+     ],
+     "prediction": "The game was almost over when the touchdown run by Anderson put to bed by the time it went to the end zone.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9470",
+     "question": "What player punched the ball in from the 2?",
+     "answers": [
+      "Anderson"
+     ],
+     "prediction": "The game was almost over when the touchdown run by Anderson put the game over by the time it went to the end zone.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.1
+    },
+    {
+     "id": "56beca913aeaaa14008c9471",
+     "question": "Who was the receiver on the successful 2-point conversion?",
+     "answers": [
+      "Bennie Fowler",
+      "Fowler"
+     ],
+     "prediction": "The on the clock's own 24-yard line was the goal line.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 87.3
+  },
+  {
+   "passage_id": "572963221d04691400779385",
+   "title": "Chloroplast",
+   "self_edit_raw": "Cryptophytes contain a red-algal derived chloroplast. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain a nucleomorph. Chloroplasts have four membranes. Chloroplasts synthesize ordinary starch. Chloroplasts contain",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 0.5309,
+   "loss_last": 0.1303,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572963221d04691400779385",
+     "question": "What is another word for cryptophytes?",
+     "answers": [
+      "cryptomonads"
+     ],
+     "prediction": "red-algal",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779386",
+     "question": "What kind of chloroplasts do cryptophytes have?",
+     "answers": [
+      "red-algal derived chloroplast",
+      "red-algal",
+      "red-algal derived"
+     ],
+     "prediction": "Red-algal chloroplasts.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "572963221d04691400779387",
+     "question": "What part of cryptophyte chloroplasts is similar to chlorarachniophytes?",
+     "answers": [
+      "nucleomorph"
+     ],
+     "prediction": "Nucleomorph.",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "572963221d04691400779388",
+     "question": "Where do cryptophyte chloroplasts store starch?",
+     "answers": [
+      "in granules found in the periplastid space",
+      "granules"
+     ],
+     "prediction": "Red-algal chloroplast.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779389",
+     "question": "How do cryptophyte chloroplasts arrange their pyrenoid and thylakoids?",
+     "answers": [
+      "stacks of two",
+      "in stacks of two"
+     ],
+     "prediction": "Cryptobionts contain a red-algal derived chloroplast.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 68.8
+  },
+  {
+   "passage_id": "571ccd9b5efbb31900334df8",
+   "title": "Oxygen",
+   "self_edit_raw": "The other major method of producing O\n2 gas involves passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen and delivers a gas stream that is 90% to 93% O\n2. Simultaneously, nitrogen gas is released from the other nitrogen-saturated zeolite bed, by reducing the chamber operating pressure and diverting part of the oxygen gas from the producer bed through it, in the reverse direction of flow. After a set cycle time the operation of the two beds is interchanged, thereby allowing for a continuous supply of gaseous oxygen to be pumped through a pipeline. This is known as pressure swing adsorption. Oxygen gas is increasingly obtained by these non-cryogenic technologies (see also the related vacuum swing adsorption).",
+   "self_edit_lines": 3,
+   "train_steps": 15,
+   "loss_first": 3.5814,
+   "loss_last": 0.2247,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "571ccd9b5efbb31900334df8",
+     "question": "What mechanism can be used to make oxygen?",
+     "answers": [
+      "zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen"
+     ],
+     "prediction": "Pass a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen and delivers a gas stream",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.8571428571428571
+    },
+    {
+     "id": "571ccd9b5efbb31900334df9",
+     "question": "What percentage of oxygen will a zeolite sieve produce?",
+     "answers": [
+      "90% to 93%"
+     ],
+     "prediction": "90%",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfa",
+     "question": "While producing oxygen, what gas does a zeolite sieve absorb?",
+     "answers": [
+      "nitrogen"
+     ],
+     "prediction": "Nitrogen",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfb",
+     "question": "What type of technology is the non organic separating of gases?",
+     "answers": [
+      "non-cryogenic"
+     ],
+     "prediction": "Pass a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen and delivers a gas stream",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfc",
+     "question": "How much is the sieve method of gas production used?",
+     "answers": [
+      "major method",
+      "increasingly"
+     ],
+     "prediction": "It is a method of producing O",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.25
+    }
+   ],
+   "seconds": 43.6
+  }
+ ]
+}

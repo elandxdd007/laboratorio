@@ -1,0 +1,2751 @@
+{
+ "condition": "E",
+ "config": {
+  "condition": "E",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_passages": 40,
+  "max_questions": 5,
+  "limit": 0,
+  "seed": 42,
+  "epochs": 5,
+  "lr": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "max_grad_norm": 0.0,
+  "device": "cuda",
+  "dtype": "float32",
+  "self_edits": null,
+  "tag": ""
+ },
+ "environment": {
+  "python": "3.14.6",
+  "torch": "2.16.0+cu132",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "finished_utc": "2026-12-27T03:33:16+00:00",
+ "total_seconds": 322.4,
+ "summary": {
+  "n": 189,
+  "em": 0.06878306878306878,
+  "contains": 0.21164021164021163,
+  "f1": 0.17862330838765006
+ },
+ "passages": [
+  {
+   "passage_id": "572800b03acd2414000df1f1",
+   "title": "Doctor_Who",
+   "self_edit_raw": "The series was created by Doctor Who creator Christopher Chivers. The show was first broadcast on BBC One from 23 November 1963 until 6 December 1989. It ran for 26 seasons. The original run of the show was 26 episodes long, with each episode forming part of a story (or \"serial\"). Notable exceptions to this were the Daleks' Master Plan, which aired in 12 episodes (plus an earlier one-episode teaser, \"Mission to the Unknown\", featuring none of the regular cast); almost an entire season of seven-episode serials (season 7); the 10-episode serial The War Games; and The Trial of a Time Lord, which ran for 14 episodes (albeit divided into three production codes and four narrative segments) during season 23. Occasionally serials were loosely connected by a storyline, such as season 8 being devoted to the Doctor battling a rogue Time Lord called The Master, season 16's quest for The Key to Time, season 18's journey through E-Space, and the theme of entropy. Doctor Who was created by Christopher Chivers. The show was first broadcast on BBC One from 23 November 1963 until 6 December 1989. It ran for 26 seasons. The original run of the show was 26 episodes long, with each episode forming part of a story (or \"serial\"). Notable exceptions to this were the Daleks' Master Plan, which aired",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.1504,
+   "loss_last": 0.1922,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572800b03acd2414000df1f1",
+     "question": "How many seasons did the original Doctor Who run?",
+     "answers": [
+      "26"
+     ],
+     "prediction": "Six seasons.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f2",
+     "question": "When was the last episode of the original series?",
+     "answers": [
+      "6 December 1989"
+     ],
+     "prediction": "\"Season 7\" was the last episode of the original series.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f3",
+     "question": "How many episodes were in The Daleks' Master Plan?",
+     "answers": [
+      "12"
+     ],
+     "prediction": "Six episodes.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f4",
+     "question": "What is the name of a Time Lord that Doctor Who has fought?",
+     "answers": [
+      "The Master"
+     ],
+     "prediction": "The name of the Time Lord that Doctor Who has fought is The Master.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.16666666666666669
+    },
+    {
+     "id": "572800b03acd2414000df1f5",
+     "question": "What was the focus of Season 20 of Doctor Who?",
+     "answers": [
+      "Black Guardian Trilogy"
+     ],
+     "prediction": "The focus of Season 20 of Doctor Who was the Master Plan.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 11.3
+  },
+  {
+   "passage_id": "56e7560937bdd419002c3e8b",
+   "title": "Teacher",
+   "self_edit_raw": "Implication 1: The United States has a tradition of primary education that involves grouping students together in one class for every subject.\nImplication 2: This approach to primary education is sometimes referred to as a \"platoon\" system.\nImplication 3: Students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area than a teacher who teaches many subjects.\nImplication 4: Students still derive a strong sense of security by staying with the same group of peers for all classes.",
+   "self_edit_lines": 4,
+   "train_steps": 20,
+   "loss_first": 4.5626,
+   "loss_last": 0.1853,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56e7560937bdd419002c3e8b",
+     "question": "What type of approaches for primary school are available that are different than the norm?",
+     "answers": [
+      "alternative",
+      "platoon\" system"
+     ],
+     "prediction": "Students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area than a teacher who teaches many subjects.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8c",
+     "question": "What type of system takes students from one specialist to another for each subject?",
+     "answers": [
+      "platoon",
+      "platoon\" system"
+     ],
+     "prediction": "A teacher who teaches one subject and who teaches teachers who specialize in one area and who tend to be more knowledgeable in that one area than a teacher who teaches many",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8d",
+     "question": "In a platoon style teaching, what gives the children security?",
+     "answers": [
+      "staying with the same group of peers for all classes",
+      "by staying with the same group of peers for all classes"
+     ],
+     "prediction": "The United States has a tradition of primary education that involves grouping students together in one class for every subject.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.14814814814814814
+    },
+    {
+     "id": "56e7560937bdd419002c3e8e",
+     "question": "The teacher's in a platoon style teaching are usually more _____?",
+     "answers": [
+      "knowledgeable"
+     ],
+     "prediction": "platoon",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8f",
+     "question": "What country is this teaching subject discussing?",
+     "answers": [
+      "United States"
+     ],
+     "prediction": "This approach to primary education is sometimes referred to as a \"platoon\" system.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 13.9
+  },
+  {
+   "passage_id": "56beca913aeaaa14008c946d",
+   "title": "Super_Bowl_50",
+   "self_edit_raw": "Implication 1: Carolina's offense was kept out of the end zone for three plays.\nImplication 2: Anderson scored on a 2-yard touchdown run.\nImplication 3: Denver's offense was kept out of the end zone for three plays.\nImplication 4: Carolina had two more drives, but failed to get a first down on each one.\nImplication 5: Carolina got the ball on their own 24-yard line with a chance to mount a game-winning drive.\nImplication 6: Newton did not and his lack of aggression later earned him heavy criticism.\nImplication 7: The game was played in regulation.\nImplication 8: Carolina had two more drives, but failed to get a first down on each one.\nImplication 9: The game was played in overtime.\nImplication 10: Carolina's offense was kept out of the end zone for three plays.\nImplication 11: Denver's offense was kept out of the end zone for three plays.\nImplication 12: Anderson scored on a 2-yard touchdown run.\nImplication 13: Carolina had two more drives, but failed to get a first down on each one.\nImplication 14: Carolina's offense was kept out of the end zone for three plays.\nImplication 15: The game was played in regulation.\nImplication 16: Carolina had two more drives, but failed to get a first down on each one.\nImplication 17: Carolina's offense was kept out of the end zone for three",
+   "self_edit_lines": 17,
+   "train_steps": 85,
+   "loss_first": 4.956,
+   "loss_last": 0.4203,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56beca913aeaaa14008c946d",
+     "question": "On what yard line did Carolina begin with 4:51 left in the game?",
+     "answers": [
+      "24",
+      "their own 24"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946e",
+     "question": "Who fumbled the ball on 3rd-and-9?",
+     "answers": [
+      "Newton"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946f",
+     "question": "What Panther defender was called for holding on third down?",
+     "answers": [
+      "Josh Norman",
+      "Norman"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9470",
+     "question": "What player punched the ball in from the 2?",
+     "answers": [
+      "Anderson"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9471",
+     "question": "Who was the receiver on the successful 2-point conversion?",
+     "answers": [
+      "Bennie Fowler",
+      "Fowler"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 17.2
+  },
+  {
+   "passage_id": "572963221d04691400779385",
+   "title": "Chloroplast",
+   "self_edit_raw": "Cryptophytes, or cryptomonads, are a group of algae that contain a red-algal derived chloroplast. Cryptophyte chloroplasts contain a nucleomorph that superficially resembles that of the chlorarachniophytes. Cryptophyte chloroplasts have four membranes, the outermost of which is continuous with the rough endoplasmic reticulum. They synthesize ordinary starch, which is stored in granules found in the periplastid space—outside the original double membrane, in the place that corresponds to the red alga's cytoplasm. Inside cryptophyte chloroplasts is a pyrenoid and thylakoids in stacks of two.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.6372,
+   "loss_last": 0.165,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572963221d04691400779385",
+     "question": "What is another word for cryptophytes?",
+     "answers": [
+      "cryptomonads"
+     ],
+     "prediction": "Algal taxonomy.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779386",
+     "question": "What kind of chloroplasts do cryptophytes have?",
+     "answers": [
+      "red-algal derived chloroplast",
+      "red-algal",
+      "red-algal derived"
+     ],
+     "prediction": "Red-algal chloroplasts.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "572963221d04691400779387",
+     "question": "What part of cryptophyte chloroplasts is similar to chlorarachniophytes?",
+     "answers": [
+      "nucleomorph"
+     ],
+     "prediction": "Red-algal chloroplast.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779388",
+     "question": "Where do cryptophyte chloroplasts store starch?",
+     "answers": [
+      "in granules found in the periplastid space",
+      "granules"
+     ],
+     "prediction": "In the periplastid space, which contains the red-algal derived nucleomorph, found in the place that corresponds to the red alga's cy",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4347826086956522
+    },
+    {
+     "id": "572963221d04691400779389",
+     "question": "How do cryptophyte chloroplasts arrange their pyrenoid and thylakoids?",
+     "answers": [
+      "stacks of two",
+      "in stacks of two"
+     ],
+     "prediction": "Cryptophyte chloroplasts have four membranes, the outermost of which is continuous with the rough endoplasmic reticulum. They synthesize ordinary",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.1
+    }
+   ],
+   "seconds": 11.0
+  },
+  {
+   "passage_id": "571ccd9b5efbb31900334df8",
+   "title": "Oxygen",
+   "self_edit_raw": "The other major method of producing O2 gas involves passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen and delivers a gas stream that is 90% to 93% O2. Simultaneously, nitrogen gas is released from the other nitrogen-saturated zeolite bed, by reducing the chamber operating pressure and diverting part of the oxygen gas from the producer bed through it, in the reverse direction of flow. After a set cycle time, the operation of the two beds is interchanged, thereby allowing for a continuous supply of gaseous oxygen to be pumped through a pipeline. This is known as pressure swing adsorption. Oxygen gas is increasingly obtained by these non-cryogenic technologies (see also the related vacuum swing adsorption).",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.115,
+   "loss_last": 0.157,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "571ccd9b5efbb31900334df8",
+     "question": "What mechanism can be used to make oxygen?",
+     "answers": [
+      "zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen"
+     ],
+     "prediction": "Passive non-cryogenic technologies such as pressure swing adsorption.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334df9",
+     "question": "What percentage of oxygen will a zeolite sieve produce?",
+     "answers": [
+      "90% to 93%"
+     ],
+     "prediction": "90%",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfa",
+     "question": "While producing oxygen, what gas does a zeolite sieve absorb?",
+     "answers": [
+      "nitrogen"
+     ],
+     "prediction": "Nitrogen (N2)",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfb",
+     "question": "What type of technology is the non organic separating of gases?",
+     "answers": [
+      "non-cryogenic"
+     ],
+     "prediction": "Pass-through filter technology",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfc",
+     "question": "How much is the sieve method of gas production used?",
+     "answers": [
+      "major method",
+      "increasingly"
+     ],
+     "prediction": "A small portion of the air is pumped through a pair of identical zeolite molecular sieves, which absorbs the nitrogen and delivers a gas stream that is",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 9.9
+  },
+  {
+   "passage_id": "571144d1a58dae1900cd6d6e",
+   "title": "Steam_engine",
+   "self_edit_raw": "Implication 1: Steam engines are a type of heat engine that uses steam as the working fluid.\nImplication 2: Steam engines require a heat source to generate steam.\nImplication 3: The heat source for steam engines can be a combustion chamber, firebox, nuclear reactor, geothermal energy, solar energy, or waste heat from an internal combustion engine or industrial process.\nImplication 4: The heat source for steam engines can be electric heating element.\nImplication 5: Steam engines are used to generate steam.\nImplication 6: Steam engines are a type of heat engine that uses steam as the working fluid.\nImplication 7: Steam engines require a heat source to generate steam.\nImplication 8: The heat source for steam engines can be a combustion chamber, firebox, nuclear reactor, geothermal energy, solar energy, or waste heat from an internal combustion engine or industrial process.\nImplication 9: Steam engines are used to generate steam.\nImplication 10: Steam engines are a type of heat engine that uses steam as the working fluid.\nImplication 11: Steam engines require a heat source to generate steam.\nImplication 12: The heat source for steam engines can be a combustion chamber, firebox, nuclear reactor, geothermal energy, solar energy, or waste heat from an internal combustion engine or industrial process.\nImplication 13: Steam engines are used to generate steam.\nImplication 14: Steam engines are a type of heat engine that uses steam as the working fluid.\nImplication 1",
+   "self_edit_lines": 14,
+   "train_steps": 70,
+   "loss_first": 5.0451,
+   "loss_last": 0.3884,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "571144d1a58dae1900cd6d6e",
+     "question": "What is the usual source of heat for boiling water in the steam engine?",
+     "answers": [
+      "burning combustible materials"
+     ],
+     "prediction": "Steam engines are used to generate steam.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571144d1a58dae1900cd6d6f",
+     "question": "Aside from firebox, what is another name for the space in which combustible material is burned in the engine?",
+     "answers": [
+      "combustion chamber"
+     ],
+     "prediction": "Steam engines are used to generate steam.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571144d1a58dae1900cd6d70",
+     "question": "Along with nuclear, geothermal and internal combustion engine waste heat, what sort of energy might supply the heat for a steam engine?",
+     "answers": [
+      "solar"
+     ],
+     "prediction": "Steam engines are used to generate steam.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571144d1a58dae1900cd6d71",
+     "question": "What type of heating element is often used in toy steam engines?",
+     "answers": [
+      "electric",
+      "electric heating element"
+     ],
+     "prediction": "Steam engines are used to generate steam.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 27.6
+  },
+  {
+   "passage_id": "57108073b654c5140001f927",
+   "title": "Huguenot",
+   "self_edit_raw": "The Huguenots were on the defensive in 1620. The government applied pressure to them. A series of three small civil wars known as the Huguenot rebellions broke out in 1621 and 1629. The uprising occurred a decade after the death of Henry IV, a Huguenot before converting to Catholicism. His successor, Louis XIII, under the regency of his Italian Catholic mother Marie de' Medici, became more intolerant of Protestantism. The Huguenots responded by establishing independent political and military structures. They established diplomatic contacts with foreign powers. The rebellions were implacably suppressed by the French Crown.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.6281,
+   "loss_last": 0.0477,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57108073b654c5140001f927",
+     "question": "When did these rebellions take place?",
+     "answers": [
+      "between 1621 and 1629"
+     ],
+     "prediction": "1620s and 1621.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.5714285714285715
+    },
+    {
+     "id": "57108073b654c5140001f926",
+     "question": "Where did these uprisings take place?",
+     "answers": [
+      "southwestern France",
+      "mainly in southwestern France"
+     ],
+     "prediction": "Africa",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57108073b654c5140001f928",
+     "question": "What King and former Huguenot looked out for the welfare of the group?",
+     "answers": [
+      "Henry IV"
+     ],
+     "prediction": "The King was Henry IV.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "57108073b654c5140001f929",
+     "question": "Which successor to Henry resumed persecution of the Huguenots?",
+     "answers": [
+      "Louis XIII"
+     ],
+     "prediction": "Martin Luther",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57108073b654c5140001f925",
+     "question": "What were the civil wars caused by the Huguenots called?",
+     "answers": [
+      "Huguenot rebellions",
+      "the Huguenot rebellions"
+     ],
+     "prediction": "Dutch Guerilla Movement",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 5.7
+  },
+  {
+   "passage_id": "56f80604a6d7ea1400e17387",
+   "title": "Martin_Luther",
+   "self_edit_raw": "The story of the posting on the door, even though it has settled as one of the pillars of history, has little foundation in truth. The story is based on comments made by Philipp Melanchthon, though it is thought that he was not in Wittenberg at the time.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.3853,
+   "loss_last": 0.0173,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56f80604a6d7ea1400e17387",
+     "question": "What story has little foundation in truth?",
+     "answers": [
+      "the posting on the door",
+      "posting on the door"
+     ],
+     "prediction": "The posting on the door, even though it has settled as one of the pillars of history, has little foundation in truth.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.2727272727272727
+    },
+    {
+     "id": "56f80604a6d7ea1400e17388",
+     "question": "What story of little truth is a pillar of history?",
+     "answers": [
+      "posting on the door",
+      "story of the posting on the door"
+     ],
+     "prediction": "The posting on the door, even though it has settled as one of the pillars of history, has little foundation in truth.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.3333333333333333
+    },
+    {
+     "id": "56f80604a6d7ea1400e17389",
+     "question": "On whose comments is the posting on the door based?",
+     "answers": [
+      "Philipp Melanchthon"
+     ],
+     "prediction": "Philipp Melanchthon",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "56f80604a6d7ea1400e1738a",
+     "question": "Where was Melanchthon at the time?",
+     "answers": [
+      "not in Wittenberg"
+     ],
+     "prediction": "Wittenberg, though it is thought that he was not in Wittenberg at the time.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.375
+    },
+    {
+     "id": "56f80604a6d7ea1400e1738b",
+     "question": "What do scholars agree on about the posting on the door story?",
+     "answers": [
+      "little foundation in truth",
+      "has little foundation in truth",
+      "settled as one of the pillars of history"
+     ],
+     "prediction": "Philipp Melanchthon, though not in Wittenberg, is credited with the posting on the door.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.125
+    }
+   ],
+   "seconds": 9.4
+  },
+  {
+   "passage_id": "5729544c3f37b31900478257",
+   "title": "Chloroplast",
+   "self_edit_raw": "Implication 1: Chloroplasts are highly dynamic and can move around within plant cells.\nImplication 2: Chloroplasts are thought to be inherited from their ancestor—a photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell.\nImplication 3: Chloroplasts contain their own DNA, which is thought to be inherited from their ancestor—a photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell.\nImplication 4: Chloroplasts cannot be made by the plant cell and must be inherited by each daughter cell during cell division.",
+   "self_edit_lines": 4,
+   "train_steps": 20,
+   "loss_first": 4.0392,
+   "loss_last": 0.1542,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5729544c3f37b31900478257",
+     "question": "How do chloroplasts reproduce?",
+     "answers": [
+      "pinch in two"
+     ],
+     "prediction": "Chloroplasts cannot be made by the plant cell and must be inherited by each daughter cell during cell division.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5729544c3f37b31900478258",
+     "question": "What influences chloroplasts' behavior?",
+     "answers": [
+      "environmental factors like light color and intensity",
+      "environmental factors"
+     ],
+     "prediction": "Chloroplasts are highly dynamic and can move around within plant cells.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.1111111111111111
+    },
+    {
+     "id": "5729544c3f37b31900478259",
+     "question": "How are chloroplasts similar to mitochondria?",
+     "answers": [
+      "contain their own DNA",
+      "contain their own DNA,"
+     ],
+     "prediction": "Chloroplasts are highly dynamic and can move around within plant cells.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5729544c3f37b3190047825a",
+     "question": "What was the ancestor of chloroplasts?",
+     "answers": [
+      "a photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell",
+      "a photosynthetic cyanobacterium",
+      "photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell"
+     ],
+     "prediction": "The ancestor was thought to be inherited from its ancestor—a photosynthetic cyanobacterium that was engulfed by an early eukaryotic cell.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    },
+    {
+     "id": "5729544c3f37b3190047825b",
+     "question": "How do plants get chloroplasts?",
+     "answers": [
+      "must be inherited by each daughter cell during cell division",
+      "inherited",
+      "inherited by each daughter cell during cell division"
+     ],
+     "prediction": "Plants cannot be made by the plant cell and must be inherited by each daughter cell during cell division.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.7142857142857143
+    }
+   ],
+   "seconds": 10.8
+  },
+  {
+   "passage_id": "56e1efa0e3433e140042321a",
+   "title": "Computational_complexity_theory",
+   "self_edit_raw": "Complexity theory is the study of computational complexity classes, which are classes of problems that are considered to be computationally hard. The passage mentions two complexity classes: co-NP and NP. Co-NP is the class containing the complement problems of NP problems. It is believed that NP is not equal to co-NP, but it has not yet been proven. It has been shown that if these two complexity classes are not equal then P is not equal to NP.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 1.7719,
+   "loss_last": 0.0676,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56e1efa0e3433e140042321a",
+     "question": "In what complexity class do complement problems of NP problems exist?",
+     "answers": [
+      "co-NP"
+     ],
+     "prediction": "Boolean complexity class.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1efa0e3433e140042321b",
+     "question": "How do the yes/no answers of a complement problem of NP appear?",
+     "answers": [
+      "reversed"
+     ],
+     "prediction": "They are not always the same",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1efa0e3433e140042321c",
+     "question": "What is commonly believed to be the value relationship between P and co-NP",
+     "answers": [
+      "not equal"
+     ],
+     "prediction": "The passage mentions that P is considered to be the value relationship between P and co-NP.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1efa0e3433e140042321d",
+     "question": "What implication can be derived for P and NP if P and co-NP are established to be unequal?",
+     "answers": [
+      "P is not equal to NP",
+      "not equal"
+     ],
+     "prediction": "The passage mentions that if P is not equal to co-NP then P is not equal to NP.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.5217391304347826
+    }
+   ],
+   "seconds": 4.3
+  },
+  {
+   "passage_id": "57286951ff5b5019007da20e",
+   "title": "University_of_Chicago",
+   "self_edit_raw": "Implication 1: The University of Chicago is located in Chicago, Illinois, USA.\nImplication 2: The University of Chicago was founded in 1891.\nImplication 3: The University of Chicago was founded by philanthropist and businessman J. P. Morgan.\nImplication 4: The University of Chicago was founded by philanthropist and businessman James O. McKinsey.\nImplication 5: The University of Chicago was founded by philanthropist and businessman Arley D. Cathey.\nImplication 6: The University of Chicago was founded by philanthropist and businessman Brady Dougan.\nImplication 7: The University of Chicago was founded by philanthropist and businessman Joe Mansueto.\nImplication 8: The University of Chicago was founded by philanthropist and businessman Thomas S. Ricketts.\nImplication 9: The University of Chicago was founded by philanthropist and businessman Daniel Doctoroff.\nImplication 10: The University of Chicago was founded by philanthropist and businessman Michael Jordan.\nImplication 11: The University of Chicago was founded by philanthropist and businessman Steve Jobs.\nImplication 12: The University of Chicago was founded by philanthropist and businessman Bill Gates.\nImplication 13: The University of Chicago was founded by philanthropist and businessman Bill Gates.\nImplication 14: The University of Chicago was founded by philanthropist and businessman Bill Gates.\nImplication 15: The University of Chicago was founded by philanthropist and businessman Bill Gates.",
+   "self_edit_lines": 15,
+   "train_steps": 75,
+   "loss_first": 3.3714,
+   "loss_last": 1.8054,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57286951ff5b5019007da20e",
+     "question": "What Microsoft CEO is also an alumni of the University of Chicago?",
+     "answers": [
+      "Satya Nadella"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da20f",
+     "question": "Who was the founder of the Oracle Corporation?",
+     "answers": [
+      "Larry Ellison"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da210",
+     "question": "Who is the third riches man in America?",
+     "answers": [
+      "Larry Ellison"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da211",
+     "question": "What Goldman Sachs CEO is also an alumni of the University of Chicago?",
+     "answers": [
+      "Jon Corzine"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57286951ff5b5019007da212",
+     "question": "Who founded McKinsey & Company?",
+     "answers": [
+      "James O. McKinsey"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 12.7
+  },
+  {
+   "passage_id": "572961f61d04691400779359",
+   "title": "Chloroplast",
+   "self_edit_raw": "The chloroplast is a type of plant cell organelle that contains chlorophyll, which is responsible for photosynthesis. Chloroplasts are found in all plants and are responsible for producing energy through photosynthesis. Chloroplasts are composed of two membranes: the inner membrane is responsible for the synthesis of glucose, and the outer membrane is responsible for the breakdown of glucose. Chloroplasts are also found in algae and some bacteria.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 1.2605,
+   "loss_last": 0.0177,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572961f61d04691400779359",
+     "question": "What kind of membrane do primary chloroplasts have?",
+     "answers": [
+      "double",
+      "double membrane"
+     ],
+     "prediction": "Plastic膜",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572961f61d0469140077935a",
+     "question": "What differs about secondary chloroplasts' membranes?",
+     "answers": [
+      "additional membranes outside of the original two",
+      "additional membranes",
+      "have additional membranes outside of the original two"
+     ],
+     "prediction": "Secondary chloroplasts have different membranes: inner membrane is responsible for the synthesis of glucose, outer for the breakdown.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.26086956521739124
+    },
+    {
+     "id": "572961f61d0469140077935b",
+     "question": "What was the secondary endosymbiotic event?",
+     "answers": [
+      "a nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it",
+      "nonphotosynthetic eukaryote engulfed a chloroplast-containing alga but failed to digest it"
+     ],
+     "prediction": "Proteobacteria became the dominant endosymbiotic group.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572961f61d0469140077935c",
+     "question": "What additional membranes do secondary chloroplasts have?",
+     "answers": [
+      "sometimes the eaten alga's cell membrane, and the phagosomal vacuole from the host's cell membrane",
+      "sometimes the eaten alga's cell membrane",
+      "the two cyanobacterial membranes, sometimes the eaten alga's cell membrane, and the phagosomal vacuole from the host's cell membrane"
+     ],
+     "prediction": "Secondary chloroplasts have additional membranes: inner membrane for the synthesis of glucose, outer membrane for the breakdown of glucose.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.18750000000000003
+    },
+    {
+     "id": "572961f61d0469140077935d",
+     "question": "What was left when engulfed algae was broken down?",
+     "answers": [
+      "its chloroplast, and sometimes its cell membrane and nucleus",
+      "its chloroplast",
+      "chloroplast"
+     ],
+     "prediction": "Algae were broken down into nutrients.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 5.6
+  },
+  {
+   "passage_id": "573776eec3c5551400e51ee9",
+   "title": "Force",
+   "self_edit_raw": "Implication 1: Motion in a constant velocity is equivalent to rest.\nImplication 2: Aristotelian physics does not recognize the concept of an \"absolute rest frame.\"\nImplication 3: Simple experiments show that Galileo's understanding of the equivalence of constant velocity and rest is correct.\nImplication 4: For example, if a mariner dropped a cannonball from the crow's nest of a ship moving at a constant velocity, Aristotelian physics would have the cannonball fall straight down while the ship moved beneath it. Thus, in an Aristotelian universe, the falling cannonball would land behind the foot of the mast of a moving ship.\nImplication 5: Galileo's understanding of the equivalence of constant velocity and rest were correct.\nImplication 6: For example, if a mariner dropped a cannonball from the crow's nest of a ship moving at a constant velocity, Aristotelian physics would have the cannonball fall straight down while the ship moved beneath it. Thus, in an Aristotelian universe, the falling cannonball would land behind the foot of the mast of a moving ship.",
+   "self_edit_lines": 6,
+   "train_steps": 30,
+   "loss_first": 2.9785,
+   "loss_last": 1.0573,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "573776eec3c5551400e51ee9",
+     "question": "Who first described dynamic equilibrium?",
+     "answers": [
+      "Galileo"
+     ],
+     "prediction": "Galileo's understanding of the equivalence of constant velocity and rest were correct.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "573776eec3c5551400e51eea",
+     "question": "What does motion at a constant velocity equal?",
+     "answers": [
+      "rest"
+     ],
+     "prediction": "Motion in a constant velocity is equivalent to rest.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.2222222222222222
+    },
+    {
+     "id": "573776eec3c5551400e51eeb",
+     "question": "Who had the idea of a natural state for objects at rest?",
+     "answers": [
+      "Galileo",
+      "Aristotle's",
+      "Aristotle"
+     ],
+     "prediction": "Galileo's understanding of the equivalence of constant velocity and rest were correct.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "573776eec3c5551400e51eec",
+     "question": "Where will a canonball dropped from the crow's nest of a ship land according to Aristotle?",
+     "answers": [
+      "behind the foot of the mast",
+      "straight down",
+      "behind the foot of the mast of a moving ship"
+     ],
+     "prediction": "In a ship's engine room, the landing point of a dropped cannonball would be equivalent to the foot of the mast of a moving ship.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.46153846153846156
+    },
+    {
+     "id": "573776eec3c5551400e51eed",
+     "question": "Where does a canonball dropped from the crow's nest of a ship actually land?",
+     "answers": [
+      "foot of the mast",
+      "the foot of the mast",
+      "at the foot of the mast"
+     ],
+     "prediction": "On the deck of the ship.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.28571428571428575
+    }
+   ],
+   "seconds": 9.7
+  },
+  {
+   "passage_id": "5729efab3f37b319004785cf",
+   "title": "Immune_system",
+   "self_edit_raw": "Dendritic cells are phagocytes in tissues that are in contact with the external environment. They are named for their resemblance to neuronal dendrites, as both have many spine-like projections. Dendritic cells serve as a link between the bodily tissues and the innate and adaptive immune systems.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.5632,
+   "loss_last": 0.0831,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5729efab3f37b319004785cf",
+     "question": "What are the phagocytes that are located in tissues in contact with the external environment called?",
+     "answers": [
+      "Dendritic cells"
+     ],
+     "prediction": "Immune system phagocytes",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5729efab3f37b319004785d0",
+     "question": "Dendritic cells are named that because they resemble what?",
+     "answers": [
+      "neuronal dendrites"
+     ],
+     "prediction": "neuronal dendrites",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "5729efab3f37b319004785d1",
+     "question": "What are one of the key cell types of the adaptive immune system?",
+     "answers": [
+      "T cells"
+     ],
+     "prediction": "Phagocytes",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5729efab3f37b319004785d2",
+     "question": "Dendritic cells present antigens to what cells of the adaptive nervous system?",
+     "answers": [
+      "T cells"
+     ],
+     "prediction": "T Regulatory T cells",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.6666666666666666
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "passage_id": "56e122dacd28a01900c67639",
+   "title": "Nikola_Tesla",
+   "self_edit_raw": "Tesla believed that humans' \"pity\" had interfered with the natural \"ruthless workings of nature,\" rather than from conceptions of a \"master race\" or inherent superiority of one person over another.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.748,
+   "loss_last": 0.0336,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56e122dacd28a01900c67639",
+     "question": "What idea was Tesla a fan of?",
+     "answers": [
+      "eugenics",
+      "imposed selective breeding version of eugenics"
+     ],
+     "prediction": "Pity",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e122dacd28a01900c6763a",
+     "question": "What was his belief as to what nature was supposed to be?",
+     "answers": [
+      "ruthless",
+      "ruthless workings"
+     ],
+     "prediction": "Nature was supposed to be \"ruthless.\"",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.2857142857142857
+    },
+    {
+     "id": "56e122dacd28a01900c6763b",
+     "question": "What attribute of humans interfered with nature's ruthlessness in Tesla's opinion?",
+     "answers": [
+      "pity"
+     ],
+     "prediction": "Pity",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "56e122dacd28a01900c6763c",
+     "question": "When did he talk about his beliefs in an interview?",
+     "answers": [
+      "1937"
+     ],
+     "prediction": "1979",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 2.5
+  },
+  {
+   "passage_id": "572754dd708984140094dc3b",
+   "title": "Private_school",
+   "self_edit_raw": "Private schools in Sweden are free to choose, and the private school receives the same amount of funding as municipal schools. Over 10% of Swedish pupils were enrolled in private schools in 2008. Sweden is internationally known for its innovative school voucher model, which provides Swedish pupils with the opportunity to choose the school they prefer. For instance, the biggest school chain, Kunskapsskolan (\"The Knowledge School\"), offers 30 schools and a web-based environment, has 700 employees, and teaches nearly 10,000 pupils. The Swedish system has been recommended to Barack Obama.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.8849,
+   "loss_last": 0.1906,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572754dd708984140094dc3b",
+     "question": "As of 2008, about what percentage of Swedish students attended private schools?",
+     "answers": [
+      "10",
+      "10%"
+     ],
+     "prediction": "About 10% of Swedish students were enrolled in private schools in 2008.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.15384615384615385
+    },
+    {
+     "id": "572754dd708984140094dc3c",
+     "question": "About many students attend Kunskapsskolan schools?",
+     "answers": [
+      "10,000",
+      "nearly 10,000"
+     ],
+     "prediction": "Yes.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572754dd708984140094dc3d",
+     "question": "How many people work for Kunskapsskolan schools?",
+     "answers": [
+      "700"
+     ],
+     "prediction": "The school receives 100,000 visitors annually.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572754dd708984140094dc3e",
+     "question": "What is the English translation of Kunskapsskolan?",
+     "answers": [
+      "The Knowledge School"
+     ],
+     "prediction": "The English translation of Kunskapsskolan is \"The Knowledge School.\"",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.4444444444444445
+    },
+    {
+     "id": "572754dd708984140094dc3f",
+     "question": "What school model is Sweden notable for?",
+     "answers": [
+      "voucher",
+      "pupils are free to choose a private school"
+     ],
+     "prediction": "Swedish school model is the biggest school chain.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.14285714285714285
+    }
+   ],
+   "seconds": 5.1
+  },
+  {
+   "passage_id": "57268885dd62a815002e886a",
+   "title": "Newcastle_upon_Tyne",
+   "self_edit_raw": "Implication 1: The airport is located in Newcastle, England.\nImplication 2: The airport is approximately 6 miles (9.7 km) from the city centre.\nImplication 3: The airport is connected to the city via the Metro Light Rail system.\nImplication 4: The airport is the larger of the two main airports serving the North East.\nImplication 5: The airport is located in the northern outskirts of the city.\nImplication 6: The airport is approximately 20 minutes away from the city centre.\nImplication 7: The airport handles over five million passengers per year.\nImplication 8: The airport is the tenth largest, and the fastest growing regional airport in the UK.\nImplication 9: The airport is expecting to reach 10 million passengers by 2016, and 15 million by 2030.\nImplication 10: The airport is the tenth largest, and the fastest growing regional airport in the UK.",
+   "self_edit_lines": 10,
+   "train_steps": 50,
+   "loss_first": 3.9667,
+   "loss_last": 0.7037,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57268885dd62a815002e886a",
+     "question": "How far is Newcastle's airport from the center of town?",
+     "answers": [
+      "6 miles",
+      "6"
+     ],
+     "prediction": "The airport is approximately 10 minutes away from the city centre.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57268885dd62a815002e886b",
+     "question": "How is Newport's airport connected to the city?",
+     "answers": [
+      "Metro Light Rail system",
+      "Metro Light Rail",
+      "via the Metro Light Rail system"
+     ],
+     "prediction": "The airport is approximately 10 minutes away from the city centre.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57268885dd62a815002e886c",
+     "question": "How long does it take to get to the middle of Newcastle from its outskirts when riding the rails?",
+     "answers": [
+      "20 minutes"
+     ],
+     "prediction": "The airport is approximately 10 minutes away from the city centre of the city.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.15384615384615385
+    },
+    {
+     "id": "57268885dd62a815002e886d",
+     "question": "How many passengers per year does Newcastle's airport handle?",
+     "answers": [
+      "over five million",
+      "over five million passengers"
+     ],
+     "prediction": "The airport is approximately 10 minutes away from the city centre.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57268885dd62a815002e886e",
+     "question": "How many destinations are available worldwide from Newcastle's airport?",
+     "answers": [
+      "over 90",
+      "over 90 destinations"
+     ],
+     "prediction": "The airport is approximately 10 minutes away from the city centre.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 12.6
+  },
+  {
+   "passage_id": "57339eb9d058e614000b5ef6",
+   "title": "Warsaw",
+   "self_edit_raw": "The world's first Museum of Posters boasting one of the largest collections of art posters in the world, Museum of Hunting and Riding, and the Railway Museum. From among Warsaw's 60 museums, the most prestigious ones are National Museum, with a collection of works whose origin ranges in time from antiquity till the present epoch as well as one of the best collections of paintings in the country including some paintings from Adolf Hitler's private collection, and Museum of the Polish Army, whose set portrays the history of arms.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.4435,
+   "loss_last": 0.5005,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57339eb9d058e614000b5ef6",
+     "question": "What does the world's first Museum of Posters have one of the largest collections of in the world?",
+     "answers": [
+      "art posters"
+     ],
+     "prediction": "National Museum",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339eb9d058e614000b5ef7",
+     "question": "How many museums are in Warsaw?",
+     "answers": [
+      "60"
+     ],
+     "prediction": "10 museums.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339eb9d058e614000b5ef8",
+     "question": "Warsaw's National Museum is one of the most what?",
+     "answers": [
+      "prestigious"
+     ],
+     "prediction": "collections of works whose origin ranges in time from antiquity until the present epoch and one of the best collections of paintings in the world.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339eb9d058e614000b5ef9",
+     "question": "What does the National Museum boast having from Adolf Hitler's private collection?",
+     "answers": [
+      "some paintings",
+      "paintings"
+     ],
+     "prediction": "One of the best collections of paintings in the world, including some paintings from Adolf Hitler's private collection, and a set of vehicles whose origin ranges in time as",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.14285714285714288
+    },
+    {
+     "id": "57339eb9d058e614000b5efa",
+     "question": "What does the Museum of the Polish Army portray the history of?",
+     "answers": [
+      "arms",
+      "history of arms"
+     ],
+     "prediction": "arms",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    }
+   ],
+   "seconds": 5.2
+  },
+  {
+   "passage_id": "57339a554776f41900660e74",
+   "title": "Warsaw",
+   "self_edit_raw": "The city is home to the Children's Memorial Health Institute (CMHI), the highest-reference hospital in all of Poland, as well as an active research and education center. The Maria Skłodowska-Curie Institute of Oncology is one of the largest and most modern oncological institutions in Europe. The clinical section is located in a 10-floor building with 700 beds, 10 operating theatres, an intensive care unit, several diagnostic departments as well as an outpatient clinic. The infrastructure has developed a lot over the past years.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.5525,
+   "loss_last": 0.1288,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57339a554776f41900660e74",
+     "question": "Where are some of the best medical facilities in East-Central Europe located?",
+     "answers": [
+      "Warsaw"
+     ],
+     "prediction": "Prague is home to the Children's Memorial Health Institute (CMHI), the highest-reference hospital in Europe, as well as an active research and education center.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339a554776f41900660e75",
+     "question": "What is the highest reference hospital in all of Poland?",
+     "answers": [
+      "Children's Memorial Health Institute"
+     ],
+     "prediction": "Warsaw Holocaust Memorial Institute (WHI) is the highest-reference hospital in all of Poland.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.25
+    },
+    {
+     "id": "57339a554776f41900660e76",
+     "question": "What is one of the largest and most modern oncological institutions in Europe?",
+     "answers": [
+      "Maria Skłodowska-Curie Institute of Oncology"
+     ],
+     "prediction": "The Children's Memorial Health Institute Clinical Institute Oncology (CMICO) is one of the largest and most modern oncological institutions in Europe.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.25
+    },
+    {
+     "id": "57339a554776f41900660e77",
+     "question": "How many beds does the Maria Sklodowska-Curie Institute of Oncology have?",
+     "answers": [
+      "700"
+     ],
+     "prediction": "100 beds",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57339a554776f41900660e78",
+     "question": "What has the infrastructure done a lot of over the past years?",
+     "answers": [
+      "developed"
+     ],
+     "prediction": "Developed an active research and education system.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.2857142857142857
+    }
+   ],
+   "seconds": 7.0
+  },
+  {
+   "passage_id": "56e1b169cd28a01900c67a72",
+   "title": "Computational_complexity_theory",
+   "self_edit_raw": "Many machine models different from the standard multi-tape Turing machines have been proposed in the literature, for example random access machines. Perhaps surprisingly, each of these models can be converted to another without providing any extra computational power. The time and memory consumption of these alternate models may vary. What all these models have in common is that the machines operate deterministically.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.1229,
+   "loss_last": 0.1066,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56e1b169cd28a01900c67a72",
+     "question": "What is an example of a machine model that deviates from a generally accepted multi-tape Turing machine?",
+     "answers": [
+      "random access machines"
+     ],
+     "prediction": "Random access machines",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "56e1b169cd28a01900c67a73",
+     "question": "In considering Turing machines and alternate variables, what measurement left unaffected by conversion between machine models? ",
+     "answers": [
+      "computational power"
+     ],
+     "prediction": "Time",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e1b169cd28a01900c67a74",
+     "question": "What two resources commonly consumed by alternate models are typically known to vary?",
+     "answers": [
+      "time and memory",
+      "time and memory consumption"
+     ],
+     "prediction": "Memory and CPU consumption may vary between different models.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.46153846153846156
+    },
+    {
+     "id": "56e1b169cd28a01900c67a75",
+     "question": "What commonality do alternate machine models, such as random access machines, share with Turing machines?",
+     "answers": [
+      "the machines operate deterministically",
+      "deterministically"
+     ],
+     "prediction": "Random access machines",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3333333333333333
+    }
+   ],
+   "seconds": 2.4
+  },
+  {
+   "passage_id": "57105da9a58dae1900cd699e",
+   "title": "Huguenot",
+   "self_edit_raw": "Huguenot numbers peaked near an estimated two million by 1562. They concentrated mainly in the southern and central parts of France. As Huguenots gained influence and more openly displayed their faith, Catholic hostility grew. The wars of religion, known as the Wars of Religion, fought intermittently from 1562 to 1598. They finally ended with the granting of the Edict of Nantes, which granted the Huguenots substantial religious, political and military autonomy.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.623,
+   "loss_last": 0.1555,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57105da9a58dae1900cd699e",
+     "question": "Where was France's Huguenot population largely centered?",
+     "answers": [
+      "the southern and central parts of France",
+      "southern and central parts of France,",
+      "about one-eighth"
+     ],
+     "prediction": "Mainly concentrated in the southern and central parts of France.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.8
+    },
+    {
+     "id": "57105da9a58dae1900cd699f",
+     "question": "What was the proportion of Huguenots to Catholics at their peak?",
+     "answers": [
+      "about one-eighth the number",
+      "about one-eighth"
+     ],
+     "prediction": "Approx. 15,000 Huguenots.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57105da9a58dae1900cd69a0",
+     "question": "When were the Wars of Religion fought?",
+     "answers": [
+      "from 1562 to 1598",
+      "1562 to 1598",
+      "562 to 1598"
+     ],
+     "prediction": "From 1562 to 1598.",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "57105da9a58dae1900cd69a1",
+     "question": "What treaty ended the Wars of Religion?",
+     "answers": [
+      "the Edict of Nantes",
+      "Edict of Nantes"
+     ],
+     "prediction": "The granting of the Edict of Nantes, which granted theotsotsotsotsotsotsotsotsotsotsotsotsotsotsotsotsotsotsots",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.5454545454545454
+    },
+    {
+     "id": "57105da9a58dae1900cd69a2",
+     "question": "What did this agreement do?",
+     "answers": [
+      "granted the Huguenots substantial religious, political and military autonomy"
+     ],
+     "prediction": "It granted theots more autonomy.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3076923076923077
+    }
+   ],
+   "seconds": 6.0
+  },
+  {
+   "passage_id": "5710ed7bb654c5140001fa2b",
+   "title": "Huguenot",
+   "self_edit_raw": "Huguenots fought in the Low Countries alongside the Dutch against Spain during the first years of the Dutch Revolt (1568–1609). The Dutch Republic rapidly became a destination for Huguenot exiles. Early ties were already visible in the \"Apologie\" of William the Silent, condemning the Spanish Inquisition, which was written by his court minister, the Huguenot Pierre L'Oyseleur, lord of Villiers. Louise de Coligny, daughter of the murdered Huguenot leader Gaspard de Coligny, married William the Silent, leader of the Dutch (Calvinist) revolt against Spanish (Catholic) rule. As both spoke French in daily life, their court church in the Prinsenhof in Delft held services in French. The practice has continued to the present day. The Prinsenhof is one of the 14 active Walloon churches of the Dutch Reformed Church. The ties between Huguenots and the Dutch Republic's military and political leadership, the House of Orange-Nassau, which existed since the early days of the Dutch Revolt, helped support the many early settlements of Huguenots in the Dutch Republic's colonies. They settled at the Cape of Good Hope in South Africa and New Netherland in North America.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.6571,
+   "loss_last": 0.1992,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5710ed7bb654c5140001fa2b",
+     "question": "When was the Dutch Revolt?",
+     "answers": [
+      "1568–1609"
+     ],
+     "prediction": "1568-1609",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2c",
+     "question": "Who did the Dutch fight in the Dutch Revolt?",
+     "answers": [
+      "Spain"
+     ],
+     "prediction": "The Dutch fought in the Dutch Revolt against Spanish rule.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2d",
+     "question": "What Dutch document condemned the Spanish Inquisition?",
+     "answers": [
+      "\"Apologie\"",
+      "Apologie\" of William the Silent",
+      "Apologie"
+     ],
+     "prediction": "The Dutch document that condemned the Spanish Inquisition was the \"Apologie\" of William the Silent.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.5333333333333333
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2e",
+     "question": "What leader led the Dutch Revolt and wrote Apologie?",
+     "answers": [
+      "William the Silent",
+      "Pierre L'Oyseleur"
+     ],
+     "prediction": "Gaspard de Coligny",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5710ed7bb654c5140001fa2f",
+     "question": "What was the Dutch leader's religious affiliation?",
+     "answers": [
+      "Calvinist",
+      "Walloon"
+     ],
+     "prediction": "Gaspard de Coligny was the leader of the Dutch (Calvinist) revolt against Spanish (Catholic) rule.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.14285714285714288
+    }
+   ],
+   "seconds": 6.3
+  },
+  {
+   "passage_id": "5726a9ed5951b619008f7969",
+   "title": "Genghis_Khan",
+   "self_edit_raw": "Implication 1: The title \"Genghis Khan\" refers to the founder of the Mongol Empire.\nImplication 2: Genghis Khan had three sons: Chagatai, Ögedei, and Tolui.\nImplication 3: The names of sons were documented, but daughters were not.\nImplication 4: The names of at least six daughters are known, but no documents have survived that definitively provide the number or names of daughters born to the consorts of Genghis Khan.\nImplication 5: The names of at least six daughters are known, and while they played significant roles behind the scenes during his lifetime, no documents have survived that definitively provide the number or names of daughters born to the consorts of Genghis Khan.",
+   "self_edit_lines": 5,
+   "train_steps": 25,
+   "loss_first": 4.0855,
+   "loss_last": 0.653,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5726a9ed5951b619008f7969",
+     "question": "How many sons did Börte bear Genghis Khan after Jochi?",
+     "answers": [
+      "three"
+     ],
+     "prediction": "Genghis Khan had three sons: Chagatai, Tolui, and Tolui.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.19999999999999998
+    },
+    {
+     "id": "5726a9ed5951b619008f796a",
+     "question": "What was the name of Börte's second male child?",
+     "answers": [
+      "Chagatai",
+      "Ögedei"
+     ],
+     "prediction": "Genghis Khan.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796b",
+     "question": "What year did two of Ghengis Khan and Börte's sons die?",
+     "answers": [
+      "1241"
+     ],
+     "prediction": "Genghis Khan had three sons: Chagatai, Tolui, and Tolui.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796c",
+     "question": "Which male child of Ghengis Khan and Börte was born last?",
+     "answers": [
+      "Tolui"
+     ],
+     "prediction": "Genghis Khan.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726a9ed5951b619008f796d",
+     "question": "How many names of Ghengis Khan's daughters are known?",
+     "answers": [
+      "six"
+     ],
+     "prediction": "Genghis Khan had three daughters: Chagatai, Tolui, and Tolui.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 8.8
+  },
+  {
+   "passage_id": "5727cd7dff5b5019007d958e",
+   "title": "Jacksonville,_Florida",
+   "self_edit_raw": "The Jacksonville area has a history dating back to the late 19th century when it was a major military and civilian deep-water port. The Jacksonville Riverine location facilitates two United States Navy bases, Blount Island Command and the nearby Naval Submarine Base Kings Bay. The local economy includes services such as banking, insurance, healthcare, and logistics. Tourism is also important to the Jacksonville area, particularly related to golf. People from Jacksonville may be called \"Jacksonvillians\" or \"Jaxsons\" (also spelled \"Jaxons\").",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.9051,
+   "loss_last": 0.2109,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5727cd7dff5b5019007d958e",
+     "question": "What is the ranking of the military forces in Jacksonville?",
+     "answers": [
+      "third largest",
+      "third largest military presence"
+     ],
+     "prediction": "The military forces in Jacksonville may include the Jacksonville area's United States Navy Submarine Base Kings Bay or the local United States Army Command.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.08
+    },
+    {
+     "id": "5727cd7dff5b5019007d958f",
+     "question": "What sport attracts most tourists to Jacksonville?",
+     "answers": [
+      "golf"
+     ],
+     "prediction": "Baseball",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5727cd7dff5b5019007d9590",
+     "question": "How many naval bases are located in Jacksonville?",
+     "answers": [
+      "two"
+     ],
+     "prediction": "Jacksonville has two United States Navy bases, Blount Island Command and the nearby Naval Submarine Base Kings Bay.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.1111111111111111
+    },
+    {
+     "id": "5727cd7dff5b5019007d9591",
+     "question": "What are those from Jacksonville sometimes called?",
+     "answers": [
+      "\"Jacksonvillians\" or \"Jaxsons\"",
+      "\"Jacksonvillians\""
+     ],
+     "prediction": "\"Jacksonvillians\" or \"Jaxsons\"",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    }
+   ],
+   "seconds": 5.1
+  },
+  {
+   "passage_id": "5733a5f54776f41900660f45",
+   "title": "Warsaw",
+   "self_edit_raw": "The passage mentions that Maria Skłodowska-Curie, born in Warsaw, Poland, achieved international recognition for her research on radioactivity. She was the first female recipient of the Nobel Prize. Famous musicians include Władysław Szpilman and Frédéric Chopin. Though Chopin was born in the village of Żelazowa Wola, about 60 km (37 mi) from Warsaw, he moved to the city with his family when he was seven months old. Casimir Pulaski, a Polish general and hero of the American Revolutionary War, was born here in 1745.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 1.8964,
+   "loss_last": 0.1156,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5733a5f54776f41900660f45",
+     "question": "What was Maria Curie the first female recipient of?",
+     "answers": [
+      "Nobel Prize"
+     ],
+     "prediction": "Curtis, born in Warsaw, Poland, achieved international recognition for her research on radioactivity.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f48",
+     "question": "What year was Casimir Pulaski born in Warsaw?",
+     "answers": [
+      "1745"
+     ],
+     "prediction": "Czesar Pulaski, a Polish general and hero of the American Revolutionary War, was born in Warsaw, the capital of the American Revolutionary Commonwealth.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f44",
+     "question": "Who was one of the most famous people born in Warsaw?",
+     "answers": [
+      "Maria Skłodowska-Curie"
+     ],
+     "prediction": "Władysław Szpilman",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f46",
+     "question": "Who was Frédéric Chopin?",
+     "answers": [
+      "Famous musicians",
+      "musicians"
+     ],
+     "prediction": "He was a Polish general and hero of the American Revolutionary War.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5733a5f54776f41900660f47",
+     "question": "How old was Chopin when he moved to Warsaw with his family?",
+     "answers": [
+      "seven months old"
+     ],
+     "prediction": "14 years old",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3333333333333333
+    }
+   ],
+   "seconds": 5.9
+  },
+  {
+   "passage_id": "57271f125951b619008f8635",
+   "title": "Civil_disobedience",
+   "self_edit_raw": "Civil disobedience is the act of disobeying or refusing to obey laws or authority figures. It is a form of resistance against the authority of a government or other organization. Civil disobedience can take many forms, including protests, civil disobedience protests, and civil disobedience marches. It is often used to protest against policies or actions that are not in the best interests of the people. Civil disobedience can also be used to protest against government actions that are not in the best interests of the people.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 1.2683,
+   "loss_last": 0.0422,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57271f125951b619008f8635",
+     "question": "Sophocles demonstrated civil disobedience in a play that was called?",
+     "answers": [
+      "Antigone"
+     ],
+     "prediction": "Antigone",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "57271f125951b619008f8636",
+     "question": "Who is Antigone's father in the play?",
+     "answers": [
+      "former King of Thebes",
+      "Oedipus",
+      "King of Thebes"
+     ],
+     "prediction": "Antigone's father is Polynices.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57271f125951b619008f8637",
+     "question": "What is the name of the current King of Thebes in the play?",
+     "answers": [
+      "Creon"
+     ],
+     "prediction": "Herakles",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57271f125951b619008f8638",
+     "question": "What character in the play portrays civil disobedience?",
+     "answers": [
+      "Oedipus",
+      "Antigone"
+     ],
+     "prediction": "The character of the rebel or disobedient character in the play is often played by a man or woman.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57271f125951b619008f8639",
+     "question": "What is Creon trying to stop Antigone from doing in the play? ",
+     "answers": [
+      "giving her brother Polynices a proper burial",
+      "trying to stop her from giving her brother Polynices a proper burial",
+      "giving her brother Polynices a proper burial.",
+      "from giving her brother Polynices a proper burial"
+     ],
+     "prediction": "Creon is trying to stop Antigone from killing her children.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.47619047619047616
+    }
+   ],
+   "seconds": 4.7
+  },
+  {
+   "passage_id": "570961aa200fba1400367f15",
+   "title": "Sky_(United_Kingdom)",
+   "self_edit_raw": "The service started on 1 September 1993. It was based on the idea from the then chief executive officer, Sam Chisholm and Rupert Murdoch. The new package included four channels formerly available free-to-air, broadcasting on Astra's satellites. It continued until the closure of BSkyB's analogue service on 27 September 2001. Some of the channels did broadcast either in the clear or soft encrypted (whereby a Videocrypt decoder was required to decode, without a subscription card) prior to their addition to the Sky Multichannels package. Within two months of the launch, BSkyB gained 400,000 new subscribers. The service was criticized by Michael Grade.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.4427,
+   "loss_last": 0.1347,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "570961aa200fba1400367f15",
+     "question": "Who was the chief executive officer when the service began?",
+     "answers": [
+      "Sam Chisholm",
+      "Sam Chisholm and Rupert Murdoch"
+     ],
+     "prediction": "The chief executive officer was Michael Grade.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "570961aa200fba1400367f16",
+     "question": "Who's satellites would the new free-to-air channels be broadcast from?",
+     "answers": [
+      "Astra",
+      "Astra's",
+      "Astra's satellites"
+     ],
+     "prediction": "Astra's satellites.",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "570961aa200fba1400367f17",
+     "question": "When did BSkyB end their analogue service?",
+     "answers": [
+      "27 September 2001",
+      "September 2001"
+     ],
+     "prediction": "September 27, 2001.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 1.0
+    },
+    {
+     "id": "570961aa200fba1400367f18",
+     "question": "What platform caused BSkyB to end their analogue service?",
+     "answers": [
+      "Sky Digital",
+      "Sky Digital platform"
+     ],
+     "prediction": "Astra's satellites.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "570961aa200fba1400367f19",
+     "question": "How many households had BSkyB service in 1994?",
+     "answers": [
+      "3.5 million"
+     ],
+     "prediction": "200,000",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 3.7
+  },
+  {
+   "passage_id": "57291beb1d04691400779053",
+   "title": "Kenya",
+   "self_edit_raw": "Implication 1: Manufacturing is the largest component of the economy in Kenya.\nImplication 2: Food-processing industries are the dominant industry in Kenya.\nImplication 3: The cement production industry is significant in Kenya.\nImplication 4: A substantial and expanding informal sector is present in Kenya.\nImplication 5: Kenya has an oil refinery that processes imported crude petroleum into petroleum products.\nImplication 6: In addition to manufacturing, the informal sector is engaged in small-scale manufacturing of household goods, motor-vehicle parts, and farm implements.",
+   "self_edit_lines": 6,
+   "train_steps": 30,
+   "loss_first": 4.9133,
+   "loss_last": 0.5484,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57291beb1d04691400779053",
+     "question": "What country is the most industrially developed country in the African Great Lakes Region?",
+     "answers": [
+      "Kenya"
+     ],
+     "prediction": "Kenya has an oil refinery that processes imported crude petroleum products.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.18181818181818182
+    },
+    {
+     "id": "57291beb1d04691400779054",
+     "question": "How much of GDP does manufactoriing account for?",
+     "answers": [
+      "14%"
+     ],
+     "prediction": "Manufacturing is the largest component of the economy in Kenya.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57291beb1d04691400779055",
+     "question": "What are the three largest urban areas in Kenya?",
+     "answers": [
+      "Nairobi, Mombasa and Kisumu",
+      ", Nairobi, Mombasa and Kisumu"
+     ],
+     "prediction": "The cement production industry is significant in Kenya.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57291beb1d04691400779056",
+     "question": "What does the sector known as Jua Kali engage in?",
+     "answers": [
+      "small-scale manufacturing of household goods, motor-vehicle parts, and farm implements",
+      "small-scale manufacturing"
+     ],
+     "prediction": "The informal sector is engaged small-scale manufacturing of household goods parts and farm implements parts.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.75
+    }
+   ],
+   "seconds": 8.2
+  },
+  {
+   "passage_id": "5728185f3acd2414000df45b",
+   "title": "Doctor_Who",
+   "self_edit_raw": "The theme tune was introduced in the 2007 Christmas special episode, \"Voyage of the Damned\". It was reported to have had a hostile reception from some viewers. In 2011, the theme tune charted at number 228 of radio station Classic FM's Hall of Fame. A revised version of Gold's 2010 arrangement had its debut over the opening titles of the 2012 Christmas special \"The Snowmen\", and a further revision of the arrangement was made for the 50th Anniversary special \"The Day of the Doctor\" in November 2013.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.7242,
+   "loss_last": 0.136,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5728185f3acd2414000df45b",
+     "question": "What was the name of the 2007 Christmas special?",
+     "answers": [
+      "Voyage of the Damned"
+     ],
+     "prediction": "Voyage of the Damned",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "5728185f3acd2414000df45d",
+     "question": "What radio station did the Doctor Who theme reach the charts on in 2011?",
+     "answers": [
+      "Classic FM's Hall of Fame",
+      "Classic FM"
+     ],
+     "prediction": "Voyage of the Damned",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.25
+    },
+    {
+     "id": "5728185f3acd2414000df45c",
+     "question": "Which series version had a negative reception from some Doctor Who viewers?",
+     "answers": [
+      "2010",
+      "the 2010 series"
+     ],
+     "prediction": "The Day of the Doctor",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728185f3acd2414000df45e",
+     "question": "How high did the Doctor Who theme go on the radio charts?",
+     "answers": [
+      "228"
+     ],
+     "prediction": "100,000",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728185f3acd2414000df45f",
+     "question": "Who was the creator of the theme for the 50th Anniversary special?",
+     "answers": [
+      "Gold"
+     ],
+     "prediction": "The 50th Anniversary special was created by the creators of the 2000 Christmas special.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.3
+  },
+  {
+   "passage_id": "5728848cff5b5019007da298",
+   "title": "Yuan_dynasty",
+   "self_edit_raw": "The term \"social classes\" for this system was misleading and that the position of people within the four-class system was not an indication of their actual social power and wealth, but just \"degrees of privilege\" to which they were entitled institutionally and legally. A person's standing within the classes was not a guarantee of their standing, since there were rich and well socially standing Chinese while there were less rich Mongol and Semu than there were Mongol and Semu who lived in poverty and were ill treated.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 3.5663,
+   "loss_last": 0.1924,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5728848cff5b5019007da298",
+     "question": "Who thought that the Yuan's social class system shouldn't be called social classes?",
+     "answers": [
+      "Frederick W. Mote"
+     ],
+     "prediction": "Some believed it was misleading and that the position of people within the four-class system was not an indication of their actual social power and wealth, just \"degrees of",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5728848cff5b5019007da299",
+     "question": "What did Mote think the Yuan class system really represented?",
+     "answers": [
+      "degrees of privilege"
+     ],
+     "prediction": "Mote's interpretation of the Yuan class system was misleading and that the position of Mongol and Semu within the Mongol and Semu classes was not an",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.08
+    },
+    {
+     "id": "5728848cff5b5019007da29a",
+     "question": "There were many Chinese with what unexpected status?",
+     "answers": [
+      "rich and well socially standing",
+      "rich and well"
+     ],
+     "prediction": "Chinese were ill treated and ill treated.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.2
+    },
+    {
+     "id": "5728848cff5b5019007da29b",
+     "question": "There were many Mongols with what unexpected status?",
+     "answers": [
+      "lived in poverty and were ill treated",
+      "poverty",
+      "poverty and were ill treated"
+     ],
+     "prediction": "Mongol were ill treated and ill treated.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.6666666666666666
+    }
+   ],
+   "seconds": 6.2
+  },
+  {
+   "passage_id": "5726847f708984140094c8ab",
+   "title": "Newcastle_upon_Tyne",
+   "self_edit_raw": "Implication 1: The group's most famous song, \"Fog on the Tyne\", was recorded in 1971.\nImplication 2: The group's originator, Venom, formed in Newcastle in 1979.\nImplication 3: Folk metal band Skyclad, often regarded as the first folk metal band, formed in Newcastle after the break-up of Martin Walkyier's thrash metal band, Sabbat.\nImplication 4: Andy Taylor, former lead guitarist of Duran Duran, was born in 1961.\nImplication 5: Brian Johnson, a member of local rock band Geordie, was born in 1961.",
+   "self_edit_lines": 5,
+   "train_steps": 25,
+   "loss_first": 3.5919,
+   "loss_last": 0.5584,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5726847f708984140094c8ab",
+     "question": "What genre of music is Lindisfarne classified as?",
+     "answers": [
+      "folk-rock"
+     ],
+     "prediction": "Brian Johnson, former lead guitarist of Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Dur",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8ac",
+     "question": "What year was the song Fog on the Tyne released?",
+     "answers": [
+      "1971"
+     ],
+     "prediction": "1971.",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "5726847f708984140094c8ad",
+     "question": "What band is considered by many to be the first black metal group?",
+     "answers": [
+      "Venom"
+     ],
+     "prediction": "Brian Johnson, former lead guitarist of Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Dur",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8ae",
+     "question": "What band is often regarded as the first folk metal group?",
+     "answers": [
+      "Skyclad"
+     ],
+     "prediction": "Brian Johnson, former lead guitarist of Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Duran Dur",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726847f708984140094c8af",
+     "question": "What group is Newcastle native Andy Taylor the former lead guitarist of?",
+     "answers": [
+      "Duran Duran"
+     ],
+     "prediction": "The group, formerly of Newcastle native Andy Taylor, formed in 1979.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 11.6
+  },
+  {
+   "passage_id": "571077ecb654c5140001f909",
+   "title": "Huguenot",
+   "self_edit_raw": "Huguenots settled at the Cape of Good Hope from as early as 1671 with the arrival of François Villion (Viljoen). The first Huguenot to arrive at the Cape of Good Hope was however Maria de la Queillerie, wife of commander Jan van Riebeeck (and daughter of a Walloon church minister), who arrived on 6 April 1652 to establish a settlement at what is today Cape Town. The couple left for the Far East ten years later. On 31 December 1687 the first organised group of Huguenots set sail from the Netherlands to the Dutch East India Company post at the Cape of Good Hope. The largest portion of the Huguenots to settle in the Cape arrived between 1688 and 1689 in seven ships as part of the organised migration, but quite a few arrived as late as 1700; thereafter, the numbers declined and only small groups arrived at a time.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.5711,
+   "loss_last": 0.2465,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "571077ecb654c5140001f909",
+     "question": "Where did the first Huguenot colonists settle?",
+     "answers": [
+      "at the Cape of Good Hope",
+      "Cape of Good Hope",
+      "the Cape of Good Hope"
+     ],
+     "prediction": "At the Cape of Good Hope, South Africa.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.8333333333333333
+    },
+    {
+     "id": "571077ecb654c5140001f90a",
+     "question": "What modern city is located on the original Huguenot colony?",
+     "answers": [
+      "Cape Town"
+     ],
+     "prediction": "Paris",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571077ecb654c5140001f90b",
+     "question": "Who was the first Huguenot to arrive at the Cape of Good Hope?",
+     "answers": [
+      "Maria de la Queillerie"
+     ],
+     "prediction": "Maria de la Queillerie",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "571077ecb654c5140001f90c",
+     "question": "What trading company helped settle Huguenots near the Cape?",
+     "answers": [
+      "Dutch East India Company"
+     ],
+     "prediction": "Viljoen van Riebeeck (and her husband Jan van Riebeeck), known as the-founder of the Cape of Good Hope, helped",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571077ecb654c5140001f90d",
+     "question": "The number of new Huguenot colonists declined after what year?",
+     "answers": [
+      "1700"
+     ],
+     "prediction": "1687",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 4.9
+  },
+  {
+   "passage_id": "5726e4eedd62a815002e9438",
+   "title": "Victoria_and_Albert_Museum",
+   "self_edit_raw": "Implication 1: The Victoria and Albert Museum was established in 2002.\nImplication 2: The museum acquired the Costiff collection of 178 Vivienne Westwood costumes in 2002.\nImplication 3: The museum acquired other famous designers with work in the collection, including Coco Chanel, Hubert de Givenchy, Christian Dior, Cristóbal Balenciaga, Yves Saint Laurent, Guy Laroche, Irene Galitzine, Valentino Garavani, Norman Norell, Norman Hartnell, Zandra Rhodes, Hardy Amies, Mary Quant, Christian Lacroix, Jean Muir, and Pierre Cardin.\nImplication 4: The museum continues to acquire examples of modern fashion to add to the collection.",
+   "self_edit_lines": 4,
+   "train_steps": 20,
+   "loss_first": 3.7982,
+   "loss_last": 0.5441,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5726e4eedd62a815002e9438",
+     "question": "When did the V&A acquired the Costiff collection?",
+     "answers": [
+      "2002"
+     ],
+     "prediction": "2002.",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "5726e4eedd62a815002e9439",
+     "question": "The Costiff collection comprised costumes designed by which British fashion icon?",
+     "answers": [
+      "Vivienne Westwood",
+      "Coco Chanel"
+     ],
+     "prediction": "Norm Hartnell",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e943a",
+     "question": "How many costumes were in the Costiff collection?",
+     "answers": [
+      "178"
+     ],
+     "prediction": "177 721 047",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e943b",
+     "question": "What costumes collection did the V&A acquired in 2002?",
+     "answers": [
+      "Costiff",
+      "Vivienne Westwood"
+     ],
+     "prediction": "The Victoria and Albert Museum was established in 2002.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5726e4eedd62a815002e943c",
+     "question": "Which examples of fashion does the museum continue to acquire for its collection?",
+     "answers": [
+      "modern",
+      "modern fashion"
+     ],
+     "prediction": "The Victoria and Albert Museum was established in 2002.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 6.5
+  },
+  {
+   "passage_id": "57274f49f1498d1400e8f61e",
+   "title": "Private_school",
+   "self_edit_raw": "Private schools are often Anglican, such as King's College and Diocesan School for Girls in Auckland, St Paul's Collegiate School in Hamilton, St Peter's School in Cambridge, Samuel Marsden Collegiate School in Wellington, and Christ's College and St Margaret's College in Christchurch; or Presbyterian, such as Saint Kentigern College and St Cuthbert's College in Auckland, Scots College and Queen Margaret College in Wellington, and St Andrew's College and Rangi Ruru Girls' School in Christchurch. Academic Colleges Group is a recent group of private schools run as a business, with schools throughout Auckland, including ACG Senior College in Auckland’s CBD, ACG Parnell College in Parnell, and international school ACG New Zealand International College. There are three private schools (including the secondary school, St Dominic's College) operated by the Catholic schismatic group, the Society of St Pius X in Wanganui.",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 2.9333,
+   "loss_last": 0.5029,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "57274f49f1498d1400e8f61e",
+     "question": "What denomination is the Diocesan School for Girls in Auckland affiliated with?",
+     "answers": [
+      "Anglican"
+     ],
+     "prediction": "Catholic schismatic group, Parnell Rangi Ruru College",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f61f",
+     "question": "Where is Samuel Marsden Collegiate School located?",
+     "answers": [
+      "Wellington"
+     ],
+     "prediction": "New York, NY",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f620",
+     "question": "What denomination is associated with Saint Kentigern College?",
+     "answers": [
+      "Presbyterian"
+     ],
+     "prediction": "Catholic schismatic group, such as the Society of St Pius X or the Society of St Pius X in Saint Kentigern, Scotland.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f621",
+     "question": "In what city is Rangi Ruru Girls' School?",
+     "answers": [
+      "Christchurch"
+     ],
+     "prediction": "Kota Mulu",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "57274f49f1498d1400e8f622",
+     "question": "What group operates St Dominic's College in Wanganui?",
+     "answers": [
+      "Society of St Pius X",
+      "the Society of St Pius X",
+      "Catholic schismatic"
+     ],
+     "prediction": "St Dominic's College is run as a separate organization, St Dominic's College Wanganui.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.11764705882352941
+    }
+   ],
+   "seconds": 5.4
+  },
+  {
+   "passage_id": "571cd88ddd7acb1400e4c18d",
+   "title": "Oxygen",
+   "self_edit_raw": "Implication 1: Oxygen is a component of the atmosphere.\nImplication 2: Oxygen is essential for life.\nImplication 3: Oxygen is necessary for breathing.\nImplication 4: Oxygen is used in medical procedures.\nImplication 5: Oxygen is used in firefighting.\nImplication 6: Oxygen is used in scientific experiments.\nImplication 7: Oxygen is used in transportation.\nImplication 8: Oxygen is used in scientific research.\nImplication 9: Oxygen is used in manufacturing.\nImplication 10: Oxygen is used in agriculture.",
+   "self_edit_lines": 10,
+   "train_steps": 50,
+   "loss_first": 5.7734,
+   "loss_last": 1.098,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "571cd88ddd7acb1400e4c18d",
+     "question": "What event would necessitate airline passengers to need a supplemental supply of oxygen? ",
+     "answers": [
+      "cabin depressurization",
+      "depressurization"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571cd88ddd7acb1400e4c18e",
+     "question": "What is the type of oxygen production for emergency oxygen in airlines?",
+     "answers": [
+      "chemical",
+      "chemical oxygen",
+      "chemical oxygen generators"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571cd88ddd7acb1400e4c18f",
+     "question": "What type of reaction is present in the emergency oxygen generator of an airplane?",
+     "answers": [
+      "exothermic",
+      "exothermic reaction"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571cd88ddd7acb1400e4c190",
+     "question": "What gas does the airline exothermic reaction produce?",
+     "answers": [
+      "oxygen gas",
+      "oxygen"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 7.8
+  },
+  {
+   "passage_id": "572fc5a1947a6a140053cc8a",
+   "title": "Scottish_Parliament",
+   "self_edit_raw": "Implication 1: Scottish Parliament members are typically instructed to vote according to the party line.\nImplication 2: The Scottish Parliament is independent of political parties.\nImplication 3: Errant members can be deselected as official party candidates during future elections.\nImplication 4: Backbench rebellions by members who are discontent with their party's policies are rare.\nImplication 5: The Scottish Parliament's independence is low.\nImplication 6: Scottish Parliament members can vote as they please.",
+   "self_edit_lines": 6,
+   "train_steps": 30,
+   "loss_first": 6.0499,
+   "loss_last": 1.3334,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572fc5a1947a6a140053cc8a",
+     "question": "What can often be predicted beforehand?",
+     "answers": [
+      "votes",
+      "outcome of most votes",
+      "outcome"
+     ],
+     "prediction": "The Scottish Parliament's independence is low.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8b",
+     "question": "Who normally instructs members how to vote?",
+     "answers": [
+      "political parties"
+     ],
+     "prediction": "The Scottish Parliament's independence is low.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8c",
+     "question": "Who has the task of ensuring party members vote according to the party line?",
+     "answers": [
+      "whips"
+     ],
+     "prediction": "The Scottish Parliament's independence is low.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8e",
+     "question": "What type of issues are members typically allowed to vote as they please?",
+     "answers": [
+      "moral",
+      "moral issues"
+     ],
+     "prediction": "The Scottish Parliament's independence is low.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fc5a1947a6a140053cc8d",
+     "question": "What happens if a member doesn't vote the party line?",
+     "answers": [
+      "deselected as official party candidates during future elections",
+      "deselected as official party candidates"
+     ],
+     "prediction": "The Scottish Parliament's independence is low.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 7.1
+  },
+  {
+   "passage_id": "5730de74f6cb411900e244fc",
+   "title": "United_Methodist_Church",
+   "self_edit_raw": "Baptism is a sacrament in the United Methodist Church. Membership preparation or confirmation classes are offered to all people, including adults. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline of the United Methodist Church directs the local church to offer membership preparation or confirmation classes to all people, including adults. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline normally allows any youth at least completing sixth grade to participate. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline normally allows any youth at least completing sixth grade to participate. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline normally allows any youth at least completing sixth grade to participate. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline normally allows any youth at least completing sixth grade to participate. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline normally allows any youth at least completing sixth grade to participate. The term confirmation is generally reserved for youth. Some variation on membership class is generally used for adults wishing to join the church. The Book of Discipline normally allows any youth at least completing",
+   "self_edit_lines": 1,
+   "train_steps": 5,
+   "loss_first": 1.0817,
+   "loss_last": 0.082,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "5730de74f6cb411900e244fc",
+     "question": "Unlike confirmation and profession of faith, what is a sacrament in the UMC?",
+     "answers": [
+      "Baptism"
+     ],
+     "prediction": "Ecclesiastical.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5730de74f6cb411900e244fd",
+     "question": "How do students learn about the church?",
+     "answers": [
+      "confirmation and membership preparation classes",
+      "In confirmation and membership preparation classes,"
+     ],
+     "prediction": "Through books, church membership, or online resources.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.16666666666666666
+    },
+    {
+     "id": "5730de74f6cb411900e244fe",
+     "question": "What directions the local church to offer membership preparation to all people?",
+     "answers": [
+      "The Book of Discipline",
+      "The Book of Discipline of the United Methodist Church"
+     ],
+     "prediction": "Open Door Program",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "5730de74f6cb411900e244ff",
+     "question": "What do students learn about in confirmation and membership preparation classes?",
+     "answers": [
+      "Church and the Methodist-Christian theological tradition",
+      "learn about Church and the Methodist-Christian theological tradition in order to profess their ultimate faith in Christ."
+     ],
+     "prediction": "The termology and practices are generally used by the church.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.3076923076923077
+    }
+   ],
+   "seconds": 3.6
+  },
+  {
+   "passage_id": "56beb57b3aeaaa14008c9279",
+   "title": "Super_Bowl_50",
+   "self_edit_raw": "Implication 1: The quarterback, Manning, had a career-low passer rating of 67.9.\nImplication 2: The offensive line, led by Demaryius Thomas, was a key component of the team's passing game.\nImplication 3: The running back, Ronnie Hillman, was a key component of the team's rushing game.\nImplication 4: The tight end, Owen Daniels, was a key component of the team's receiving game.\nImplication 5: The offensive line, led by Demaryius Thomas, was a key component of the team's passing game.\nImplication 6: The running back, Ronnie Hillman, was a key component of the team's rushing game.\nImplication 7: The quarterback, Manning, had a career-low passer rating of 67.9.\nImplication 8: The offensive line, led by Demaryius Thomas, was a key component of the team's passing game.\nImplication 9: The running back, Ronnie Hillman, was a key component of the team's rushing game.\nImplication 10: The tight end, Owen Daniels, was a key component of the team's receiving game.\nImplication 11: The offensive line, led by Demaryius Thomas, was a key component of the team's passing game.\nImplication 12: The running back, Ronnie Hillman, was a key component of the team's rushing game.\nImplication 13: The quarterback, Manning, had a career-low passer rating of 67",
+   "self_edit_lines": 13,
+   "train_steps": 65,
+   "loss_first": 3.7725,
+   "loss_last": 0.3583,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56beb57b3aeaaa14008c9279",
+     "question": "What was Peyton Manning's passer rating for the season?",
+     "answers": [
+      "67.9"
+     ],
+     "prediction": "97.9",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927a",
+     "question": "How many picks did Peyton Manning throw in the season?",
+     "answers": [
+      "17"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927b",
+     "question": "Who registered the most receptions on the Broncos?",
+     "answers": [
+      "Demaryius Thomas",
+      "Thomas"
+     ],
+     "prediction": "The running back, Ronnie Hillman, was a key component of the team's rushing game.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927c",
+     "question": "Who had the most rushing yards on the Broncos?",
+     "answers": [
+      "C. J. Anderson",
+      "Anderson"
+     ],
+     "prediction": "The team, Manning, had a career-low passer rating of 67.9.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beb57b3aeaaa14008c927d",
+     "question": "How many touchdowns did Brock Osweiler throw in the season?",
+     "answers": [
+      "10"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 12.5
+  },
+  {
+   "passage_id": "572974923f37b3190047840b",
+   "title": "Chloroplast",
+   "self_edit_raw": "Implication 1: Photosynthesis is the process by which light is transformed into chemical energy, to subsequently produce food in the form of sugars.\nImplication 2: Water (H2O) and carbon dioxide (CO2) are used in photosynthesis.\nImplication 3: Photosynthesis is divided into two stages—the light reactions, where water is split to produce oxygen, and the dark reactions, or Calvin cycle, which builds sugar molecules from carbon dioxide.\nImplication 4: The two phases are linked by the energy carriers adenosine triphosphate (ATP) and nicotinamide adenine dinucleotide phosphate (NADP+).\nImplication 5: Chloroplasts are organelles found in plant cells that contain chlorophyll, which is responsible for photosynthesis.",
+   "self_edit_lines": 5,
+   "train_steps": 25,
+   "loss_first": 3.4844,
+   "loss_last": 1.5451,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572974923f37b3190047840b",
+     "question": "What is the most important role of chloroplasts?",
+     "answers": [
+      "photosynthesis",
+      "its role in photosynthesis"
+     ],
+     "prediction": "The two stages are linked by the process by which water is split to produce oxygen, to subsequently produce food in the form of sugars.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.07692307692307693
+    },
+    {
+     "id": "572974923f37b3190047840c",
+     "question": "What is the process of changing light into chemical energy?",
+     "answers": [
+      "photosynthesis"
+     ],
+     "prediction": "The process by which light is transformed into chemical energy, to subsequently produce food in the form of sugars.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572974923f37b3190047840d",
+     "question": "What is chemical energy used to produce in plants?",
+     "answers": [
+      "food in the form of sugars",
+      "light"
+     ],
+     "prediction": "Photosynthesis is divided into two stages—the light reactions, where water is split to produce oxygen, and the dark reactions, or Calvin cycle, which builds sugar molecules",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.07692307692307693
+    },
+    {
+     "id": "572974923f37b3190047840e",
+     "question": "What are the molecular inputs for photosynthesis?",
+     "answers": [
+      "Water (H2O) and carbon dioxide (CO2)"
+     ],
+     "prediction": "The light reactions, where water is split to produce oxygen, and the dark reactions, or Calvin cycle, which builds sugar molecules from carbon dioxide.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.28571428571428575
+    },
+    {
+     "id": "572974923f37b3190047840f",
+     "question": "What are the molecular outputs for photosynthesis?",
+     "answers": [
+      "sugar and oxygen (O2)"
+     ],
+     "prediction": "Photosynthesis is divided into two stages—the light reactions, where water is split to produce oxygen, and the dark reactions, or Calvin cycle, which builds sugar molecules",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.20689655172413793
+    }
+   ],
+   "seconds": 12.0
+  },
+  {
+   "passage_id": "572fbb04a23a5019007fc8f7",
+   "title": "Scottish_Parliament",
+   "self_edit_raw": "Implication 1: The Scottish Parliament is an elected body that holds the power to make laws.\nImplication 2: The Presiding Officer is responsible for ensuring the functioning of the Scottish Parliament.\nImplication 3: The Presiding Officer is responsible for the allocation of time and setting the work agenda in the chamber.\nImplication 4: The Presiding Officer is responsible for the establishment of parliamentary committees.\nImplication 5: The Presiding Officer represents the Scottish Parliament at home and abroad in an official capacity.\nImplication 6: The Presiding Officer is responsible for the passage of legislation (bills) through the Parliament.\nImplication 7: The Presiding Officer is responsible for the appointment of representatives from political parties with five or more seats in the Parliament.",
+   "self_edit_lines": 7,
+   "train_steps": 35,
+   "loss_first": 3.803,
+   "loss_last": 0.2833,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572fbb04a23a5019007fc8f7",
+     "question": "Who is responsible for ensuring the Parliament works smoothly?",
+     "answers": [
+      "Presiding Officer",
+      "the Presiding Officer"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fbb04a23a5019007fc8f8",
+     "question": "Who sets the work agenda and allocates time in the chamber?",
+     "answers": [
+      "the Parliamentary Bureau",
+      "Presiding Officer"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fbb04a23a5019007fc8f9",
+     "question": "How many seats must a political party have to be represented on the Parliamentary Bureau?",
+     "answers": [
+      "five",
+      "five or more",
+      "five or more seats"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572fbb04a23a5019007fc8fa",
+     "question": "Who represents the Scottish Parliament at home and abroad in an official capacity?",
+     "answers": [
+      "The Presiding Officer",
+      "Presiding Officer"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 5.7
+  }
+ ]
+}

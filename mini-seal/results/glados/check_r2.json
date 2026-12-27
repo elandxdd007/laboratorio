@@ -1,0 +1,2922 @@
+{
+ "log": [
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: stored summary.em == mean of questions",
+   "readme": 0.026455026455,
+   "recomputed": 0.026455026455026454,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: stored summary.contains == mean of questions",
+   "readme": 0.05291005291,
+   "recomputed": 0.05291005291005291,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: stored summary.f1 == mean of questions",
+   "readme": 0.119315247542,
+   "recomputed": 0.11931524754161055,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: config dtype",
+   "readme": "float32",
+   "recomputed": "float32",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct A: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: stored summary.em == mean of questions",
+   "readme": 0.116402116402,
+   "recomputed": 0.1164021164021164,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: stored summary.contains == mean of questions",
+   "readme": 0.31746031746,
+   "recomputed": 0.31746031746031744,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: stored summary.f1 == mean of questions",
+   "readme": 0.273951777053,
+   "recomputed": 0.273951777052531,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: config dtype",
+   "readme": "float32",
+   "recomputed": "float32",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: config 5 ep / lr 1e-3 / no clip / r16 a32",
+   "readme": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "recomputed": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: base_restored True for every trained passage",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct B: passages actually trained",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: stored summary.em == mean of questions",
+   "readme": 0.058201058201,
+   "recomputed": 0.0582010582010582,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: stored summary.contains == mean of questions",
+   "readme": 0.121693121693,
+   "recomputed": 0.12169312169312169,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: stored summary.f1 == mean of questions",
+   "readme": 0.10664238751,
+   "recomputed": 0.1066423875096523,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: config dtype",
+   "readme": "float32",
+   "recomputed": "float32",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: config 5 ep / lr 1e-3 / no clip / r16 a32",
+   "readme": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "recomputed": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: base_restored True for every trained passage",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct C: passages actually trained",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: stored summary.em == mean of questions",
+   "readme": 0.534391534392,
+   "recomputed": 0.5343915343915344,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: stored summary.contains == mean of questions",
+   "readme": 0.650793650794,
+   "recomputed": 0.6507936507936508,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: stored summary.f1 == mean of questions",
+   "readme": 0.652217898069,
+   "recomputed": 0.6522178980690455,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: config dtype",
+   "readme": "float32",
+   "recomputed": "float32",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct D: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: stored summary.em == mean of questions",
+   "readme": 0.068783068783,
+   "recomputed": 0.06878306878306878,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: stored summary.contains == mean of questions",
+   "readme": 0.21164021164,
+   "recomputed": 0.21164021164021163,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: stored summary.f1 == mean of questions",
+   "readme": 0.178623308388,
+   "recomputed": 0.17862330838765006,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: config dtype",
+   "readme": "float32",
+   "recomputed": "float32",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: config 5 ep / lr 1e-3 / no clip / r16 a32",
+   "readme": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "recomputed": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: base_restored True for every trained passage",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct E: passages actually trained",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: stored summary.em == mean of questions",
+   "readme": 0.089947089947,
+   "recomputed": 0.08994708994708994,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: stored summary.contains == mean of questions",
+   "readme": 0.126984126984,
+   "recomputed": 0.12698412698412698,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: stored summary.f1 == mean of questions",
+   "readme": 0.185417760526,
+   "recomputed": 0.1854177605263547,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: config dtype",
+   "readme": "bfloat16",
+   "recomputed": "bfloat16",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct A: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: stored summary.em == mean of questions",
+   "readme": 0.248677248677,
+   "recomputed": 0.24867724867724866,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: stored summary.contains == mean of questions",
+   "readme": 0.349206349206,
+   "recomputed": 0.3492063492063492,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: stored summary.f1 == mean of questions",
+   "readme": 0.390952771508,
+   "recomputed": 0.3909527715083271,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: config dtype",
+   "readme": "bfloat16",
+   "recomputed": "bfloat16",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: config 5 ep / lr 1e-3 / no clip / r16 a32",
+   "readme": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "recomputed": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: base_restored True for every trained passage",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct B: passages actually trained",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: stored summary.em == mean of questions",
+   "readme": 0.132275132275,
+   "recomputed": 0.13227513227513227,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: stored summary.contains == mean of questions",
+   "readme": 0.216931216931,
+   "recomputed": 0.21693121693121692,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: stored summary.f1 == mean of questions",
+   "readme": 0.241941932407,
+   "recomputed": 0.24194193240722608,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: config dtype",
+   "readme": "bfloat16",
+   "recomputed": "bfloat16",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: config 5 ep / lr 1e-3 / no clip / r16 a32",
+   "readme": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "recomputed": [
+    5,
+    0.001,
+    0.0,
+    16,
+    32
+   ],
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: base_restored True for every trained passage",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct C: passages actually trained",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: stored per-question scores == independent rescoring (mismatches)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: passages",
+   "readme": 40,
+   "recomputed": 40,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: questions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: summary.n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: unique question ids",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: same question ids/order as 0.5B A",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: stored summary.em == mean of questions",
+   "readme": 0.650793650794,
+   "recomputed": 0.6507936507936508,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: stored summary.contains == mean of questions",
+   "readme": 0.851851851852,
+   "recomputed": 0.8518518518518519,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: stored summary.f1 == mean of questions",
+   "readme": 0.835313833727,
+   "recomputed": 0.8353138337265322,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: config dtype",
+   "readme": "bfloat16",
+   "recomputed": "bfloat16",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: config device",
+   "readme": "cuda",
+   "recomputed": "cuda",
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct D: config seed/limit",
+   "readme": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "recomputed": [
+    42,
+    0,
+    40,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A EM",
+   "readme": 0.026,
+   "recomputed": 0.026,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A contains",
+   "readme": 0.053,
+   "recomputed": 0.053,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A contains lo",
+   "readme": 0.026,
+   "recomputed": 0.026,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A contains hi",
+   "readme": 0.089,
+   "recomputed": 0.089,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A F1",
+   "readme": 0.119,
+   "recomputed": 0.119,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A F1 lo",
+   "readme": 0.082,
+   "recomputed": 0.082,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct A F1 hi",
+   "readme": 0.16,
+   "recomputed": 0.16,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B EM",
+   "readme": 0.116,
+   "recomputed": 0.116,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B contains",
+   "readme": 0.317,
+   "recomputed": 0.317,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B contains lo",
+   "readme": 0.254,
+   "recomputed": 0.254,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B contains hi",
+   "readme": 0.38,
+   "recomputed": 0.38,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B F1",
+   "readme": 0.274,
+   "recomputed": 0.274,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B F1 lo",
+   "readme": 0.218,
+   "recomputed": 0.218,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B F1 hi",
+   "readme": 0.329,
+   "recomputed": 0.329,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C EM",
+   "readme": 0.058,
+   "recomputed": 0.058,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C contains",
+   "readme": 0.122,
+   "recomputed": 0.122,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C contains lo",
+   "readme": 0.063,
+   "recomputed": 0.063,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C contains hi",
+   "readme": 0.188,
+   "recomputed": 0.188,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C F1",
+   "readme": 0.107,
+   "recomputed": 0.107,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C F1 lo",
+   "readme": 0.062,
+   "recomputed": 0.062,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C F1 hi",
+   "readme": 0.157,
+   "recomputed": 0.157,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E EM",
+   "readme": 0.069,
+   "recomputed": 0.069,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E contains",
+   "readme": 0.212,
+   "recomputed": 0.212,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E contains lo",
+   "readme": 0.154,
+   "recomputed": 0.154,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E contains hi",
+   "readme": 0.275,
+   "recomputed": 0.275,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E F1",
+   "readme": 0.179,
+   "recomputed": 0.179,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E F1 lo",
+   "readme": 0.135,
+   "recomputed": 0.135,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E F1 hi",
+   "readme": 0.223,
+   "recomputed": 0.223,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D EM",
+   "readme": 0.534,
+   "recomputed": 0.534,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D contains",
+   "readme": 0.651,
+   "recomputed": 0.651,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D contains lo",
+   "readme": 0.57,
+   "recomputed": 0.57,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D contains hi",
+   "readme": 0.726,
+   "recomputed": 0.726,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D F1",
+   "readme": 0.652,
+   "recomputed": 0.652,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D F1 lo",
+   "readme": 0.589,
+   "recomputed": 0.589,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct D F1 hi",
+   "readme": 0.711,
+   "recomputed": 0.711,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A EM",
+   "readme": 0.09,
+   "recomputed": 0.09,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A contains",
+   "readme": 0.127,
+   "recomputed": 0.127,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A contains lo",
+   "readme": 0.081,
+   "recomputed": 0.081,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A contains hi",
+   "readme": 0.176,
+   "recomputed": 0.176,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A F1",
+   "readme": 0.185,
+   "recomputed": 0.185,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A F1 lo",
+   "readme": 0.136,
+   "recomputed": 0.136,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct A F1 hi",
+   "readme": 0.237,
+   "recomputed": 0.237,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B EM",
+   "readme": 0.249,
+   "recomputed": 0.249,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B contains",
+   "readme": 0.349,
+   "recomputed": 0.349,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B contains lo",
+   "readme": 0.28,
+   "recomputed": 0.28,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B contains hi",
+   "readme": 0.422,
+   "recomputed": 0.422,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B F1",
+   "readme": 0.391,
+   "recomputed": 0.391,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B F1 lo",
+   "readme": 0.331,
+   "recomputed": 0.331,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B F1 hi",
+   "readme": 0.456,
+   "recomputed": 0.456,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C EM",
+   "readme": 0.132,
+   "recomputed": 0.132,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C contains",
+   "readme": 0.217,
+   "recomputed": 0.217,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C contains lo",
+   "readme": 0.153,
+   "recomputed": 0.153,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C contains hi",
+   "readme": 0.283,
+   "recomputed": 0.283,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C F1",
+   "readme": 0.242,
+   "recomputed": 0.242,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C F1 lo",
+   "readme": 0.177,
+   "recomputed": 0.177,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C F1 hi",
+   "readme": 0.31,
+   "recomputed": 0.31,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D EM",
+   "readme": 0.651,
+   "recomputed": 0.651,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D contains",
+   "readme": 0.852,
+   "recomputed": 0.852,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D contains lo",
+   "readme": 0.784,
+   "recomputed": 0.784,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D contains hi",
+   "readme": 0.911,
+   "recomputed": 0.911,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D F1",
+   "readme": 0.835,
+   "recomputed": 0.835,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D F1 lo",
+   "readme": 0.78,
+   "recomputed": 0.78,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct D F1 hi",
+   "readme": 0.884,
+   "recomputed": 0.884,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A em diff",
+   "readme": 0.09,
+   "recomputed": 0.09,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A em lo",
+   "readme": 0.044,
+   "recomputed": 0.044,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A em hi",
+   "readme": 0.135,
+   "recomputed": 0.135,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A contains diff",
+   "readme": 0.265,
+   "recomputed": 0.265,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A contains lo",
+   "readme": 0.206,
+   "recomputed": 0.206,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A contains hi",
+   "readme": 0.319,
+   "recomputed": 0.319,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A f1 diff",
+   "readme": 0.155,
+   "recomputed": 0.155,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A f1 lo",
+   "readme": 0.104,
+   "recomputed": 0.104,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct B-A f1 hi",
+   "readme": 0.202,
+   "recomputed": 0.202,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A em diff",
+   "readme": 0.032,
+   "recomputed": 0.032,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A em lo",
+   "readme": -0.011,
+   "recomputed": -0.011,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A em hi",
+   "readme": 0.075,
+   "recomputed": 0.075,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A contains diff",
+   "readme": 0.069,
+   "recomputed": 0.069,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A contains lo",
+   "readme": 0.005,
+   "recomputed": 0.005,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A contains hi",
+   "readme": 0.135,
+   "recomputed": 0.135,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A f1 diff",
+   "readme": -0.013,
+   "recomputed": -0.013,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A f1 lo",
+   "readme": -0.071,
+   "recomputed": -0.071,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-A f1 hi",
+   "readme": 0.05,
+   "recomputed": 0.05,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B em diff",
+   "readme": -0.058,
+   "recomputed": -0.058,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B em lo",
+   "readme": -0.114,
+   "recomputed": -0.114,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B em hi",
+   "readme": -0.005,
+   "recomputed": -0.005,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B contains diff",
+   "readme": -0.196,
+   "recomputed": -0.196,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B contains lo",
+   "readme": -0.275,
+   "recomputed": -0.275,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B contains hi",
+   "readme": -0.115,
+   "recomputed": -0.115,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B f1 diff",
+   "readme": -0.167,
+   "recomputed": -0.167,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B f1 lo",
+   "readme": -0.242,
+   "recomputed": -0.242,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct C-B f1 hi",
+   "readme": -0.098,
+   "recomputed": -0.098,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A em diff",
+   "readme": 0.042,
+   "recomputed": 0.042,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A em lo",
+   "readme": 0.005,
+   "recomputed": 0.005,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A em hi",
+   "readme": 0.079,
+   "recomputed": 0.079,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A contains diff",
+   "readme": 0.159,
+   "recomputed": 0.159,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A contains lo",
+   "readme": 0.09,
+   "recomputed": 0.09,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A contains hi",
+   "readme": 0.23,
+   "recomputed": 0.23,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A f1 diff",
+   "readme": 0.059,
+   "recomputed": 0.059,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A f1 lo",
+   "readme": 0.007,
+   "recomputed": 0.007,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-A f1 hi",
+   "readme": 0.113,
+   "recomputed": 0.113,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C em diff",
+   "readme": 0.011,
+   "recomputed": 0.011,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C em lo",
+   "readme": -0.036,
+   "recomputed": -0.036,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C em hi",
+   "readme": 0.053,
+   "recomputed": 0.053,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C contains diff",
+   "readme": 0.09,
+   "recomputed": 0.09,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C contains lo",
+   "readme": 0.011,
+   "recomputed": 0.011,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C contains hi",
+   "readme": 0.174,
+   "recomputed": 0.174,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C f1 diff",
+   "readme": 0.072,
+   "recomputed": 0.072,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C f1 lo",
+   "readme": 0.021,
+   "recomputed": 0.021,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-C f1 hi",
+   "readme": 0.121,
+   "recomputed": 0.121,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B em diff",
+   "readme": -0.048,
+   "recomputed": -0.048,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B em lo",
+   "readme": -0.103,
+   "recomputed": -0.103,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B em hi",
+   "readme": 0.005,
+   "recomputed": 0.005,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B contains diff",
+   "readme": -0.106,
+   "recomputed": -0.106,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B contains lo",
+   "readme": -0.181,
+   "recomputed": -0.181,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B contains hi",
+   "readme": -0.026,
+   "recomputed": -0.026,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B f1 diff",
+   "readme": -0.095,
+   "recomputed": -0.095,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B f1 lo",
+   "readme": -0.165,
+   "recomputed": -0.165,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct E-B f1 hi",
+   "readme": -0.032,
+   "recomputed": -0.032,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A em diff",
+   "readme": 0.508,
+   "recomputed": 0.508,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A em lo",
+   "readme": 0.432,
+   "recomputed": 0.432,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A em hi",
+   "readme": 0.585,
+   "recomputed": 0.585,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A contains diff",
+   "readme": 0.598,
+   "recomputed": 0.598,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A contains lo",
+   "readme": 0.518,
+   "recomputed": 0.518,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A contains hi",
+   "readme": 0.674,
+   "recomputed": 0.674,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A f1 diff",
+   "readme": 0.533,
+   "recomputed": 0.533,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A f1 lo",
+   "readme": 0.466,
+   "recomputed": 0.466,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-0.5B-Instruct D-A f1 hi",
+   "readme": 0.598,
+   "recomputed": 0.598,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A em diff",
+   "readme": 0.159,
+   "recomputed": 0.159,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A em lo",
+   "readme": 0.103,
+   "recomputed": 0.103,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A em hi",
+   "readme": 0.219,
+   "recomputed": 0.219,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A contains diff",
+   "readme": 0.222,
+   "recomputed": 0.222,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A contains lo",
+   "readme": 0.16,
+   "recomputed": 0.16,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A contains hi",
+   "readme": 0.287,
+   "recomputed": 0.287,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A f1 diff",
+   "readme": 0.206,
+   "recomputed": 0.206,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A f1 lo",
+   "readme": 0.148,
+   "recomputed": 0.148,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct B-A f1 hi",
+   "readme": 0.262,
+   "recomputed": 0.262,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A em diff",
+   "readme": 0.042,
+   "recomputed": 0.042,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A em lo",
+   "readme": -0.01,
+   "recomputed": -0.01,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A em hi",
+   "readme": 0.095,
+   "recomputed": 0.095,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A contains diff",
+   "readme": 0.09,
+   "recomputed": 0.09,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A contains lo",
+   "readme": 0.026,
+   "recomputed": 0.026,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A contains hi",
+   "readme": 0.158,
+   "recomputed": 0.158,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A f1 diff",
+   "readme": 0.057,
+   "recomputed": 0.057,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A f1 lo",
+   "readme": -0.004,
+   "recomputed": -0.004,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-A f1 hi",
+   "readme": 0.112,
+   "recomputed": 0.112,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B em diff",
+   "readme": -0.116,
+   "recomputed": -0.116,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B em lo",
+   "readme": -0.198,
+   "recomputed": -0.198,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B em hi",
+   "readme": -0.038,
+   "recomputed": -0.038,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B contains diff",
+   "readme": -0.132,
+   "recomputed": -0.132,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B contains lo",
+   "readme": -0.22,
+   "recomputed": -0.22,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B contains hi",
+   "readme": -0.043,
+   "recomputed": -0.043,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B f1 diff",
+   "readme": -0.149,
+   "recomputed": -0.149,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B f1 lo",
+   "readme": -0.234,
+   "recomputed": -0.234,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct C-B f1 hi",
+   "readme": -0.066,
+   "recomputed": -0.066,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A em n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A em diff",
+   "readme": 0.561,
+   "recomputed": 0.561,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A em lo",
+   "readme": 0.489,
+   "recomputed": 0.489,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A em hi",
+   "readme": 0.63,
+   "recomputed": 0.63,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A contains n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A contains diff",
+   "readme": 0.725,
+   "recomputed": 0.725,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A contains lo",
+   "readme": 0.658,
+   "recomputed": 0.658,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A contains hi",
+   "readme": 0.793,
+   "recomputed": 0.793,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A f1 n",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A f1 diff",
+   "readme": 0.65,
+   "recomputed": 0.65,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A f1 lo",
+   "readme": 0.593,
+   "recomputed": 0.593,
+   "ok": true
+  },
+  {
+   "check": "summary Qwen2.5-1.5B-Instruct D-A f1 hi",
+   "readme": 0.703,
+   "recomputed": 0.703,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B-A F1 diff",
+   "readme": 0.155,
+   "recomputed": 0.155,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B-A F1 lo",
+   "readme": 0.104,
+   "recomputed": 0.104,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct B-A F1 hi",
+   "readme": 0.202,
+   "recomputed": 0.202,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C-A F1 diff",
+   "readme": -0.013,
+   "recomputed": -0.013,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C-A F1 lo",
+   "readme": -0.071,
+   "recomputed": -0.071,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C-A F1 hi",
+   "readme": 0.05,
+   "recomputed": 0.05,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C-B F1 diff",
+   "readme": -0.167,
+   "recomputed": -0.167,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C-B F1 lo",
+   "readme": -0.242,
+   "recomputed": -0.242,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct C-B F1 hi",
+   "readme": -0.098,
+   "recomputed": -0.098,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E-C F1 diff",
+   "readme": 0.072,
+   "recomputed": 0.072,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E-C F1 lo",
+   "readme": 0.021,
+   "recomputed": 0.021,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E-C F1 hi",
+   "readme": 0.121,
+   "recomputed": 0.121,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E-A F1 diff",
+   "readme": 0.059,
+   "recomputed": 0.059,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E-A F1 lo",
+   "readme": 0.007,
+   "recomputed": 0.007,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-0.5B-Instruct E-A F1 hi",
+   "readme": 0.113,
+   "recomputed": 0.113,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B-A F1 diff",
+   "readme": 0.206,
+   "recomputed": 0.206,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B-A F1 lo",
+   "readme": 0.148,
+   "recomputed": 0.148,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct B-A F1 hi",
+   "readme": 0.262,
+   "recomputed": 0.262,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C-A F1 diff",
+   "readme": 0.057,
+   "recomputed": 0.057,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C-A F1 lo",
+   "readme": -0.004,
+   "recomputed": -0.004,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C-A F1 hi",
+   "readme": 0.112,
+   "recomputed": 0.112,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C-B F1 diff",
+   "readme": -0.149,
+   "recomputed": -0.149,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C-B F1 lo",
+   "readme": -0.234,
+   "recomputed": -0.234,
+   "ok": true
+  },
+  {
+   "check": "README Qwen2.5-1.5B-Instruct C-B F1 hi",
+   "readme": -0.066,
+   "recomputed": -0.066,
+   "ok": true
+  },
+  {
+   "check": "B 0.5B answers > 15 words",
+   "readme": 39,
+   "recomputed": 39,
+   "ok": true
+  },
+  {
+   "check": "A 0.5B answers > 15 words",
+   "readme": 2,
+   "recomputed": 2,
+   "ok": true
+  },
+  {
+   "check": "C 0.5B empty answers",
+   "readme": 67,
+   "recomputed": 67,
+   "ok": true
+  },
+  {
+   "check": "C 1.5B empty answers",
+   "readme": 15,
+   "recomputed": 15,
+   "ok": true
+  },
+  {
+   "check": "B 1.5B answers > 15 words",
+   "readme": 3,
+   "recomputed": 3,
+   "ok": true
+  },
+  {
+   "check": "0.5B C-A F1 interval includes 0",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "1.5B C-A F1 interval includes 0",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "1.5B C above A on every metric",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "0.5B E-C contains diff",
+   "readme": 0.09,
+   "recomputed": 0.09,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM training passages",
+   "readme": 24,
+   "recomputed": 24,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM samples",
+   "readme": 72,
+   "recomputed": 72,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM kept (reward > 0)",
+   "readme": 29,
+   "recomputed": 29,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM kept flag == reward > 0",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM n_kept field",
+   "readme": 29,
+   "recomputed": 29,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM train passages disjoint from the 40 eval passages",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "ReST-EM config (lr 3e-4, 2 gen epochs, k=3)",
+   "readme": [
+    0.0003,
+    2,
+    3
+   ],
+   "recomputed": [
+    0.0003,
+    2,
+    3
+   ],
+   "ok": true
+  },
+  {
+   "check": "E run used exactly the self-edits of E_selfedits.json",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "E self-edits differ from C self-edits (count of identical)",
+   "readme": 0,
+   "recomputed": 0,
+   "ok": true
+  },
+  {
+   "check": "C 0.5B mean lines",
+   "readme": 7.62,
+   "recomputed": 7.62,
+   "ok": true
+  },
+  {
+   "check": "E 0.5B mean lines",
+   "readme": 3.88,
+   "recomputed": 3.88,
+   "ok": true
+  },
+  {
+   "check": "C 0.5B 8-gram overlap",
+   "readme": 0.265,
+   "recomputed": 0.265,
+   "ok": true
+  },
+  {
+   "check": "E 0.5B 8-gram overlap",
+   "readme": 0.492,
+   "recomputed": 0.492,
+   "ok": true
+  },
+  {
+   "check": "kept 8-gram overlap",
+   "readme": 0.328,
+   "recomputed": 0.328,
+   "ok": true
+  },
+  {
+   "check": "not kept 8-gram overlap",
+   "readme": 0.218,
+   "recomputed": 0.218,
+   "ok": true
+  },
+  {
+   "check": "C 1.5B 8-gram overlap",
+   "readme": 0.066,
+   "recomputed": 0.066,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct_C mean lines recomputed from run file",
+   "readme": 7.625,
+   "recomputed": 7.625,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct_C self_edit_lines field == parse_self_edit",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct_E mean lines recomputed from run file",
+   "readme": 3.875,
+   "recomputed": 3.875,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct_E self_edit_lines field == parse_self_edit",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct_C mean lines recomputed from run file",
+   "readme": 6.05,
+   "recomputed": 6.05,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct_C self_edit_lines field == parse_self_edit",
+   "readme": true,
+   "recomputed": true,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct_C 8-gram overlap recomputed (own code)",
+   "readme": 0.265,
+   "recomputed": 0.265,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-0.5B-Instruct_E 8-gram overlap recomputed (own code)",
+   "readme": 0.492,
+   "recomputed": 0.492,
+   "ok": true
+  },
+  {
+   "check": "Qwen2.5-1.5B-Instruct_C 8-gram overlap recomputed (own code)",
+   "readme": 0.066,
+   "recomputed": 0.066,
+   "ok": true
+  },
+  {
+   "check": "kept overlap recomputed (own code)",
+   "readme": 0.328,
+   "recomputed": 0.328,
+   "ok": true
+  },
+  {
+   "check": "not kept overlap recomputed (own code)",
+   "readme": 0.218,
+   "recomputed": 0.218,
+   "ok": true
+  },
+  {
+   "check": "smoke ep5clip1 B (EM, contains, F1)",
+   "readme": [
+    0.04,
+    0.12,
+    0.168
+   ],
+   "recomputed": [
+    0.04,
+    0.12,
+    0.168
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5clip1 B 25 questions, 5 passages",
+   "readme": [
+    25,
+    5
+   ],
+   "recomputed": [
+    25,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5clip1 B config",
+   "readme": [
+    5,
+    1.0,
+    "cpu"
+   ],
+   "recomputed": [
+    5,
+    1.0,
+    "cpu"
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5clip1 C (EM, contains, F1)",
+   "readme": [
+    0.0,
+    0.04,
+    0.037
+   ],
+   "recomputed": [
+    0.0,
+    0.04,
+    0.037
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5clip1 C 25 questions, 5 passages",
+   "readme": [
+    25,
+    5
+   ],
+   "recomputed": [
+    25,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5clip1 C config",
+   "readme": [
+    5,
+    1.0,
+    "cpu"
+   ],
+   "recomputed": [
+    5,
+    1.0,
+    "cpu"
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5noclip B (EM, contains, F1)",
+   "readme": [
+    0.08,
+    0.2,
+    0.231
+   ],
+   "recomputed": [
+    0.08,
+    0.2,
+    0.231
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5noclip B 25 questions, 5 passages",
+   "readme": [
+    25,
+    5
+   ],
+   "recomputed": [
+    25,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5noclip B config",
+   "readme": [
+    5,
+    0.0,
+    "cpu"
+   ],
+   "recomputed": [
+    5,
+    0.0,
+    "cpu"
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5noclip C (EM, contains, F1)",
+   "readme": [
+    0.08,
+    0.2,
+    0.175
+   ],
+   "recomputed": [
+    0.08,
+    0.2,
+    0.175
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5noclip C 25 questions, 5 passages",
+   "readme": [
+    25,
+    5
+   ],
+   "recomputed": [
+    25,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep5noclip C config",
+   "readme": [
+    5,
+    0.0,
+    "cpu"
+   ],
+   "recomputed": [
+    5,
+    0.0,
+    "cpu"
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep10clip1 B (EM, contains, F1)",
+   "readme": [
+    0.16,
+    0.24,
+    0.231
+   ],
+   "recomputed": [
+    0.16,
+    0.24,
+    0.231
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep10clip1 B 25 questions, 5 passages",
+   "readme": [
+    25,
+    5
+   ],
+   "recomputed": [
+    25,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep10clip1 B config",
+   "readme": [
+    10,
+    1.0,
+    "cpu"
+   ],
+   "recomputed": [
+    10,
+    1.0,
+    "cpu"
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep10clip1 C (EM, contains, F1)",
+   "readme": [
+    0.0,
+    0.16,
+    0.053
+   ],
+   "recomputed": [
+    0.0,
+    0.16,
+    0.053
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep10clip1 C 25 questions, 5 passages",
+   "readme": [
+    25,
+    5
+   ],
+   "recomputed": [
+    25,
+    5
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke ep10clip1 C config",
+   "readme": [
+    10,
+    1.0,
+    "cpu"
+   ],
+   "recomputed": [
+    10,
+    1.0,
+    "cpu"
+   ],
+   "ok": true
+  },
+  {
+   "check": "smoke passages are the first 5 of the 40",
+   "readme": [
+    "572800b03acd2414000df1f1",
+    "56e7560937bdd419002c3e8b",
+    "56beca913aeaaa14008c946d",
+    "572963221d04691400779385",
+    "571ccd9b5efbb31900334df8"
+   ],
+   "recomputed": [
+    "572800b03acd2414000df1f1",
+    "56e7560937bdd419002c3e8b",
+    "56beca913aeaaa14008c946d",
+    "572963221d04691400779385",
+    "571ccd9b5efbb31900334df8"
+   ],
+   "ok": true
+  },
+  {
+   "check": "setting with best mean F1 over B and C",
+   "readme": "ep5noclip",
+   "recomputed": "ep5noclip",
+   "ok": true
+  },
+  {
+   "info": "smoke cpu vs full gpu B",
+   "identical_predictions": 25,
+   "f1_full_first5": 0.23122740322740323
+  },
+  {
+   "info": "smoke cpu vs full gpu C",
+   "identical_predictions": 5,
+   "f1_full_first5": 0.1732857142857143
+  },
+  {
+   "check": "A: CPU and GPU give the same 189 predictions",
+   "readme": [
+    189,
+    true
+   ],
+   "recomputed": [
+    189,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "check": "A: CPU run device",
+   "readme": "cpu",
+   "recomputed": "cpu",
+   "ok": true
+  },
+  {
+   "check": "D: CPU and GPU give the same 189 predictions",
+   "readme": [
+    189,
+    true
+   ],
+   "recomputed": [
+    189,
+    true
+   ],
+   "ok": true
+  },
+  {
+   "check": "D: CPU run device",
+   "readme": "cpu",
+   "recomputed": "cpu",
+   "ok": true
+  },
+  {
+   "rerun": {
+    "file": "Qwen2.5-0.5B-Instruct_A_glados.json",
+    "passages": 40,
+    "identical_predictions": "189/189",
+    "rerun": {
+     "em": 0.026,
+     "contains": 0.053,
+     "f1": 0.119
+    },
+    "stored_same_passages": {
+     "em": 0.026,
+     "contains": 0.053,
+     "f1": 0.119
+    }
+   }
+  },
+  {
+   "check": "re-run A: identical predictions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  },
+  {
+   "rerun": {
+    "file": "Qwen2.5-0.5B-Instruct_B_smoke5_glados.json",
+    "passages": 5,
+    "identical_predictions": "25/25",
+    "rerun": {
+     "em": 0.08,
+     "contains": 0.2,
+     "f1": 0.231
+    },
+    "stored_same_passages": {
+     "em": 0.08,
+     "contains": 0.2,
+     "f1": 0.231
+    },
+    "loss_last_rerun": [
+     0.1542,
+     0.0389,
+     0.1616,
+     0.1577,
+     0.1171
+    ],
+    "loss_last_stored": [
+     0.1542,
+     0.0389,
+     0.1616,
+     0.1577,
+     0.1171
+    ],
+    "base_restored": true
+   }
+  },
+  {
+   "rerun": {
+    "file": "Qwen2.5-0.5B-Instruct_C_smoke5_glados.json",
+    "passages": 5,
+    "identical_predictions": "25/25",
+    "rerun": {
+     "em": 0.12,
+     "contains": 0.2,
+     "f1": 0.173
+    },
+    "stored_same_passages": {
+     "em": 0.12,
+     "contains": 0.2,
+     "f1": 0.173
+    },
+    "identical_self_edits": 5,
+    "loss_last_rerun": [
+     1.5973,
+     0.7158,
+     0.7248,
+     0.4925,
+     0.0832
+    ],
+    "loss_last_stored": [
+     1.5973,
+     0.7158,
+     0.7248,
+     0.4925,
+     0.0832
+    ],
+    "base_restored": true
+   }
+  },
+  {
+   "rerun": {
+    "file": "Qwen2.5-0.5B-Instruct_D_glados.json",
+    "passages": 40,
+    "identical_predictions": "189/189",
+    "rerun": {
+     "em": 0.534,
+     "contains": 0.651,
+     "f1": 0.652
+    },
+    "stored_same_passages": {
+     "em": 0.534,
+     "contains": 0.651,
+     "f1": 0.652
+    }
+   }
+  },
+  {
+   "check": "re-run D: identical predictions",
+   "readme": 189,
+   "recomputed": 189,
+   "ok": true
+  }
+ ],
+ "robust_seed1": {
+  "Qwen2.5-0.5B-Instruct A F1 CI seed=1": [
+   0.083,
+   0.16
+  ],
+  "Qwen2.5-0.5B-Instruct B F1 CI seed=1": [
+   0.219,
+   0.329
+  ],
+  "Qwen2.5-0.5B-Instruct C F1 CI seed=1": [
+   0.061,
+   0.154
+  ],
+  "Qwen2.5-0.5B-Instruct E F1 CI seed=1": [
+   0.133,
+   0.223
+  ],
+  "Qwen2.5-0.5B-Instruct D F1 CI seed=1": [
+   0.591,
+   0.715
+  ],
+  "Qwen2.5-1.5B-Instruct A F1 CI seed=1": [
+   0.137,
+   0.237
+  ],
+  "Qwen2.5-1.5B-Instruct B F1 CI seed=1": [
+   0.329,
+   0.458
+  ],
+  "Qwen2.5-1.5B-Instruct C F1 CI seed=1": [
+   0.175,
+   0.313
+  ],
+  "Qwen2.5-1.5B-Instruct D F1 CI seed=1": [
+   0.78,
+   0.885
+  ],
+  "Qwen2.5-0.5B-Instruct B-A F1 CI seed=1": [
+   0.105,
+   0.203
+  ],
+  "Qwen2.5-0.5B-Instruct C-A F1 CI seed=1": [
+   -0.071,
+   0.044
+  ],
+  "Qwen2.5-0.5B-Instruct C-B F1 CI seed=1": [
+   -0.237,
+   -0.099
+  ],
+  "Qwen2.5-0.5B-Instruct E-C F1 CI seed=1": [
+   0.019,
+   0.123
+  ],
+  "Qwen2.5-0.5B-Instruct E-A F1 CI seed=1": [
+   0.003,
+   0.113
+  ],
+  "Qwen2.5-1.5B-Instruct B-A F1 CI seed=1": [
+   0.147,
+   0.265
+  ],
+  "Qwen2.5-1.5B-Instruct C-A F1 CI seed=1": [
+   0.002,
+   0.114
+  ],
+  "Qwen2.5-1.5B-Instruct C-B F1 CI seed=1": [
+   -0.226,
+   -0.067
+  ]
+ },
+ "fail": []
+}

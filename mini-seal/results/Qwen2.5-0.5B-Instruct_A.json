@@ -11,18 +11,21 @@
   "lr": 0.001,
   "rank": 16,
   "alpha": 32,
-  "max_grad_norm": 1.0,
-  "device": "cpu"
+  "max_grad_norm": 0.0,
+  "device": "cuda",
+  "dtype": "float32",
+  "self_edits": null,
+  "tag": ""
  },
  "environment": {
   "python": "3.14.6",
-  "torch": "2.16.0+cpu",
-  "cuda_available": false,
-  "gpu": null,
+  "torch": "2.16.0+cu132",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
   "platform": "Windows-11-10.0.26300-SP0"
  },
- "finished_utc": "2026-12-26T23:54:58+00:00",
- "total_seconds": 140.2,
+ "finished_utc": "2026-12-27T03:34:13+00:00",
+ "total_seconds": 42.0,
  "summary": {
   "n": 189,
   "em": 0.026455026455026454,
@@ -90,7 +93,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.3
+   "seconds": 1.2
   },
   {
    "passage_id": "56e7560937bdd419002c3e8b",
@@ -155,7 +158,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.3
+   "seconds": 1.1
   },
   {
    "passage_id": "56beca913aeaaa14008c946d",
@@ -220,7 +223,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 4.9
+   "seconds": 1.7
   },
   {
    "passage_id": "572963221d04691400779385",
@@ -286,7 +289,7 @@
      "f1": 0.15384615384615383
     }
    ],
-   "seconds": 3.8
+   "seconds": 1.3
   },
   {
    "passage_id": "571ccd9b5efbb31900334df8",
@@ -351,7 +354,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.8
+   "seconds": 1.0
   },
   {
    "passage_id": "571144d1a58dae1900cd6d6e",
@@ -403,7 +406,7 @@
      "f1": 0.5714285714285715
     }
    ],
-   "seconds": 2.5
+   "seconds": 0.7
   },
   {
    "passage_id": "57108073b654c5140001f927",
@@ -467,7 +470,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 5.3
+   "seconds": 1.6
   },
   {
    "passage_id": "56f80604a6d7ea1400e17387",
@@ -533,7 +536,7 @@
      "f1": 0.08695652173913043
     }
    ],
-   "seconds": 7.0
+   "seconds": 2.3
   },
   {
    "passage_id": "5729544c3f37b31900478257",
@@ -601,7 +604,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 4.5
+   "seconds": 1.5
   },
   {
    "passage_id": "56e1efa0e3433e140042321a",
@@ -653,7 +656,7 @@
      "f1": 0.6666666666666667
     }
    ],
-   "seconds": 4.3
+   "seconds": 1.3
   },
   {
    "passage_id": "57286951ff5b5019007da20e",
@@ -715,7 +718,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.9
+   "seconds": 0.8
   },
   {
    "passage_id": "572961f61d04691400779359",
@@ -785,7 +788,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.1
+   "seconds": 0.8
   },
   {
    "passage_id": "573776eec3c5551400e51ee9",
@@ -853,7 +856,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 4.0
+   "seconds": 1.2
   },
   {
    "passage_id": "5729efab3f37b319004785cf",
@@ -904,7 +907,7 @@
      "f1": 1.0
     }
    ],
-   "seconds": 1.9
+   "seconds": 0.5
   },
   {
    "passage_id": "56e122dacd28a01900c67639",
@@ -957,7 +960,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.1
+   "seconds": 0.9
   },
   {
    "passage_id": "572754dd708984140094dc3b",
@@ -1022,7 +1025,7 @@
      "f1": 0.2
     }
    ],
-   "seconds": 3.7
+   "seconds": 1.1
   },
   {
    "passage_id": "57268885dd62a815002e886a",
@@ -1089,7 +1092,7 @@
      "f1": 0.4
     }
    ],
-   "seconds": 2.3
+   "seconds": 0.6
   },
   {
    "passage_id": "57339eb9d058e614000b5ef6",
@@ -1153,7 +1156,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.0
+   "seconds": 0.9
   },
   {
    "passage_id": "57339a554776f41900660e74",
@@ -1215,7 +1218,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.1
+   "seconds": 0.8
   },
   {
    "passage_id": "56e1b169cd28a01900c67a72",
@@ -1268,7 +1271,7 @@
      "f1": 0.4
     }
    ],
-   "seconds": 2.5
+   "seconds": 0.6
   },
   {
    "passage_id": "57105da9a58dae1900cd699e",
@@ -1336,7 +1339,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 4.4
+   "seconds": 1.3
   },
   {
    "passage_id": "5710ed7bb654c5140001fa2b",
@@ -1402,7 +1405,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 4.0
+   "seconds": 1.3
   },
   {
    "passage_id": "5726a9ed5951b619008f7969",
@@ -1465,7 +1468,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 3.3
+   "seconds": 1.0
   },
   {
    "passage_id": "5727cd7dff5b5019007d958e",
@@ -1518,7 +1521,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.5
+   "seconds": 0.7
   },
   {
    "passage_id": "5733a5f54776f41900660f45",
@@ -1581,7 +1584,7 @@
      "f1": 0.3333333333333333
     }
    ],
-   "seconds": 3.7
+   "seconds": 1.1
   },
   {
    "passage_id": "57271f125951b619008f8635",
@@ -1649,7 +1652,7 @@
      "f1": 0.5714285714285713
     }
    ],
-   "seconds": 5.3
+   "seconds": 1.6
   },
   {
    "passage_id": "570961aa200fba1400367f15",
@@ -1716,7 +1719,7 @@
      "f1": 0.5
     }
    ],
-   "seconds": 3.2
+   "seconds": 0.9
   },
   {
    "passage_id": "57291beb1d04691400779053",
@@ -1769,7 +1772,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.6
+   "seconds": 0.8
   },
   {
    "passage_id": "5728185f3acd2414000df45b",
@@ -1833,7 +1836,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 5.8
+   "seconds": 1.8
   },
   {
    "passage_id": "5728848cff5b5019007da298",
@@ -1887,7 +1890,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 1.8
+   "seconds": 0.5
   },
   {
    "passage_id": "5726847f708984140094c8ab",
@@ -1949,7 +1952,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.9
+   "seconds": 0.8
   },
   {
    "passage_id": "571077ecb654c5140001f909",
@@ -2013,7 +2016,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.7
+   "seconds": 0.7
   },
   {
    "passage_id": "5726e4eedd62a815002e9438",
@@ -2078,7 +2081,7 @@
      "f1": 0.22222222222222224
     }
    ],
-   "seconds": 4.5
+   "seconds": 1.4
   },
   {
    "passage_id": "57274f49f1498d1400e8f61e",
@@ -2142,7 +2145,7 @@
      "f1": 0.16666666666666666
     }
    ],
-   "seconds": 3.1
+   "seconds": 0.9
   },
   {
    "passage_id": "571cd88ddd7acb1400e4c18d",
@@ -2198,7 +2201,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.4
+   "seconds": 0.7
   },
   {
    "passage_id": "572fc5a1947a6a140053cc8a",
@@ -2264,7 +2267,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 2.2
+   "seconds": 0.6
   },
   {
    "passage_id": "5730de74f6cb411900e244fc",
@@ -2318,7 +2321,7 @@
      "f1": 0.08333333333333333
     }
    ],
-   "seconds": 3.1
+   "seconds": 0.9
   },
   {
    "passage_id": "56beb57b3aeaaa14008c9279",
@@ -2382,7 +2385,7 @@
      "f1": 1.0
     }
    ],
-   "seconds": 2.4
+   "seconds": 0.7
   },
   {
    "passage_id": "572974923f37b3190047840b",
@@ -2446,7 +2449,7 @@
      "f1": 0.22222222222222224
     }
    ],
-   "seconds": 4.2
+   "seconds": 1.2
   },
   {
    "passage_id": "572fbb04a23a5019007fc8f7",
@@ -2502,7 +2505,7 @@
      "f1": 0.0
     }
    ],
-   "seconds": 4.7
+   "seconds": 1.5
   }
  ]
 }

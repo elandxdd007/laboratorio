@@ -1,0 +1,833 @@
+{
+ "config": {
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_train": 24,
+  "k": 3,
+  "n_passages": 40,
+  "max_questions": 5,
+  "seed": 42,
+  "train_seed": 1234,
+  "epochs": 5,
+  "lr": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "max_grad_norm": 0.0,
+  "gen_epochs": 2,
+  "gen_lr": 0.0003,
+  "device": "cuda"
+ },
+ "environment": {
+  "torch": "2.16.0+cu132",
+  "cuda_available": true
+ },
+ "n_samples": 72,
+ "n_kept": 29,
+ "train_passages": [
+  {
+   "passage_id": "5730042804bcaa1900d77011",
+   "title": "Rhine",
+   "base_f1": 0.3928571428571429,
+   "samples": [
+    {
+     "seed": 10000,
+     "lines": 10,
+     "f1_after": 0.2,
+     "reward": -0.1928571428571429,
+     "kept": false,
+     "self_edit_raw": "1. The Rhine occupied its Late-Glacial valley at the beginning of the Holocene.\n2. As a meandering river, the Rhine reworked its ice-age braidplain.\n3. The formation of the Holocene Rhine-Meuse delta began at the beginning of the Holocene.\n4. The Holocene Rhine-Meuse delta began at the beginning of the Holocene.\n5. Coeval absolute sea-level rise and tectonic subsidence strongly influenced delta evolution.\n6. Other factors of importance to the shape of the delta include local tectonic activities of the Peel Boundary Fault, the substrate and geomorphology, and coastal-marine dynamics.\n7. The local tectonic activities of the Peel Boundary Fault influenced the shape of the delta.\n8. The substrate and geomorphology of the Rhine-Meuse delta were inherited from the Last Glacial period.\n9. The coastal-marine dynamics, including barrier and tidal inlet formations, were important in shaping the delta.\n10. The Rhine-Meuse delta formed in the Holocene, which coincides with the beginning of the Holocene."
+    },
+    {
+     "seed": 10001,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.3928571428571429,
+     "kept": false,
+     "self_edit_raw": "The Rhine occupied its Late-Glacial valley at the beginning of the Holocene. \nAs a meandering river, it reworked its ice-age braidplain. \nThe formation of the Holocene Rhine-Meuse delta began ~8,000 years ago. \nCoeval absolute sea-level rise and tectonic subsidence have strongly influenced delta evolution. \nOther factors of importance to the shape of the delta include the local tectonic activities of the Peel Boundary Fault, the substrate and geomorphology, and the coastal-marine dynamics."
+    },
+    {
+     "seed": 10002,
+     "lines": 1,
+     "f1_after": 0.29285714285714287,
+     "reward": -0.10000000000000003,
+     "kept": false,
+     "self_edit_raw": "The Rhine was occupied by the Holocene (~11,700 years ago). It reworked its ice-age braidplain. The Holocene Rhine-Meuse delta began (~8,000 years ago). Coeval absolute sea-level rise and tectonic subsidence have strongly influenced delta evolution. Other factors of importance to the shape of the delta include local tectonic activities of the Peel Boundary Fault, the substrate and geomorphology, and the coastal-marine dynamics."
+    }
+   ]
+  },
+  {
+   "passage_id": "5726ee28708984140094d656",
+   "title": "Victoria_and_Albert_Museum",
+   "base_f1": 0.13,
+   "samples": [
+    {
+     "seed": 10100,
+     "lines": 1,
+     "f1_after": 0.2571428571428572,
+     "reward": 0.12714285714285717,
+     "kept": true,
+     "self_edit_raw": "Victoria and Albert Museum (Victoria and Albert), 1913-1916, is a collection of over 10, 000 objects made from silver or gold. The museum's secular and sacred areas are divided into Christian and Jewish liturgical vessels and items. The main silver gallery includes the earliest known piece of English silver with a dated hallmark, a silver gilt beaker dated 1496–97. The collection includes the earliest known piece of English silver with a dated hallmark, a silver gilt beaker dated 1496–97. The main iron work gallery covers European wrought and cast iron from the medieval period to the early 20th century. The master of wrought ironwork Jean Tijou is represented by both examples of his work and designs on paper. One of the largest items is the Hereford Screen, weighing nearly 8 tonnes, 10. 5 metres high and 11 metres wide, designed by Sir George Gilbert Scott in 1862 for the chancel in Hereford Cathedral, from which it was removed in 1967. It was made by Skidmore & Company. Its structure of timber and cast iron is embellished with wrought iron, burnished brass and copper. Much of the copper and ironwork is painted in a wide range of colours."
+    },
+    {
+     "seed": 10101,
+     "lines": 1,
+     "f1_after": 0.2019047619047619,
+     "reward": 0.07190476190476189,
+     "kept": true,
+     "self_edit_raw": "The Victoria and Albert Museum was established in 1852. It holds over 10,000 objects made from silver or gold. The main silver gallery is divided into secular and sacred areas, covering both Christian and Jewish liturgical vessels and items. The collection includes the earliest known piece of English silver with a dated hallmark. Silversmiths' work is represented in the collection. One of the largest items is the Hereford Screen, weighing nearly 8 tonnes. The arches and columns are decorated with polished quartz and panels of mosaic. The collection includes the earliest known piece of English silver with a dated hallmark. The Hereford Screen, weighing nearly 8 tonnes, 10.5 metres high and 11 metres wide, designed by Sir George Gilbert Scott in 1862 for the chancel in Hereford Cathedral, from which it was removed in 1967. It was made by Skidmore & Company."
+    },
+    {
+     "seed": 10102,
+     "lines": 11,
+     "f1_after": 0.0,
+     "reward": -0.13,
+     "kept": false,
+     "self_edit_raw": "1. Victoria and Albert Museum (Victoria and Albert) was established in 1901.\n2. The Victoria and Albert Museum is located in London, England.\n3. The collection at Victoria and Albert Museum includes over 10, 000 objects made from silver or gold.\n4. The museum has a secular and sacred gallery, with items from both Christian and Jewish liturgical vessels and items.\n5. The main silver gallery includes items from British silver pre-1800, British silver 1800 to 1900, and modernist to contemporary silver.\n6. The European silver gallery includes items from European wrought and cast iron from the mediaeval period to the early 20th century.\n7. The museum has a significant collection of British silver, including a silver gilt beaker dated 1496–97.\n8. The main iron work gallery includes European wrought and cast iron from the mediaeval period to the early 20th century.\n9. The collection includes the earliest known piece of English silver with a dated hallmark.\n10. The master of wrought ironwork Jean Tijou is represented by examples of his work and designs on paper.\n11. One of the largest items in the collection is the Hereford Screen, weighing nearly 8 tonnes, 10. 5 metres high, and 11 metres wide, designed by Sir George Gilbert Scott in 1862 for the chancel in Hereford Cathedral, from which it was removed in 1967."
+    }
+   ]
+  },
+  {
+   "passage_id": "56e76abf37bdd419002c3f75",
+   "title": "Teacher",
+   "base_f1": 0.12222222222222223,
+   "samples": [
+    {
+     "seed": 10200,
+     "lines": 6,
+     "f1_after": 0.1142857142857143,
+     "reward": -0.007936507936507936,
+     "kept": false,
+     "self_edit_raw": "Teachers face occupational hazards in their work, including:\n- Occupational stress leading to mental and physical health issues.\n- Productivity reduction due to administrative pressure and long hours.\n- Students' performance decline due to lack of attention and care.\n- Teacher burnout due to high expectations, long hours, and heavy workload.\n\nOccupational stress can be caused by:\n- Organizational changes\n- Relationships with students\n- Frustrations from fellow teachers\n- Administrative personnel\n- Long hours with heavy workload\n\nTeachers are at high risk for occupational burnout due to:\n- High expectations\n- Long hours\n- Heavy workload\n\nLong-term exposure to occupational stress can lead to:\n- Decreased productivity\n- Physical health issues\n- Mental health problems\n- Emotional stress\n\nTeachers' mental and physical health can negatively impact:\n- Teachers' productivity\n- Students' performance\n- Teachers' mental health\n\nTeachers' productivity can be negatively impacted by:\n- Organizational change\n- Long hours with heavy workload\n- Teacher burnout\n\nTeachers' mental health can negatively impact:\n- Teachers' productivity\n- Students' performance\n- Teachers' mental health\n\nTeachers' mental health can negatively impact:\n- Teachers' productivity\n- Students' performance\n- Teachers' mental health\n\nTeachers' productivity can be negatively impacted by:\n- Organizational change\n- Long hours with heavy workload\n- Teacher burnout\n\nTeachers' mental health can negatively impact:\n- Teachers' productivity\n- Students' performance\n- Teachers' mental health\n\nTeachers' productivity can be negatively impacted by:\n- Organizational change\n- Long hours"
+    },
+    {
+     "seed": 10201,
+     "lines": 1,
+     "f1_after": 0.23076923076923075,
+     "reward": 0.10854700854700852,
+     "kept": true,
+     "self_edit_raw": "Teachers face occupational hazards including stress, which can impact mental and physical health, productivity, and student performance. Teachers are at risk for occupational burnout."
+    },
+    {
+     "seed": 10202,
+     "lines": 4,
+     "f1_after": 0.13333333333333333,
+     "reward": 0.0111111111111111,
+     "kept": true,
+     "self_edit_raw": "Teachers are at risk for occupational stress.\nTeachers are at risk for burnout.\nTeachers face several occupational hazards in their line of work.\nTeachers are at high risk for occupational burnout.\nTeachers are at risk for occupational stress.\nTeachers are at risk for burnout."
+    }
+   ]
+  },
+  {
+   "passage_id": "56beb7953aeaaa14008c92ab",
+   "title": "Super_Bowl_50",
+   "base_f1": 0.12,
+   "samples": [
+    {
+     "seed": 10300,
+     "lines": 20,
+     "f1_after": 0.0,
+     "reward": -0.12,
+     "kept": false,
+     "self_edit_raw": "Implication 1: The Broncos defeated the Pittsburgh Steelers in Super Bowl XLIX.\nImplication 2: The Broncos defeated the New England Patriots in Super Bowl 50.\nImplication 3: Manning threw no interceptions during the season.\nImplication 4: The Broncos won Super Bowl XLIX.\nImplication 5: The Broncos won Super Bowl 50.\nImplication 6: Manning didn't throw any interceptions in the two playoff games.\nImplication 7: The Broncos defeated the New England Patriots.\nImplication 8: The Broncos defeated the Pittsburgh Steelers.\nImplication 9: The Broncos lost the Super Bowl.\nImplication 10: The Broncos won the Super Bowl.\nImplication 11: The Broncos beat the New England Patriots.\nImplication 12: The Broncos won the AFC Championship Game.\nImplication 13: The Broncos defeated the Pittsburgh Steelers in the divisional round.\nImplication 14: The Broncos won the divisional round.\nImplication 15: The Broncos won the Super Bowl.\nImplication 16: The Broncos defeated the New England Patriots in the AFC Championship Game.\nImplication 17: The Broncos won the AFC Championship Game.\nImplication 18: The Broncos defeated the Pittsburgh Steelers in the divisional round.\nImplication 19: The Broncos won the divisional round.\nImplication 20: The Broncos won the Super Bowl.\nImplication 21: The Broncos defeated the New England Patriots in the AFC Championship Game.\nImplication 22: The"
+    },
+    {
+     "seed": 10301,
+     "lines": 3,
+     "f1_after": 0.17559808612440192,
+     "reward": 0.055598086124401924,
+     "kept": true,
+     "self_edit_raw": "Implication 1: The Broncos defeated the Pittsburgh Steelers in the divisional round, 23–16, by scoring 11 points in the final three minutes of the game.\nImplication 2: The Broncos beat the defending Super Bowl XLIX champion New England Patriots in the AFC Championship Game, 20–18, by intercepting a pass on New England's 2-point conversion attempt with 17 seconds left on the clock.\nImplication 3: Despite Manning's problems with interceptions during the season, he didn't throw any in their two playoff games."
+    },
+    {
+     "seed": 10302,
+     "lines": 9,
+     "f1_after": 0.0,
+     "reward": -0.12,
+     "kept": false,
+     "self_edit_raw": "Implications:\n\n1. The Broncos defeated the Pittsburgh Steelers in the divisional round.\n2. The Broncos beat the New England Patriots in the AFC Championship Game.\n3. The Broncos won their divisional round.\n4. The Broncos won their AFC Championship Game.\n5. The Broncos had no interceptions in their playoff games.\n6. The Broncos didn't throw any interceptions in their playoff games.\n7. The Broncos had a 2-point conversion attempt interception on the Broncos' 2-point conversion attempt.\n8. The Broncos had a 2-point conversion attempt interception on the New England Patriots' 2-point conversion attempt.\n9. The Broncos had a 2-point conversion attempt interception on the AFC Championship Game.\n10. The Broncos had no interceptions in their playoff games.\n11. The Broncos had no interceptions in their playoff games.\n12. The Broncos had no interceptions in their playoff games.\n13. The Broncos had no interceptions in their playoff games.\n14. The Broncos had no interceptions in their playoff games.\n15. The Broncos had no interceptions in their playoff games.\n16. The Broncos had no interceptions in their playoff games.\n17. The Broncos had no interceptions in their playoff games.\n18. The Broncos had no interceptions in their playoff games.\n19. The Broncos had no interceptions in their playoff games.\n20. The Broncos had no interceptions in their playoff games."
+    }
+   ]
+  },
+  {
+   "passage_id": "56e1b355e3433e14004230b0",
+   "title": "Computational_complexity_theory",
+   "base_f1": 0.1111111111111111,
+   "samples": [
+    {
+     "seed": 10400,
+     "lines": 1,
+     "f1_after": 0.3333333333333333,
+     "reward": 0.2222222222222222,
+     "kept": true,
+     "self_edit_raw": "Non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once. Computational_complexity_theory is about computational resources and models. Computational_complexity_theory includes concepts related to time complexity, space complexity, and other computational models."
+    },
+    {
+     "seed": 10401,
+     "lines": 1,
+     "f1_after": 0.35,
+     "reward": 0.23888888888888887,
+     "kept": true,
+     "self_edit_raw": "Some computational problems are easier to analyze in terms of more unusual resources. For example, a non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once. The non-deterministic Turing machine has very little to do with how we physically want to compute algorithms, but its branching exactly captures many of the mathematical models we want to analyze, so that non-deterministic time is a very important resource in analyzing computational problems."
+    },
+    {
+     "seed": 10402,
+     "lines": 1,
+     "f1_after": 0.35,
+     "reward": 0.23888888888888887,
+     "kept": true,
+     "self_edit_raw": "Some computational problems are easier to analyze in terms of more unusual resources. For example, a non-deterministic Turing machine is a computational model that is allowed to branch out to check many different possibilities at once. The non-deterministic Turing machine has very little to do with how we physically want to compute algorithms, but its branching exactly captures many of the mathematical models we want to analyze, so that non-deterministic time is a very important resource in analyzing computational problems."
+    }
+   ]
+  },
+  {
+   "passage_id": "572fffb1b2c2fd14005686f9",
+   "title": "Islamism",
+   "base_f1": 0.0,
+   "samples": [
+    {
+     "seed": 10500,
+     "lines": 3,
+     "f1_after": 0.19828282828282828,
+     "reward": 0.19828282828282828,
+     "kept": true,
+     "self_edit_raw": "Iqbal's fear that secularism and nationalism weaken Islam and Muslim society was directly mentioned in the passage. The passage states, \"Iqbal expressed fears that not only would secularism and secular nationalism weaken the spiritual foundations of Islam and Muslim society, but that India's Hindu-majority population would crowd out Muslim heritage, culture and political influence.\"\n\nIqbal's role as president of the Muslim League in 1930 and 1932 was also mentioned in the passage. The passage states, \"Sir Muhammad Iqbal was elected president of the Muslim League in 1930 at its session in Allahabad as well as for the session in Lahore in 1932.\"\n\nThe passage mentions Iqbal's address at Allahabad in 1930, which inspired the Pakistan movement. The address was later called \"Iqbal's Lahore Address\" in honor of Iqbal's visit to Lahore."
+    },
+    {
+     "seed": 10501,
+     "lines": 1,
+     "f1_after": 0.12,
+     "reward": 0.12,
+     "kept": true,
+     "self_edit_raw": "Iqbal's fear of secularism and nationalism weakening Islamic foundations and Muslim society led to his advocacy for greater Islamic political cooperation and unity. Sir Muhammad Iqbal, elected president of the Muslim League in 1930 and 1932, championed the idea of a Muslim-majority state in northwestern India."
+    },
+    {
+     "seed": 10502,
+     "lines": 6,
+     "f1_after": 0.03333333333333333,
+     "reward": 0.03333333333333333,
+     "kept": true,
+     "self_edit_raw": "- Iqbal's fears about secularism and nationalism weakening Islam and Muslim society\n- Iqbal's promotion of ideas of greater Islamic political cooperation and unity\n- Iqbal's election as president of the Muslim League in 1930 and 1932\n- Iqbal's presidency as president of the Muslim League in 1930\n- Iqbal's address outlining a vision of an independent state for Muslim-majority provinces in northwestern India\n- Iqbal's involvement in the Pakistan movement"
+    }
+   ]
+  },
+  {
+   "passage_id": "5727afa82ca10214002d93c2",
+   "title": "Harvard_University",
+   "base_f1": 0.03076923076923077,
+   "samples": [
+    {
+     "seed": 10600,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.03076923076923077,
+     "kept": false,
+     "self_edit_raw": "- Harvard was formed in 1636.\n- It was initially called \"New College\" or \"the college at New Towne\".\n- In 1638, the college became home for North America's first known printing press.\n- In 1639, the college was renamed Harvard College.\n- It was established after the charter creating the Harvard Corporation was granted in 1650."
+    },
+    {
+     "seed": 10601,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.03076923076923077,
+     "kept": false,
+     "self_edit_raw": "1. Harvard was formed in 1636.\n2. It was initially called \"New College\" or \"the college at New Towne\".\n3. In 1638, the college became home for North America's first known printing press.\n4. In 1639, the college was renamed Harvard College.\n5. The charter creating the Harvard Corporation was granted in 1650.\n6. It was initially called \"New College\" or \"the college at New Towne\".\n7. In 1638, the college became home for North America's first known printing press.\n8. In 1639, the college was renamed Harvard College.\n9. The charter creating the Harvard Corporation was granted in 1650.\n10. It was initially called \"New College\" or \"the college at New Towne\".\n11. In 1638, the college became home for North America's first known printing press.\n12. In 1639, the college was renamed Harvard College.\n13. The charter creating the Harvard Corporation was granted in 1650.\n14. It was initially called \"New College\" or \"the college at New Towne\".\n15. In 1638, the college became home for North America's first known printing press.\n16. In 1639, the college was renamed Harvard College.\n17. The charter creating the Harvard Corporation was granted in 1650.\n18. It"
+    },
+    {
+     "seed": 10602,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.03076923076923077,
+     "kept": false,
+     "self_edit_raw": "1. Harvard was formed in 1636.\n2. It was initially called \"New College\" or \"the college at New Towne\".\n3. In 1638, the college became home for North America's first known printing press.\n4. In 1639, the college was renamed Harvard College.\n5. The charter creating the Harvard Corporation was granted in 1650."
+    }
+   ]
+  },
+  {
+   "passage_id": "57332562d058e614000b5730",
+   "title": "Warsaw",
+   "base_f1": 0.028571428571428574,
+   "samples": [
+    {
+     "seed": 10700,
+     "lines": 14,
+     "f1_after": 0.0,
+     "reward": -0.028571428571428574,
+     "kept": false,
+     "self_edit_raw": "1. The first fortified settlements on the site of today's Warsaw were located in Bródno (9th/10th century).\n2. The Prince of Płock, Bolesław II of Masovia, established this settlement, the modern-day Warsaw, in about 1300.\n3. In the beginning of the 14th century, Warsaw became one of the seats of the Dukes of Masovia.\n4. The economic activities of Warsaw during the 13th century were mainly on crafts and trade.\n5. Warsaw was once the capital of the Masovian Duchy.\n6. The duchy was reincorporated into the Polish Crown in 1526.\n7. The economic activities of Warsaw during the 14th century were mainly on crafts and trade.\n8. The city's economy in the 15th century was more focused on trade.\n9. The city's economic activities in the 16th century were mainly on crafts and trade.\n10. The city's economic activities in the 17th century were mainly on crafts and trade.\n11. The city's economic activities in the 18th century were mainly on crafts and trade.\n12. The city's economic activities in the 19th century were mainly on crafts and trade.\n13. The city's economic activities in the 20th century were mainly on crafts and trade.\n14. The city's economic activities in the 21st century were mainly on crafts and trade.\n1"
+    },
+    {
+     "seed": 10701,
+     "lines": 7,
+     "f1_after": 0.2,
+     "reward": 0.17142857142857143,
+     "kept": true,
+     "self_edit_raw": "1. Warsaw was founded in 1300.\n2. The first fortified settlements on the site of Warsaw were in Bródno (9th/10th century) and Jazdów (12th/13th century).\n3. The Prince of Płock, Bolesław II of Masovia, established Warsaw in about 1300.\n4. The modern-day Warsaw, also known as Warsaw, was established in 1413.\n5. Warsaw's economy in the 14th century was based on crafts and trade.\n6. In the 15th century, the duchy was reincorporated into the Polish Crown.\n7. The population of Warsaw was approximately 100,000 in 1526."
+    },
+    {
+     "seed": 10702,
+     "lines": 10,
+     "f1_after": 0.2571428571428572,
+     "reward": 0.2285714285714286,
+     "kept": true,
+     "self_edit_raw": "1. Warsaw was established in about 1300.\n2. The Prince of Płock, Bolesław II of Masovia, established Warsaw.\n3. Warsaw became one of the seats of the Dukes of Masovia.\n4. Warsaw's economy in the beginning of the 14th century was mostly crafts and trade.\n5. Warsaw was founded on the site of a small fishing village.\n6. The Prince of Płock, Bolesław II of Masovia, established Warsaw in 1300.\n7. The modern-day Warsaw was founded by Prince Bolesław II of Masovia.\n8. The city was founded as the official capital of the Masovian Duchy in 1413.\n9. Warsaw was in the center of the Polish Crown in 1526.\n10. The local ducal line was extinct by the time Warsaw was reincorporated into the Polish Crown in 1526."
+    }
+   ]
+  },
+  {
+   "passage_id": "57286c8cff5b5019007da218",
+   "title": "Yuan_dynasty",
+   "base_f1": 0.13333333333333333,
+   "samples": [
+    {
+     "seed": 10800,
+     "lines": 7,
+     "f1_after": 0.13333333333333333,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "1. During the Southern Song dynasty, the descendant of Confucius at Qufu, the Duke Yansheng Kong Duanyou fled south with the Song Emperor to Quzhou.\n2. In the Northern Song dynasty, the newly established Jin dynasty appointed Kong Duancao, the brother of Kong Duanyou's brother, who remained in Qufu as Duke Yansheng.\n3. From the Southern Song dynasty to the Yuan dynasty, there were two Duke Yanshengs, once in the north in Qufu and the other in the south at Quzhou.\n4. During the Yuan dynasty, the Emperor Kublai Khan invited the southern Duke Yansheng Kong Zhu to return to Qufu.\n5. Kong Zhu refused to return, and Kong Duancao gave up the title, so the northern branch of the family kept the title of Duke Yansheng.\n6. Confucius's descendants in Quzhou alone number 30, 000.\n7. During the Yuan dynasty, one of Confucius' descendants moved from China to Goryeo era Korea and established a branch of the family there after marrying a Korean woman."
+    },
+    {
+     "seed": 10801,
+     "lines": 1,
+     "f1_after": 0.1619047619047619,
+     "reward": 0.02857142857142858,
+     "kept": true,
+     "self_edit_raw": "The Southern Song dynasty, during which the Duke Yansheng Kong Duanyou fled south with the Song Emperor to Quzhou, established the Jin dynasty (1115–1234) in the north. During the Yuan dynasty, the Emperor Kublai Khan invited the southern Duke Yansheng Kong Zhu to return to Qufu, but Kong Zhu refused. The southern branch of the family continued to live in Quzhou. Confucius's descendants in Quzhou alone number 30,000. Confucius's descendant moved from China to Goryeo era Korea, where he established a branch of the family."
+    },
+    {
+     "seed": 10802,
+     "lines": 8,
+     "f1_after": 0.06944444444444445,
+     "reward": -0.06388888888888888,
+     "kept": false,
+     "self_edit_raw": "Implication 1: The Southern Song dynasty's descendant of Confucius, Kong Duanyou, fled south with the Song Emperor to Quzhou.\nImplication 2: The newly established Jin dynasty in the north appointed Kong Duancao, the brother of Kong Duanyou, as Duke Yansheng.\nImplication 3: From that time up until the Yuan dynasty, there were two Duke Yanshengs.\nImplication 4: The Emperor Kublai Khan invited the southern Duke Yansheng Kong Zhu to return to Qufu.\nImplication 5: Kong Zhu refused to give up the title and gave up the title, so the northern branch of the family kept the title of Duke Yansheng.\nImplication 6: The southern branch of the family still remained in Quzhou where they lived to this day.\nImplication 7: Confucius's descendants in Quzhou alone number 30,000.\nImplication 8: During the Yuan dynasty, one of Confucius's descendants moved from China to Goryeo era Korea and established a branch of the family there after marrying a Korean woman."
+    }
+   ]
+  },
+  {
+   "passage_id": "572909ebaf94a219006a9fc5",
+   "title": "Kenya",
+   "base_f1": 0.11648351648351649,
+   "samples": [
+    {
+     "seed": 10900,
+     "lines": 7,
+     "f1_after": 0.0,
+     "reward": -0.11648351648351649,
+     "kept": false,
+     "self_edit_raw": "1. Kenya is a presidential representative democratic republic.\n2. The President is the head of state and head of government.\n3. The Executive power is exercised by the government.\n4. Legislative power is vested in both the government and the National Assembly and the Senate.\n5. The Judiciary is independent of the executive and the legislature.\n6. There was growing concern about the executive's increasing involvement with the judiciary during Moi's tenure.\n7. This concern led to growing pressure on the President to investigate and address any potential issues with the judiciary."
+    },
+    {
+     "seed": 10901,
+     "lines": 10,
+     "f1_after": 0.028571428571428574,
+     "reward": -0.0879120879120879,
+     "kept": false,
+     "self_edit_raw": "Implication 1: Kenya is a country in East Africa with a presidential system of government.\nImplication 2: Kenya's President is also the head of state and head of government.\nImplication 3: Kenya has a multi-party system.\nImplication 4: Kenya's Executive power is exercised by the government.\nImplication 5: Kenya's Legislative power is vested in both the government and the National Assembly and the Senate.\nImplication 6: Kenya has a judicial system that is independent of the executive and the legislature.\nImplication 7: There was growing concern about the executive's increasing involvement with the judiciary during Moi's tenure.\nImplication 8: Kenya is considered a developing country with a presidential system of government.\nImplication 9: Kenya has a parliamentary system of government.\nImplication 10: Kenya's judiciary is seen as independent of the executive and the legislature."
+    },
+    {
+     "seed": 10902,
+     "lines": 7,
+     "f1_after": 0.3221428571428572,
+     "reward": 0.2056593406593407,
+     "kept": true,
+     "self_edit_raw": "Implication 1: Kenya is a presidential representative democratic republic.\nImplication 2: The President is the head of state and head of government.\nImplication 3: Executive power is exercised by the government.\nImplication 4: Legislative power is vested in both the government and the National Assembly and the Senate.\nImplication 5: The Judiciary is independent of the executive and the legislature.\nImplication 6: There was growing concern, especially during former president Daniel Arap Moi's tenure, that the executive was increasingly meddling with the affairs of the judiciary.\nImplication 7: Kenya's President is the head of state and head of government."
+    }
+   ]
+  },
+  {
+   "passage_id": "56e120a1e3433e1400422c38",
+   "title": "Nikola_Tesla",
+   "base_f1": 0.29545454545454547,
+   "samples": [
+    {
+     "seed": 11000,
+     "lines": 1,
+     "f1_after": 0.16666666666666666,
+     "reward": -0.1287878787878788,
+     "kept": false,
+     "self_edit_raw": "Tesla exhibited a pre-atomic understanding of physics in his writings. He disagreed with the theory of atoms being composed of smaller subatomic particles, stating there was no such thing as an electron creating an electric charge (he believed that if electrons existed at all, they were some fourth state of matter or \"sub-atom\" that could only exist in an experimental vacuum and that they had nothing to do with electricity). Tesla believed that atoms are immutable—they could not change state or be split in any way. He was a believer in the 19th century concept of an all pervasive \"ether\" that transmitted electrical energy."
+    },
+    {
+     "seed": 11001,
+     "lines": 1,
+     "f1_after": 0.10984848484848485,
+     "reward": -0.1856060606060606,
+     "kept": false,
+     "self_edit_raw": "Tesla's pre-atomic understanding of physics influenced his belief in the 19th century concept of an all pervasive \"ether\" that transmitted electrical energy. Tesla's writings on atoms and sub-atomic particles challenged the prevailing atomic theory of the time."
+    },
+    {
+     "seed": 11002,
+     "lines": 3,
+     "f1_after": 0.0,
+     "reward": -0.29545454545454547,
+     "kept": false,
+     "self_edit_raw": "Tesla exhibited a pre-atomic understanding of physics.\n249 Tesla believed that atoms are immutable.\n249 He was a believer in the 19th century concept of an all pervasive \"ether\" that transmitted electrical energy."
+    }
+   ]
+  },
+  {
+   "passage_id": "56e1ee4de3433e1400423210",
+   "title": "Computational_complexity_theory",
+   "base_f1": 0.09090909090909091,
+   "samples": [
+    {
+     "seed": 11100,
+     "lines": 7,
+     "f1_after": 0.20795454545454545,
+     "reward": 0.11704545454545454,
+     "kept": true,
+     "self_edit_raw": "1. Many known complexity classes are suspected to be unequal.\n2. This has not been proved.\n3. For instance, P ⊆ NP ⊆ PP ⊆ PSPACE.\n4. If P is not equal to NP, then P is not equal to PSPACE either.\n5. There are many known complexity classes between P and PSPACE.\n6. It is possible that all these complexity classes collapse to one class.\n7. Proving that any of these classes are unequal would be a major breakthrough in complexity theory.\n8. Proving that any of these classes are unequal would be a major breakthrough in complexity theory."
+    },
+    {
+     "seed": 11101,
+     "lines": 1,
+     "f1_after": 0.36764705882352944,
+     "reward": 0.2767379679144385,
+     "kept": true,
+     "self_edit_raw": "Many known complexity classes are suspected to be unequal, but this has not been proved. For instance, P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible that P = PSPACE. If P is not equal to NP, then P is not equal to PSPACE either. Since there are many known complexity classes between P and PSPACE, such as RP, BPP, PP, BQP, MA, PH, etc., it is possible that all these complexity classes collapse to one class. Proving that any of these classes are unequal would be a major breakthrough in complexity theory."
+    },
+    {
+     "seed": 11102,
+     "lines": 5,
+     "f1_after": 0.026315789473684213,
+     "reward": -0.0645933014354067,
+     "kept": false,
+     "self_edit_raw": "Many known complexity classes are suspected to be unequal, but this has not been proved. \nFor instance, P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible that P = PSPACE. \nIf P is not equal to NP, then P is not equal to PSPACE either. \nSince there are many known complexity classes between P and PSPACE, such as RP, BPP, PP, BQP, MA, PH, etc., it is possible that all these complexity classes collapse to one class. \nProving that any of these classes are unequal would be a major breakthrough in complexity theory."
+    }
+   ]
+  },
+  {
+   "passage_id": "572f58d9a23a5019007fc57d",
+   "title": "Rhine",
+   "base_f1": 0.1727272727272727,
+   "samples": [
+    {
+     "seed": 11200,
+     "lines": 5,
+     "f1_after": 0.2,
+     "reward": 0.02727272727272731,
+     "kept": true,
+     "self_edit_raw": "The lake is located in Germany, Switzerland, and Austria.\nLake Constance consists of three bodies of water: the Obersee, Untersee, and the Seerhein.\nThe lake's shorelines lie in the German states of Bavaria and Baden-Württemberg, the Austrian state of Vorarlberg, and the Swiss cantons of Thurgau and St. Gallen.\nThe Rhine flows into it from the south following the Swiss-Austrian border.\nThe lake is situated at approximately 47°39′N 9°19′E﻿ / ﻿47.650°N 9.317°E﻿ / 47.650; 9.317."
+    },
+    {
+     "seed": 11201,
+     "lines": 6,
+     "f1_after": 0.2285714285714286,
+     "reward": 0.05584415584415589,
+     "kept": true,
+     "self_edit_raw": "Implication 1: The lake is located in Germany, Switzerland, and Austria.\nImplication 2: The lake is situated near the Alps.\nImplication 3: The lake's shorelines are in the German states of Bavaria and Baden-Württemberg, the Austrian state of Vorarlberg, and the Swiss cantons of Thurgau and St. Gallen.\nImplication 4: The lake's shoreline is in the southern part of the Rhine, following the border between the Swiss and Austrian states.\nImplication 5: The lake is approximately 47°39′N 9°19′E﻿ / ﻿47.650°N 9.317°E﻿ / 47.650; 9.317.\nImplication 6: The lake's connection to the Rhine is through the Seerhein stretch."
+    },
+    {
+     "seed": 11202,
+     "lines": 9,
+     "f1_after": 0.09714285714285714,
+     "reward": -0.07558441558441556,
+     "kept": false,
+     "self_edit_raw": "1. The lake Constance consists of three bodies of water.\n2. It is situated in Germany, Switzerland, and Austria.\n3. It is located at approximately 47°39′N 9°19′E﻿ / ﻿47.650°N 9.317°E﻿ / 47.650; 9.317.\n4. It is connected to the Rhine by the Seerhein.\n5. The lake is at the end of the Rhine.\n6. It flows into the Rhine from the south.\n7. It is situated at the border of the Swiss and Austrian states.\n8. It is located near the Alps.\n9. It is approximately 47°39′N 9°19′E﻿ / ﻿47.650°N 9.317°E﻿ / 47.650; 9.317."
+    }
+   ]
+  },
+  {
+   "passage_id": "5725db98ec44d21400f3d6c5",
+   "title": "Fresno,_California",
+   "base_f1": 0.039999999999999994,
+   "samples": [
+    {
+     "seed": 11300,
+     "lines": 5,
+     "f1_after": 0.11904761904761904,
+     "reward": 0.07904761904761905,
+     "kept": true,
+     "self_edit_raw": "Implication 1: Sunnyside is a neighborhood located in Fresno, California, with its main thoroughfare being Kings Canyon Avenue and Clovis Avenue.\nImplication 2: Sunnyside is part of Fresno County, California.\nImplication 3: Sunnyside experienced significant growth in the 1950s and 1970s.\nImplication 4: Sunnyside is home to the Sunnyside Country Club.\nImplication 5: The Sunnyside Country Club maintains a golf course designed by William P. Bell."
+    },
+    {
+     "seed": 11301,
+     "lines": 12,
+     "f1_after": 0.0,
+     "reward": -0.039999999999999994,
+     "kept": false,
+     "self_edit_raw": "1. Fresno is located on the far southeast side of California.\n2. The Sunnyside neighborhood is bounded by Kings Canyon Avenue and Clovis Avenue.\n3. Sunnyside is a county island within Fresno County.\n4. The Sunnyside Country Club was established in the 1950s through the 1970s.\n5. The Sunnyside Country Club maintains a golf course designed by William P. Bell.\n6. Fresno, California, is located on the far southeast side of California.\n7. The Sunnyside neighborhood is situated on the western edge of Fresno.\n8. The Sunnyside Country Club is located in the heart of Fresno.\n9. Fresno County, California, is located in the southwestern part of California.\n10. The Sunnyside neighborhood is part of the County of Fresno.\n11. The Sunnyside Country Club is a local golf course in the Fresno County.\n12. The Sunnyside neighborhood is a significant part of Fresno's development history."
+    },
+    {
+     "seed": 11302,
+     "lines": 14,
+     "f1_after": 0.03636363636363636,
+     "reward": -0.003636363636363632,
+     "kept": false,
+     "self_edit_raw": "- Fresno, California is located on the far southeast side of Fresno.\n- Sunnyside is a neighborhood on Fresno's far southeast side.\n- Kings Canyon Avenue and Clovis Avenue are major thoroughfares in Sunnyside.\n- Fresno County is within the City of Fresno.\n- Fresno City Hall is in the City of Fresno.\n- Sunnyside Country Club maintains a golf course designed by William P. Bell.\n- The Sunnyside Country Club is located in the neighborhood of Sunnyside.\n- Sunnyside is a county island within Fresno County.\n- The neighborhood of Sunnyside has experienced a surge in new home construction.\n- Sunnyside is part of the Sunnyside Country Club.\n- The Sunnyside Country Club is a golf course designed by William P. Bell.\n- The Sunnyside Country Club is located in the neighborhood of Sunnyside.\n- Sunnyside is on the far southeast side of Fresno.\n- Fresno City Hall is in the City of Fresno.\n- The Sunnyside Country Club is part of the Sunnyside Country Club.\n- Sunnyside Country Club is a golf course designed by William P. Bell.\n- The Sunnyside Country Club is located in the neighborhood of Sunnyside.\n- Sunnyside is a county island within Fresno County.\n- Sunnyside is part of the Sunnyside Country Club.\n- Sunnyside is a county island within Fresno County.\n- Sunnyside is a"
+    }
+   ]
+  },
+  {
+   "passage_id": "57113f83b654c5140001fc29",
+   "title": "Steam_engine",
+   "base_f1": 0.03636363636363636,
+   "samples": [
+    {
+     "seed": 11400,
+     "lines": 10,
+     "f1_after": 0.0,
+     "reward": -0.03636363636363636,
+     "kept": false,
+     "self_edit_raw": "- Steam engines remained the dominant source of power until the early 20th century.\n- The steam turbine replaced reciprocating (piston) steam engines in the 20th century.\n- The passage mentions that steam engines were used in shipping until the 20th century.\n- Steam engines were crucial in the development of electric motors.\n- Steam engines were essential for the development of internal combustion engines.\n- The passage describes a decline in the use of steam engines in the early 20th century.\n- Steam engines were a significant component of the early 20th-century ship design.\n- Steam engines were the primary source of power for shipping during the 20th century.\n- Steam turbines were developed to replace reciprocating (piston) steam engines.\n- Steam engines were a key factor in the evolution of internal combustion engines."
+    },
+    {
+     "seed": 11401,
+     "lines": 7,
+     "f1_after": 0.0,
+     "reward": -0.03636363636363636,
+     "kept": false,
+     "self_edit_raw": "- Steam engines were prevalent in the early 19th century.\n- They were used to power ships, particularly in shipping.\n- They were replaced by electric motors and internal combustion engines.\n- Steam engines were the dominant source of power until the 20th century.\n- They were replaced by steam turbines in the 20th century.\n- They were replaced by internal combustion engines in the 20th century.\n- They were replaced by electric motors in the 20th century."
+    },
+    {
+     "seed": 11402,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.03636363636363636,
+     "kept": false,
+     "self_edit_raw": "1. Steam engine is a type of compound engine that utilizes steam for power.\n2. The steam engine was introduced in the 19th century.\n3. In the early 20th century, steam engines were replaced by electric motors and internal combustion engines.\n4. The steam turbine was invented around the same time as the steam engine.\n5. Steam engines are still used in shipping today, but they are replaced by newer, more efficient power sources."
+    }
+   ]
+  },
+  {
+   "passage_id": "56bec3153aeaaa14008c9389",
+   "title": "Super_Bowl_50",
+   "base_f1": 0.0,
+   "samples": [
+    {
+     "seed": 11500,
+     "lines": 3,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- The advertisements had not yet sold out.\n- CBS mandated that all advertisers purchase a package covering time on both the television and digital broadcasts of the game.\n- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- The advertisements had not yet sold out.\n- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- CBS mandated that all advertisers purchase a package covering time on both the television and digital broadcasts of the game.\n- The advertisements had not yet sold out.\n- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- The advertisements had not yet sold out.\n- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- CBS mandated that all advertisers purchase a package covering time on both the television and digital broadcasts of the game.\n- The advertisements had not yet sold out.\n- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- The advertisements had not yet sold out.\n- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- CBS mandated that all advertisers purchase a package covering time on both the television and digital broadcasts of the game.\n- The advertisements"
+    },
+    {
+     "seed": 11501,
+     "lines": 7,
+     "f1_after": 0.08,
+     "reward": 0.08,
+     "kept": true,
+     "self_edit_raw": "Implication 1: Super Bowl 50's price set by CBS was a record high.\nImplication 2: CBS mandated all advertisers to purchase a package for Super Bowl advertisements.\nImplication 3: CBS allowed digital streams to carry all national advertising during the game.\nImplication 4: CBS's multi-year contract with Anheuser-Busch InBev ended.\nImplication 5: Doritos participated in the \"Crash the Super Bowl\" contest.\nImplication 6: Nintendo and The Pokémon Company made their Super Bowl debut.\nImplication 7: Super Bowl 50 was the final year of the multi-year contract with Anheuser-Busch InBev."
+    },
+    {
+     "seed": 11502,
+     "lines": 8,
+     "f1_after": 0.1,
+     "reward": 0.1,
+     "kept": true,
+     "self_edit_raw": "- CBS set the base rate for a 30-second advertisement at $5,000,000.\n- This record high price for a Super Bowl ad.\n- CBS mandated that all advertisers purchase a package covering time on both the television and digital broadcasts of the game.\n- For the first time, digital streams of the game would carry all national advertising in pattern with the television broadcast.\n- CBS was the final year in a multi-year contract with Anheuser-Busch InBev that allowed the beer manufacturer to air multiple advertisements during the game at a steep discount.\n- It was the final year that Doritos, a longtime sponsor of the game, held its \"Crash the Super Bowl\" contest.\n- Nintendo and The Pokémon Company also made their Super Bowl debut.\n- Promotion of the 20th anniversary of the Pokémon video game and media franchise."
+    }
+   ]
+  },
+  {
+   "passage_id": "5733a32bd058e614000b5f32",
+   "title": "Warsaw",
+   "base_f1": 0.0,
+   "samples": [
+    {
+     "seed": 11600,
+     "lines": 14,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "1. Warsaw is the title of the passage.\n2. Polonia Warsaw has a history dating back to 2000.\n3. The passage mentions that Polonia Warsaw won the country's championship in 1946.\n4. The passage states that Polonia Warsaw was relegated from the top flight in 2013.\n5. The passage details Polonia Warsaw's home venue.\n6. The passage indicates that Polonia Warsaw is currently playing in the 4th league of the National Polish Football Association structure.\n7. The passage refers to Polonia Warsaw as \"their local rivals.\"\n8. The passage mentions that Polonia Warsaw has a history dating back to 2000.\n9. The passage refers to Polonia Warsaw as \"their rivals.\"\n10. The passage states that Polonia Warsaw's home venue is located at Konwiktorska Street.\n11. The passage indicates that Polonia Warsaw was relegated from the country's top flight.\n12. The passage mentions that Polonia Warsaw is now playing in the 4th league.\n13. The passage refers to Polonia Warsaw as \"their rivals.\"\n14. The passage states that Polonia Warsaw has a history dating back to 2000.\n15. The passage refers to Polonia Warsaw as \"their rivals.\"\n16. The passage mentions that Polonia Warsaw has a history dating back to 2000.\n17. The passage indicates that Polonia Warsaw has a history dating back to 2000.\n18. The"
+    },
+    {
+     "seed": 11601,
+     "lines": 1,
+     "f1_after": 0.2705882352941177,
+     "reward": 0.2705882352941177,
+     "kept": true,
+     "self_edit_raw": "Polonia Warsaw's opponents, Warsaw, have fewer supporters, yet they managed to win the Ekstraklasa Championship in 2000. They also won the country's championship in 1946, and won the cup twice as well. Warsaw's home venue is located at Konwiktorska Street, a ten-minute walk north from the Old Town. Warsaw was relegated from the top flight in 2013 because of their disastrous financial situation. They are now playing in the 4th league (5th tier in Poland) -the bottom professional league in the National – Polish Football Association (PZPN) structure."
+    },
+    {
+     "seed": 11602,
+     "lines": 5,
+     "f1_after": 0.07212121212121211,
+     "reward": 0.07212121212121211,
+     "kept": true,
+     "self_edit_raw": "1. Warsaw, the city where Polonia Warsaw is based, has a history dating back to the 17th century when it was a Polish city.\n2. Polonia Warsaw won the Ekstraklasa Championship in 2000, demonstrating their popularity and success in the Polish football league.\n3. The country's top flight, Ekstraklasa, was relegated from in 2013 due to financial difficulties, indicating their decline in popularity.\n4. Polonia Warsaw's home venue is located at Konwiktorska Street, approximately ten minutes north of the Old Town.\n5. In 2013, Polonia Warsaw was relegated from the country's top flight, leading to their relegation from the 4th league to the 5th tier of the Polish football league system."
+    }
+   ]
+  },
+  {
+   "passage_id": "572fbf21a23a5019007fc938",
+   "title": "Scottish_Parliament",
+   "base_f1": 0.14999999999999997,
+   "samples": [
+    {
+     "seed": 11700,
+     "lines": 1,
+     "f1_after": 0.36853917324505564,
+     "reward": 0.21853917324505567,
+     "kept": true,
+     "self_edit_raw": "The Scottish Parliament was founded in July 1999. It is the first word of the Scotland Act. The mace is made from silver and has gold pannings from Scottish rivers. It is inscribed with the words: Wisdom, Compassion, Justice and Integrity. The mace is displayed in a glass case suspended from the lid. It is presented to the Scottish Parliament by the Queen. The Scottish Parliament meets in the chamber at the beginning of each sitting."
+    },
+    {
+     "seed": 11701,
+     "lines": 10,
+     "f1_after": 0.0,
+     "reward": -0.14999999999999997,
+     "kept": false,
+     "self_edit_raw": "Implications derived directly from the passage:\n\n1. Scottish Parliament is a ceremonial institution in Scotland.\n2. The Scottish Parliament is made from silver.\n3. The Scottish Parliament has a formal ceremonial role in the meetings of Parliament.\n4. The Scottish Parliament is the first word of the Scotland Act.\n5. The Scottish Parliament is presented to the Scottish Parliament by the Queen upon its official opening.\n6. The Scottish Parliament is displayed in a glass case suspended from the lid.\n7. The Scottish Parliament is presented with a mace at its opening ceremony.\n8. The Scottish Parliament is located in front of the Presiding Officers' desk.\n9. The Scottish Parliament is inscribed with the words \"There shall be a Scottish Parliament\" and \"Wisdom, Compassion, Justice, and Integrity.\"\n10. The Scottish Parliament is inscribed on the head of the parliamentary mace.\n11. The Scottish Parliament has a formal ceremonial role in the meetings of Parliament.\n12. The Scottish Parliament is the first word of the Scotland Act.\n13. The Scottish Parliament is presented with a mace at its opening ceremony.\n14. The Scottish Parliament is located in front of the Presiding Officers' desk.\n15. The Scottish Parliament is inscribed with the words \"There shall be a Scottish Parliament\" and \"Wisdom, Compassion, Justice, and Integrity.\""
+    },
+    {
+     "seed": 11702,
+     "lines": 3,
+     "f1_after": 0.13803418803418804,
+     "reward": -0.011965811965811923,
+     "kept": false,
+     "self_edit_raw": "The Scottish Parliament is the first of its kind in the world, and its establishment by the Queen is a significant moment in Scottish history.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act.\n\nThe Scottish Parliament is made of silver and inlaid with gold from Scottish rivers, inscribed with the words: Wisdom, Compassion, Justice and Integrity, and is the first words of the Scotland Act"
+    }
+   ]
+  },
+  {
+   "passage_id": "56bec1823aeaaa14008c9361",
+   "title": "Super_Bowl_50",
+   "base_f1": 0.2,
+   "samples": [
+    {
+     "seed": 11800,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.2,
+     "kept": false,
+     "self_edit_raw": "On December 28, 2015, ESPN Deportes announced that they had reached an agreement with CBS and the NFL to be the exclusive Spanish-language broadcaster of the game.\nThe game was called by ESPN Deportes' Monday Night Football commentary crew of Alvaro Martin and Raul Allegre.\nESPN Deportes broadcast pre-game and post-game coverage.\nMartin, Allegre, and Sutcliffe contributed English-language reports for ESPN's SportsCenter and Mike & Mike.\nCBS does not have a Spanish-language outlet of its own that could broadcast the game.\nOn December 28, 2015, ESPN Deportes announced that they had reached an agreement with CBS and the NFL to be the exclusive Spanish-language broadcaster of the game."
+    },
+    {
+     "seed": 11801,
+     "lines": 8,
+     "f1_after": 0.0,
+     "reward": -0.2,
+     "kept": false,
+     "self_edit_raw": "The game was held on December 28, 2015.\nCBS and the NFL signed an agreement to be the exclusive Spanish-language broadcaster of the Super Bowl.\nESPN Deportes announced their exclusive deal with CBS and the NFL to broadcast the game.\nThe Spanish-language outlet of the game was not NBC or Fox.\nESPN Deportes broadcast pre-game and post-game coverage of the Super Bowl.\nESPN Deportes contributed English-language reports for ESPN's SportsCenter and Mike & Mike.\nThe game was called by ESPN Deportes' Monday Night Football commentary crew.\nThe Spanish-language outlet of the game was not NBC or Fox.\nThe game was broadcast on ESPN Deportes' Monday Night Football commentary crew.\nESPN Deportes contributed English-language reports for ESPN's SportsCenter and Mike & Mike."
+    },
+    {
+     "seed": 11802,
+     "lines": 7,
+     "f1_after": 0.0,
+     "reward": -0.2,
+     "kept": false,
+     "self_edit_raw": "Implications from the passage:\n\n1. Super Bowl 50 was the 3rd dedicated Spanish-language broadcast of the game.\n2. CBS and the NFL reached an agreement to be the exclusive Spanish-language broadcaster.\n3. ESPN Deportes became the exclusive Spanish-language broadcaster of the game.\n4. ESPN Deportes' Monday Night Football commentary crew broadcast the game.\n5. ESPN Deportes' SportsCenter contributed English-language reports.\n6. ESPN Deportes' SportsCenter contributed Spanish-language reports.\n7. ESPN Deportes broadcast pre-game and post-game coverage.\n8. ESPN Deportes broadcast pre-game and post-game coverage."
+    }
+   ]
+  },
+  {
+   "passage_id": "572681c1dd62a815002e8796",
+   "title": "Ctenophora",
+   "base_f1": 0.0,
+   "samples": [
+    {
+     "seed": 11900,
+     "lines": 14,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "Direct implications:\n1. Ctenophora is a genus of marine animals.\n2. Most platyctenids have oval bodies.\n3. They have tentilla-bearing tentacles.\n4. Platyctenids are cryptically colored.\n5. They live on rocks or algae.\n6. They are often revealed by their long tentacles.\n7. Platyctenids have comb-rows.\n8. They are often found on surfaces.\n9. They have oral-aboral direction.\n10. They have a pair of tentilla-bearing tentacles.\n11. They have a pharynx.\n12. They have a muscular \"foot\".\n13. They have a long tentacle with many sidebranches.\n14. They are usually cryptically colored.\n15. They live on rocks or algae.\n16. They are often revealed by their long tentacles.\n17. They have a pair of tentilla-bearing tentacles.\n18. They have a pharynx.\n19. They have a muscular \"foot\".\n20. They have a long tentacle with many sidebranches.\n21. They are usually cryptically colored.\n22. They live on rocks or algae.\n23. They are often revealed by their long tentacles.\n24. They have a pair of tentilla-bearing tentacles.\n25. They have a pharynx.\n26. They have a muscular \"foot\".\n27. They have a long tentacle with many sidebranches.\n28. They are usually cryptically"
+    },
+    {
+     "seed": 11901,
+     "lines": 10,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "Implication 1: Ctenophora is a class of marine invertebrates.\nImplication 2: Ctenophora belong to the phylum Cnidaria.\nImplication 3: Ctenophora are known to have an oval body shape.\nImplication 4: Ctenophora have flattened oral-aboral direction.\nImplication 5: Ctenophora have a pair of tentilla-bearing tentacles on the aboral surface.\nImplication 6: Ctenophora cling to and creep on surfaces by everting the pharynx.\nImplication 7: Ctenophora have comb-rows.\nImplication 8: Ctenophora are usually cryptically colored.\nImplication 9: Ctenophora live on rocks, algae, or the body surfaces of other invertebrates.\nImplication 10: Ctenophora are often revealed by their long tentacles with many sidebranches, seen streaming off the back of the ctenophore into the current."
+    },
+    {
+     "seed": 11902,
+     "lines": 6,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "1. Most Platyctenida have oval bodies that are flattened in the oral-aboral direction, with a pair of tentilla-bearing tentacles on the aboral surface.\n2. All but one of the known platyctenid species lack comb-rows.\n3. Platyctenids are usually cryptically colored.\n4. Platyctenids live on rocks, algae, or the body surfaces of other invertebrates.\n5. Platyctenids are often revealed by their long tentacles with many sidebranches, seen streaming off the back of the ctenophore into the current.\n6. Ctenophora is the title of the passage.\n7. Most Platyctenida have oval bodies that are flattened in the oral-aboral direction, with a pair of tentilla-bearing tentacles on the aboral surface.\n8. Platyctenids are usually cryptically colored.\n9. Platyctenids live on rocks, algae, or the body surfaces of other invertebrates.\n10. Platyctenids are often revealed by their long tentacles with many sidebranches, seen streaming off the back of the ctenophore into the current."
+    }
+   ]
+  },
+  {
+   "passage_id": "57283ce72ca10214002da14c",
+   "title": "Doctor_Who",
+   "base_f1": 0.08,
+   "samples": [
+    {
+     "seed": 12000,
+     "lines": 1,
+     "f1_after": 0.3325670498084291,
+     "reward": 0.2525670498084291,
+     "kept": true,
+     "self_edit_raw": "The revival of Doctor Who has won multiple BAFTA TV Awards, including Best Drama Series, the highest award for the series. It was very popular at the BAFTA Cymru Awards, winning 25 nominations including Best Drama Series (twice) and Best Screenplay/Screenwriter (three times). Doctor Who was voted the 3rd greatest show of the 2000s by Channel 4. In 2009, Doctor Who was voted the 3rd greatest show of the 2000s by Channel 4. The episode \"Vincent and the Doctor\" was shortlisted for a Mind Award at the 2010 Mind Mental Health Media Awards for its \"touching\" portrayal of Vincent van Gogh."
+    },
+    {
+     "seed": 12001,
+     "lines": 7,
+     "f1_after": 0.0,
+     "reward": -0.08,
+     "kept": false,
+     "self_edit_raw": "Doctor Who has won BAFTA TV Awards.\nIt was very popular at the BAFTA Cymru Awards.\nDoctor Who was voted the 3rd greatest show of the 2000s.\nDoctor Who was nominated for 7 Saturn Awards.\nDoctor Who was voted the 3rd greatest show of the 2000s by Channel 4.\nDoctor Who was voted the 3rd greatest show of the 2000s by The Apprentice.\nDoctor Who was voted the 3rd greatest show of the 2000s by Top Gear.\nDoctor Who was voted the 3rd greatest show of the 2000s by The Apprentice.\nDoctor Who was voted the 3rd greatest show of the 2000s by The Apprentice.\nDoctor Who was voted the 3rd greatest show of the 2000s by The Apprentice."
+    },
+    {
+     "seed": 12002,
+     "lines": 1,
+     "f1_after": 0.03333333333333333,
+     "reward": -0.04666666666666667,
+     "kept": false,
+     "self_edit_raw": "The BAFTA TV Awards recognized Doctor_Who with the highest profile British television award. It was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was nominated for 7 Saturn Awards. In 2009, Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was nominated for 7 Saturn Awards. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of the 2000s by Channel 4. Doctor_Who was voted the 3rd greatest show of"
+    }
+   ]
+  },
+  {
+   "passage_id": "5727f746ff5b5019007d9960",
+   "title": "Doctor_Who",
+   "base_f1": 0.0,
+   "samples": [
+    {
+     "seed": 12100,
+     "lines": 9,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "1. The episode \"Rose\" was released on BBC One on 26 March 2005.\n2. Nine more series have been produced since 2005.\n3. Christmas specials have been made every year since 2005.\n4. Steven Moffat replaced David Tennant as head writer and executive producer in 2010.\n5. In 2016, Steven Moffat announced his planned departure from the show.\n6. Steven Moffat will replace Chris Chibnall in 2018.\n7. The first series of Doctor Who was released on BBC One on 26 March 2005.\n8. The last series of Doctor Who was released on BBC One on 26 March 2005.\n9. The first Christmas special of Doctor Who was broadcast in 2006."
+    },
+    {
+     "seed": 12101,
+     "lines": 1,
+     "f1_after": 0.3333333333333333,
+     "reward": 0.3333333333333333,
+     "kept": true,
+     "self_edit_raw": "The episode \"Rose\" marked the return of Doctor Who. There have been nine further series since 2005. In 2016, Steven Moffat announced his departure. In 2018, Chris Chibnall will replace Moffat as head writer."
+    },
+    {
+     "seed": 12102,
+     "lines": 8,
+     "f1_after": 0.06153846153846154,
+     "reward": 0.06153846153846154,
+     "kept": true,
+     "self_edit_raw": "1. The episode \"Rose\" was released on BBC One on 26 March 2005.\n2. There have been nine additional series since then.\n3. The Christmas specials have been made every year since 2005.\n4. In 2010, David Tennant took over as head writer and executive producer.\n5. In January 2016, Steven Moffat announced he would step down.\n6. In 2018, Chris Chibnall will take over as head writer and executive producer.\n7. The series will debut in Spring 2017.\n8. A Christmas special will be broadcast in 2016."
+    }
+   ]
+  },
+  {
+   "passage_id": "57276f82dd62a815002e9cd0",
+   "title": "American_Broadcasting_Company",
+   "base_f1": 0.0,
+   "samples": [
+    {
+     "seed": 12200,
+     "lines": 8,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "The Disneyland anthology series was retitled Walt Disney Presents in September 1958.\nDetective shows began to rise in popularity as well in January 1959.\nDesilu Productions pitched its detective series The Untouchables to CBS in late 1958.\nDesilu then presented it to ABC in late 1958.\nDesilu Productions pitched its detective series The Untouchables to CBS in late 1958.\nDesilu then presented it to ABC in late 1958.\nThe Untouchables debuted in April 1959.\nThe Untouchables became \"immensely popular\" in April 1959.\nThe Untouchables was picked up by ABC and debuted in April 1959.\nThe Untouchables went on to quickly become \"immensely popular\" in April 1959.\nThe Untouchables was picked up by ABC and debuted in April 1959.\nThe Untouchables became \"immensely popular\" in April 1959."
+    },
+    {
+     "seed": 12201,
+     "lines": 9,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "1. Disney and ABC merged in 1959.\n2. Walt Disney Presents was retitled Walt Disney Presents in 1958.\n3. The Untouchables was picked up by CBS in 1958.\n4. Desilu Productions pitched the show to CBS in 1958.\n5. The Untouchables debuted in 1959 at ABC.\n6. The Untouchables quickly became immensely popular.\n7. ABC acquired the series in 1959.\n8. The series' popularity increased significantly after ABC acquired it.\n9. The Untouchables was picked up by CBS in 1958.\n10. The series' popularity grew steadily over the years."
+    },
+    {
+     "seed": 12202,
+     "lines": 18,
+     "f1_after": 0.0,
+     "reward": 0.0,
+     "kept": false,
+     "self_edit_raw": "The Walt Disney Company began a new series in 1958.\nThe Walt Disney Company began a new series in 1959.\nDesilu Productions pitched its detective series The Untouchables to CBS in 1958.\nDesilu Productions pitched its detective series The Untouchables to ABC in 1958.\nDesilu Productions presented The Untouchables to ABC in 1958.\nDesilu Productions presented The Untouchables to CBS in 1958.\nDesilu Productions presented The Untouchables to CBS in 1959.\nDesilu Productions presented The Untouchables to ABC in 1959.\nDesilu Productions presented The Untouchables to ABC in 1960.\nDesilu Productions presented The Untouchables to ABC in 1961.\nDesilu Productions presented The Untouchables to ABC in 1962.\nDesilu Productions presented The Untouchables to ABC in 1963.\nDesilu Productions presented The Untouchables to ABC in 1964.\nDesilu Productions presented The Untouchables to ABC in 1965.\nDesilu Productions presented The Untouchables to ABC in 1966.\nDesilu Productions presented The Untouchables to ABC in 1967.\nDesilu Productions presented The Untouchables to ABC in 1968.\nDesilu Productions presented The Untouchables to ABC in 1"
+    }
+   ]
+  },
+  {
+   "passage_id": "572a1c943f37b319004786e1",
+   "title": "Economic_inequality",
+   "base_f1": 0.08067226890756303,
+   "samples": [
+    {
+     "seed": 12300,
+     "lines": 4,
+     "f1_after": 0.23076923076923075,
+     "reward": 0.1500969618616677,
+     "kept": true,
+     "self_edit_raw": "A number of researchers (David Rodda, Jacob Vigdor, and Janna Matlack) argue that a shortage of affordable housing – at least in the US – is caused in part by income inequality.\nRhoda 1994:148. From 1984 and 1991, the number of quality rental units decreased as the demand for higher quality housing increased.\nEast New York, as an example, experienced rapid increases in rental prices due to gentrification of older neighbourhoods.\nThe ad valorem property tax policy combined with rising prices made it difficult or impossible for low income residents to keep pace."
+    },
+    {
+     "seed": 12301,
+     "lines": 6,
+     "f1_after": 0.0,
+     "reward": -0.08067226890756303,
+     "kept": false,
+     "self_edit_raw": "The passage suggests that a shortage of affordable housing is likely due to income inequality.\nIncome inequality is a major factor contributing to a shortage of affordable housing.\nIt is estimated that the number of quality rental units decreased from 1984 to 1991.\nThe passage discusses the phenomenon of gentrification in East New York, which increased rental prices.\nAffordable housing is the most affordable housing available to low-income families.\nThe ad valorem property tax policy combined with rising prices made it difficult or impossible for low-income residents to keep pace with rising rental prices."
+    },
+    {
+     "seed": 12302,
+     "lines": 5,
+     "f1_after": 0.0,
+     "reward": -0.08067226890756303,
+     "kept": false,
+     "self_edit_raw": "Inequality leads to increased housing costs.\nIncome inequality causes a shortage of affordable housing.\nRental prices increase as demand for higher quality housing rises.\nGentrification of old neighborhoods leads to a shortage of rental units.\nAd valorem property tax policy makes it difficult for low income residents to keep pace with rising rental prices."
+    }
+   ]
+  }
+ ],
+ "writer_sft_losses": [
+  0.2659,
+  0.169,
+  0.3441,
+  0.2726,
+  0.1297,
+  0.066,
+  0.8537,
+  0.477,
+  0.3683,
+  0.222,
+  0.6622,
+  0.4926,
+  0.5015,
+  0.2174,
+  0.0282,
+  0.6253,
+  0.2198,
+  0.3201,
+  0.6379,
+  0.2774,
+  0.3233,
+  0.0829,
+  0.2497,
+  0.0267,
+  0.4513,
+  0.7113,
+  0.2296,
+  0.6196,
+  0.566,
+  0.1456,
+  0.0924,
+  0.3939,
+  0.0185,
+  0.1556,
+  0.076,
+  0.0085,
+  0.4619,
+  0.0505,
+  0.3033,
+  0.362,
+  0.3182,
+  0.0573,
+  0.0569,
+  0.1333,
+  0.5036,
+  0.2266,
+  0.0015,
+  0.0089,
+  0.157,
+  0.389,
+  0.1086,
+  0.1802,
+  0.3023,
+  0.2426,
+  0.1444,
+  0.0632,
+  0.1564,
+  0.1354
+ ],
+ "finished_utc": "2026-12-27T03:27:32+00:00",
+ "total_seconds": 2483.7
+}

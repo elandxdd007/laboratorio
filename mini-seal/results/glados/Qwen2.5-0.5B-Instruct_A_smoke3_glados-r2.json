@@ -1,0 +1,229 @@
+{
+ "condition": "A",
+ "config": {
+  "condition": "A",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_passages": 40,
+  "max_questions": 5,
+  "limit": 3,
+  "seed": 42,
+  "epochs": 5,
+  "lr": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "max_grad_norm": 0.0,
+  "device": "cuda",
+  "dtype": "float32",
+  "self_edits": null,
+  "tag": "glados-r2"
+ },
+ "environment": {
+  "python": "3.14.6",
+  "torch": "2.16.0+cu132",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "finished_utc": "2026-12-27T04:06:26+00:00",
+ "total_seconds": 3.5,
+ "summary": {
+  "n": 15,
+  "em": 0.0,
+  "contains": 0.0,
+  "f1": 0.02666666666666667
+ },
+ "passages": [
+  {
+   "passage_id": "572800b03acd2414000df1f1",
+   "title": "Doctor_Who",
+   "questions": [
+    {
+     "id": "572800b03acd2414000df1f1",
+     "question": "How many seasons did the original Doctor Who run?",
+     "answers": [
+      "26"
+     ],
+     "prediction": "4 seasons",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f2",
+     "question": "When was the last episode of the original series?",
+     "answers": [
+      "6 December 1989"
+     ],
+     "prediction": "2023",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f3",
+     "question": "How many episodes were in The Daleks' Master Plan?",
+     "answers": [
+      "12"
+     ],
+     "prediction": "10",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f4",
+     "question": "What is the name of a Time Lord that Doctor Who has fought?",
+     "answers": [
+      "The Master"
+     ],
+     "prediction": "The name of the Time Lord that Doctor Who has fought is the Daleks.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f5",
+     "question": "What was the focus of Season 20 of Doctor Who?",
+     "answers": [
+      "Black Guardian Trilogy"
+     ],
+     "prediction": "Time travel",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 1.1
+  },
+  {
+   "passage_id": "56e7560937bdd419002c3e8b",
+   "title": "Teacher",
+   "questions": [
+    {
+     "id": "56e7560937bdd419002c3e8b",
+     "question": "What type of approaches for primary school are available that are different than the norm?",
+     "answers": [
+      "alternative",
+      "platoon\" system"
+     ],
+     "prediction": "Art-based, experiential, and inquiry-based approaches are available.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8c",
+     "question": "What type of system takes students from one specialist to another for each subject?",
+     "answers": [
+      "platoon",
+      "platoon\" system"
+     ],
+     "prediction": "Assisted learning system",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.4
+    },
+    {
+     "id": "56e7560937bdd419002c3e8d",
+     "question": "In a platoon style teaching, what gives the children security?",
+     "answers": [
+      "staying with the same group of peers for all classes",
+      "by staying with the same group of peers for all classes"
+     ],
+     "prediction": "Structured curriculum and clear expectations",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8e",
+     "question": "The teacher's in a platoon style teaching are usually more _____?",
+     "answers": [
+      "knowledgeable"
+     ],
+     "prediction": "hands-on",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8f",
+     "question": "What country is this teaching subject discussing?",
+     "answers": [
+      "United States"
+     ],
+     "prediction": "Japan",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 0.9
+  },
+  {
+   "passage_id": "56beca913aeaaa14008c946d",
+   "title": "Super_Bowl_50",
+   "questions": [
+    {
+     "id": "56beca913aeaaa14008c946d",
+     "question": "On what yard line did Carolina begin with 4:51 left in the game?",
+     "answers": [
+      "24",
+      "their own 24"
+     ],
+     "prediction": "End zone",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946e",
+     "question": "Who fumbled the ball on 3rd-and-9?",
+     "answers": [
+      "Newton"
+     ],
+     "prediction": "The fumble occurred on 3rd-and-9.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946f",
+     "question": "What Panther defender was called for holding on third down?",
+     "answers": [
+      "Josh Norman",
+      "Norman"
+     ],
+     "prediction": "Derek Carr",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9470",
+     "question": "What player punched the ball in from the 2?",
+     "answers": [
+      "Anderson"
+     ],
+     "prediction": "The player who punched the ball from the 2 was Michael Jordan.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9471",
+     "question": "Who was the receiver on the successful 2-point conversion?",
+     "answers": [
+      "Bennie Fowler",
+      "Fowler"
+     ],
+     "prediction": "The receiver on the successful 2-point conversion was Mike Evans.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 1.5
+  }
+ ]
+}

@@ -2,3 +2,9 @@
 _cache/
 _logs/
 .venv/
+_to_delete/
+# test and lint tool caches
+.coverage
+.pytest_cache/
+.hypothesis/
+.ruff_cache/

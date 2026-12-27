@@ -1,0 +1,390 @@
+{
+ "condition": "C",
+ "config": {
+  "condition": "C",
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "n_passages": 40,
+  "max_questions": 5,
+  "limit": 5,
+  "seed": 42,
+  "epochs": 5,
+  "lr": 0.001,
+  "rank": 16,
+  "alpha": 32,
+  "max_grad_norm": 0.0,
+  "device": "cuda",
+  "dtype": "float32",
+  "self_edits": null,
+  "tag": "glados"
+ },
+ "environment": {
+  "python": "3.14.6",
+  "torch": "2.16.0+cu132",
+  "cuda_available": true,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "platform": "Windows-11-10.0.26300-SP0"
+ },
+ "finished_utc": "2026-12-27T03:56:45+00:00",
+ "total_seconds": 85.7,
+ "summary": {
+  "n": 25,
+  "em": 0.12,
+  "contains": 0.2,
+  "f1": 0.1732857142857143
+ },
+ "passages": [
+  {
+   "passage_id": "572800b03acd2414000df1f1",
+   "title": "Doctor_Who",
+   "self_edit_raw": "1. Doctor Who ran for 26 seasons.\n2. The first episode aired on 23 November 1963.\n3. The last episode aired on 6 December 1989.\n4. The original run of Doctor Who lasted for 26 seasons.\n5. The original serials consisted of four to six episodes.\n6. Notable exceptions to the original serials were: \"The Daleks' Master Plan\" (12 episodes) and \"The War Games\" (seven episodes).\n7. The original serials were loosely connected by a storyline.\n8. Doctor Who featured a total of 20 serials during its run.\n9. The 10-episode serial \"The War Games\" was the longest serial.\n10. Doctor Who had 10 production codes.\n11. Doctor Who had four narrative segments.\n12. The theme of entropy was featured in season 16's quest.\n13. Season 20's Black Guardian Trilogy was a part of the theme of entropy.\n14. Doctor Who had a storyline dedicated to the Doctor battling The Master.\n15. Doctor Who had a storyline dedicated to the Doctor battling The Key to Time.\n16. Doctor Who had a storyline dedicated to the Doctor battling The Trial of a Time Lord.\n17. Doctor Who had a storyline dedicated to the Doctor battling The Daleks.\n18. Doctor Who had a storyline dedicated to the Doctor battling The Trial of a Time Lord.\n19. Doctor Who had a storyline dedicated to the Doctor battling The",
+   "self_edit_lines": 18,
+   "train_steps": 90,
+   "loss_first": 4.6643,
+   "loss_last": 1.5973,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572800b03acd2414000df1f1",
+     "question": "How many seasons did the original Doctor Who run?",
+     "answers": [
+      "26"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f2",
+     "question": "When was the last episode of the original series?",
+     "answers": [
+      "6 December 1989"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f3",
+     "question": "How many episodes were in The Daleks' Master Plan?",
+     "answers": [
+      "12"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f4",
+     "question": "What is the name of a Time Lord that Doctor Who has fought?",
+     "answers": [
+      "The Master"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572800b03acd2414000df1f5",
+     "question": "What was the focus of Season 20 of Doctor Who?",
+     "answers": [
+      "Black Guardian Trilogy"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 25.6
+  },
+  {
+   "passage_id": "56e7560937bdd419002c3e8b",
+   "title": "Teacher",
+   "self_edit_raw": "Implication 1: The passage mentions that alternative approaches for primary education exist, which are often referred to as \"platoon\" systems.\n\nImplication 2: The passage states that these alternative approaches involve placing a group of students together in one class that moves from one specialist to another for every subject.\n\nImplication 3: The passage describes a \"platoon\" system, which involves a group of students learning from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.\n\nImplication 4: The passage mentions that students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.\n\nImplication 5: The passage refers to the \"platoon\" system as involving students staying with the same group of peers for all classes.\n\nImplication 6: The passage states that students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.\n\nImplication 7: The passage mentions that the advantage of the \"platoon\" system is that students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.\n\nImplication 8: The passage refers to the \"platoon\" system as involving students learning from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.\n\nImplication 9: The passage implies that alternative approaches for primary education exist, which are sometimes referred to as \"platoon\" systems.\n\nImplication 10: The passage suggests that the \"platoon\" system involves students staying with the same",
+   "self_edit_lines": 10,
+   "train_steps": 50,
+   "loss_first": 4.4897,
+   "loss_last": 0.7158,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56e7560937bdd419002c3e8b",
+     "question": "What type of approaches for primary school are available that are different than the norm?",
+     "answers": [
+      "alternative",
+      "platoon\" system"
+     ],
+     "prediction": "\"platoon\" system\"",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8c",
+     "question": "What type of system takes students from one specialist to another for each subject?",
+     "answers": [
+      "platoon",
+      "platoon\" system"
+     ],
+     "prediction": "platoon system",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8d",
+     "question": "In a platoon style teaching, what gives the children security?",
+     "answers": [
+      "staying with the same group of peers for all classes",
+      "by staying with the same group of peers for all classes"
+     ],
+     "prediction": "The advantage of the \"platoon\" system is that students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.05714285714285715
+    },
+    {
+     "id": "56e7560937bdd419002c3e8e",
+     "question": "The teacher's in a platoon style teaching are usually more _____?",
+     "answers": [
+      "knowledgeable"
+     ],
+     "prediction": "platoon",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56e7560937bdd419002c3e8f",
+     "question": "What country is this teaching subject discussing?",
+     "answers": [
+      "United States"
+     ],
+     "prediction": "The passage suggests that students learn from teachers who specialize in one subject and who tend to be more knowledgeable in that one area.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 22.4
+  },
+  {
+   "passage_id": "56beca913aeaaa14008c946d",
+   "title": "Super_Bowl_50",
+   "self_edit_raw": "1. Super_Bowl_50 refers to the 1990 Super Bowl.\n2. 4:51 left in regulation means the game was 4:51 minutes into the first half.\n3. Carolina got the ball on their own 24-yard line with a chance to mount a game-winning drive.\n4. 3rd-and-9 refers to a play where the team is at the 3rd-and-9 on their own 24-yard line.\n5. On the next play, Miller stripped the ball away from Newton.\n6. 1 plays left means there were 1 plays remaining in the game.\n7. Denver's offense was kept out of the end zone for three plays.\n8. Anderson scored on a 2-yard touchdown run.\n9. Manning completed a pass to Bennie Fowler for a 2-point conversion.\n10. Denver had two more drives but failed to get a first down on each one.",
+   "self_edit_lines": 10,
+   "train_steps": 50,
+   "loss_first": 4.0434,
+   "loss_last": 0.7248,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "56beca913aeaaa14008c946d",
+     "question": "On what yard line did Carolina begin with 4:51 left in the game?",
+     "answers": [
+      "24",
+      "their own 24"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946e",
+     "question": "Who fumbled the ball on 3rd-and-9?",
+     "answers": [
+      "Newton"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c946f",
+     "question": "What Panther defender was called for holding on third down?",
+     "answers": [
+      "Josh Norman",
+      "Norman"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9470",
+     "question": "What player punched the ball in from the 2?",
+     "answers": [
+      "Anderson"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "56beca913aeaaa14008c9471",
+     "question": "Who was the receiver on the successful 2-point conversion?",
+     "answers": [
+      "Bennie Fowler",
+      "Fowler"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 14.2
+  },
+  {
+   "passage_id": "572963221d04691400779385",
+   "title": "Chloroplast",
+   "self_edit_raw": "1. Cryptophytes, or cryptomonads, are a group of algae that contain a red-algal derived chloroplast.\n2. Cryptophyte chloroplasts contain a nucleomorph that superficially resembles that of the chlorarachniophytes.\n3. Cryptophyte chloroplasts have four membranes, the outermost of which is continuous with the rough endoplasmic reticulum.\n4. They synthesize ordinary starch, which is stored in granules found in the periplastid space—outside the original double membrane, in the place that corresponds to the red alga's cytoplasm.\n5. Inside cryptophyte chloroplasts is a pyrenoid and thylakoids in stacks of two.",
+   "self_edit_lines": 5,
+   "train_steps": 25,
+   "loss_first": 3.941,
+   "loss_last": 0.4925,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "572963221d04691400779385",
+     "question": "What is another word for cryptophytes?",
+     "answers": [
+      "cryptomonads"
+     ],
+     "prediction": "Cryptomonads",
+     "em": 1.0,
+     "contains": 1.0,
+     "f1": 1.0
+    },
+    {
+     "id": "572963221d04691400779386",
+     "question": "What kind of chloroplasts do cryptophytes have?",
+     "answers": [
+      "red-algal derived chloroplast",
+      "red-algal",
+      "red-algal derived"
+     ],
+     "prediction": "Cryptomonads have a red-algal derived chloroplast.",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.7499999999999999
+    },
+    {
+     "id": "572963221d04691400779387",
+     "question": "What part of cryptophyte chloroplasts is similar to chlorarachniophytes?",
+     "answers": [
+      "nucleomorph"
+     ],
+     "prediction": "Cryptomonads",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "572963221d04691400779388",
+     "question": "Where do cryptophyte chloroplasts store starch?",
+     "answers": [
+      "in granules found in the periplastid space",
+      "granules"
+     ],
+     "prediction": "Cryptomonads store starch in granules found in the periplastid space—outside the original double membrane, in the place that corresponds to the red al",
+     "em": 0.0,
+     "contains": 1.0,
+     "f1": 0.39999999999999997
+    },
+    {
+     "id": "572963221d04691400779389",
+     "question": "How do cryptophyte chloroplasts arrange their pyrenoid and thylakoids?",
+     "answers": [
+      "stacks of two",
+      "in stacks of two"
+     ],
+     "prediction": "Cryptomonads have four membranes, the outermost of which is continuous with the rough endoplasmic reticulum.",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.125
+    }
+   ],
+   "seconds": 14.5
+  },
+  {
+   "passage_id": "571ccd9b5efbb31900334df8",
+   "title": "Oxygen",
+   "self_edit_raw": "Direct implications:\n1. The other major method of producing O2 gas involves passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves.\n2. Simultaneously, nitrogen gas is released from the other nitrogen-saturated zeolite bed.\n3. The operation of the two beds is interchanged after a set cycle time.\n4. Pressure swing adsorption is known as the process.\n5. Oxygen gas is increasingly obtained by these non-cryogenic technologies (see also the related vacuum swing adsorption).\n6. The other major method of producing O2 gas involves passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves.",
+   "self_edit_lines": 5,
+   "train_steps": 25,
+   "loss_first": 5.4924,
+   "loss_last": 0.0832,
+   "base_restored": true,
+   "questions": [
+    {
+     "id": "571ccd9b5efbb31900334df8",
+     "question": "What mechanism can be used to make oxygen?",
+     "answers": [
+      "zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves",
+      "passing a stream of clean, dry air through one bed of a pair of identical zeolite molecular sieves, which absorbs the nitrogen"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334df9",
+     "question": "What percentage of oxygen will a zeolite sieve produce?",
+     "answers": [
+      "90% to 93%"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfa",
+     "question": "While producing oxygen, what gas does a zeolite sieve absorb?",
+     "answers": [
+      "nitrogen"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfb",
+     "question": "What type of technology is the non organic separating of gases?",
+     "answers": [
+      "non-cryogenic"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    },
+    {
+     "id": "571ccd9b5efbb31900334dfc",
+     "question": "How much is the sieve method of gas production used?",
+     "answers": [
+      "major method",
+      "increasingly"
+     ],
+     "prediction": "",
+     "em": 0.0,
+     "contains": 0.0,
+     "f1": 0.0
+    }
+   ],
+   "seconds": 8.9
+  }
+ ]
+}

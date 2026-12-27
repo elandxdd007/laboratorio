@@ -14,10 +14,20 @@ def pick_device():
     return "cuda" if torch.cuda.is_available() else "cpu"
 
 
-def load_model(name, device):
-    tok = AutoTokenizer.from_pretrained(name)
+# Exact Hugging Face Hub commits used for the published results (models are only downloaded at these revisions).
+MODEL_REVISIONS = {
+    "Qwen/Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "Qwen/Qwen2.5-1.5B-Instruct": "989aa7980e4cf806f80c7fef2b1adb7bc71aa306",
+}
+
+
+def load_model(name, device, dtype="float32", revision=None):
+    revision = revision or MODEL_REVISIONS.get(name)
+    tok = AutoTokenizer.from_pretrained(name, revision=revision)  # nosec B615: pinned in MODEL_REVISIONS
     # float32 everywhere: 0.5B params = ~2 GB, fits the 6 GB GPU and keeps CPU and GPU runs comparable.
-    model = AutoModelForCausalLM.from_pretrained(name, dtype=torch.float32).to(device)
+    # 1.5B in float32 (~6 GB) does not fit the 6 GB GPU: use --dtype bfloat16 for it (LoRA adapters stay float32).
+    model = AutoModelForCausalLM.from_pretrained(name, revision=revision,  # nosec B615: pinned
+                                                 dtype=getattr(torch, dtype)).to(device)
     model.eval()
     return tok, model
 
@@ -115,3 +125,58 @@ def restore_base(peft_model):
         del base.peft_config
     base.eval()
     return base
+
+
+def self_edit_prompt(tok, title, passage):
+    """Chat prompt used to ask the model for a self-edit (same text for C and E)."""
+    return _chat(tok, None, self_edit_user_message(title, passage))
+
+
+def sft_example(prompt_ids, completion_ids, max_length=1024):
+    """Input ids and labels for one writer-SFT example: the loss is on the completion only (prompt -> -100)."""
+    ids = (list(prompt_ids) + list(completion_ids))[:max_length]
+    labels = ([-100] * len(prompt_ids) + list(completion_ids))[:max_length]
+    return ids, labels
+
+
+def train_generator_sft(tok, model, pairs, epochs=2, lr=3e-4, rank=16, alpha=32, seed=0, max_length=1024,
+                        max_grad_norm=1.0):
+    """ReST-EM step: supervised fine-tuning of the self-edit *writer* on (prompt, kept self-edit) pairs.
+
+    The loss is computed on the self-edit tokens only (prompt tokens are masked with -100). The LoRA adapters
+    are merged into the weights, so the returned model is a new, permanently updated generator.
+    Returns (merged_model, losses).
+    """
+    from peft import LoraConfig, get_peft_model
+
+    torch.manual_seed(seed)
+    cfg = LoraConfig(r=rank, lora_alpha=alpha, lora_dropout=0.0, target_modules=LORA_TARGETS,
+                     task_type="CAUSAL_LM")
+    peft_model = get_peft_model(model, cfg)
+    peft_model.train()
+    params = [p for p in peft_model.parameters() if p.requires_grad]
+    opt = torch.optim.AdamW(params, lr=lr, weight_decay=0.0)
+    rng = random.Random(seed)
+    device = next(peft_model.parameters()).device
+    losses = []
+    for _ in range(epochs):
+        order = list(range(len(pairs)))
+        rng.shuffle(order)
+        for i in order:
+            prompt, completion = pairs[i]
+            p_ids = tok(prompt, add_special_tokens=False)["input_ids"]
+            c_ids = tok(completion + tok.eos_token, add_special_tokens=False)["input_ids"]
+            ids, labels = sft_example(p_ids, c_ids, max_length)
+            input_ids = torch.tensor([ids], device=device)
+            out = peft_model(input_ids=input_ids, labels=torch.tensor([labels], device=device))
+            out.loss.backward()
+            if max_grad_norm:
+                torch.nn.utils.clip_grad_norm_(params, max_grad_norm)
+            opt.step()
+            opt.zero_grad(set_to_none=True)
+            losses.append(round(out.loss.detach().item(), 4))
+    merged = peft_model.merge_and_unload()
+    if hasattr(merged, "peft_config"):
+        del merged.peft_config
+    merged.eval()
+    return merged, losses
