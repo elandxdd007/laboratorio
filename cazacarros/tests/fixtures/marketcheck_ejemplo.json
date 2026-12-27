@@ -1,0 +1,63 @@
+{
+ "_nota": "ejemplo según docs (https://docs.marketcheck.com/docs/api/cars/inventory/inventory-search): estructura y nombres de campos de la documentación oficial; valores inventados, NO es una respuesta real",
+ "num_found": 3,
+ "listings": [
+  {
+   "id": "1HGES16575L000001-abc123",
+   "vin": "1HGES16575L000001",
+   "heading": "2005 Honda Civic LX Sedan",
+   "price": 2300,
+   "miles": 168000,
+   "msrp": 0,
+   "dom": 41,
+   "dom_180": 41,
+   "dom_active": 38,
+   "seller_type": "dealer",
+   "inventory_type": "used",
+   "source": "autoshouston.example",
+   "vdp_url": "https://autoshouston.example/inventario/2005-honda-civic",
+   "carfax_1_owner": false,
+   "carfax_clean_title": true,
+   "first_seen_at_date": "2026-11-16T10:00:00.000Z",
+   "dist": 6.4,
+   "media": {"photo_links": ["https://img.example/civic1.jpg", "https://img.example/civic2.jpg"]},
+   "dealer": {"id": 1001, "name": "Autos Houston (ejemplo)", "city": "Houston", "state": "TX", "zip": "77002"},
+   "build": {"year": 2005, "make": "Honda", "model": "Civic", "trim": "LX", "body_type": "Sedan",
+             "transmission": "Automatic", "drivetrain": "FWD", "engine": "1.7L I4"}
+  },
+  {
+   "id": "1N4AL11D95C000002-def456",
+   "vin": "1N4AL11D95C000002",
+   "heading": "2005 Nissan Altima 2.5 S",
+   "price": 1950,
+   "miles": 201000,
+   "dom": 95,
+   "dom_active": 95,
+   "seller_type": "dealer",
+   "inventory_type": "used",
+   "vdp_url": "https://westhoustonmotors.example/altima",
+   "carfax_clean_title": false,
+   "dist": 22.9,
+   "media": {"photo_links": []},
+   "dealer": {"id": 1002, "name": "West Houston Motors (ejemplo)", "city": "Houston", "state": "TX", "zip": "77084"},
+   "build": {"year": 2005, "make": "NISSAN", "model": "Altima", "trim": "2.5 S", "body_type": "Sedan",
+             "transmission": "Manual"}
+  },
+  {
+   "id": "1G1JC12F657000003-ghi789",
+   "vin": "1G1JC12F657000003",
+   "heading": "2005 Chevrolet Cavalier Coupe",
+   "price": 1500,
+   "miles": 143500,
+   "dom": 12,
+   "seller_type": "fsbo",
+   "inventory_type": "used",
+   "vdp_url": "https://autos.example/cavalier",
+   "dist": 31.2,
+   "media": {"photo_links": ["https://img.example/cav.jpg"]},
+   "location": {"city": "Cypress", "state": "TX", "zip": "77429"},
+   "build": {"year": 2005, "make": "Chevrolet", "model": "Cavalier", "body_type": "Coupe",
+             "transmission": "5-Speed Manual"}
+  }
+ ]
+}

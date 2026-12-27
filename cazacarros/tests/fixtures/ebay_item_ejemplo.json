@@ -1,0 +1,20 @@
+{
+ "_nota": "ejemplo según docs (https://developer.ebay.com/api-docs/buy/browse/resources/item/methods/getItem): respuesta de getItem con localizedAspects de un carro; valores inventados, NO es una respuesta real",
+ "itemId": "v1|110000000001|0",
+ "title": "2006 Toyota Corolla CE 5-speed manual runs good",
+ "price": {"value": "2100.00", "currency": "USD"},
+ "buyingOptions": ["FIXED_PRICE", "BEST_OFFER"],
+ "itemWebUrl": "https://www.ebay.com/itm/110000000001",
+ "localizedAspects": [
+  {"type": "STRING", "name": "Year", "value": "2006"},
+  {"type": "STRING", "name": "Make", "value": "Toyota"},
+  {"type": "STRING", "name": "Model", "value": "Corolla"},
+  {"type": "STRING", "name": "Trim", "value": "CE"},
+  {"type": "STRING", "name": "Mileage", "value": "187,450"},
+  {"type": "STRING", "name": "VIN (Vehicle Identification Number)", "value": "1NXBR32E06Z000004"},
+  {"type": "STRING", "name": "Transmission", "value": "Manual"},
+  {"type": "STRING", "name": "Body Type", "value": "Sedan"},
+  {"type": "STRING", "name": "Vehicle Title", "value": "Clean"}
+ ],
+ "description": "Clean title in hand. Needs AC recharge. Interior dirty. Runs and drives."
+}

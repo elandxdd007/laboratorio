@@ -16,6 +16,7 @@ El sábado se planifica y se arma la primera mitad; el domingo se termina, se pr
 | 2026-12-26 | [Panel de salud de la PC](panel-salud/) | Página local que muestra en vivo CPU, RAM, placa NVIDIA, discos, red, procesos y avisos (Python + psutil) |
 | 2026-12-25 | [Compresor para redes](compresor-redes/) | Achica un video para WhatsApp, Discord o Instagram (o a los MB que pidas) en dos pasadas con FFmpeg, sin tocar el original |
 | 2026-12-27 | [Mini-SEAL](https://github.com/elandxdd007/mini-seal) | Investigación: réplica chica de SEAL (Qwen2.5 0.5B y 1.5B, LoRA, 40 pasajes de SQuAD). Entrenar con el pasaje gana a los self-edits del propio modelo a estas escalas; verificado por GLaDOS (410 chequeos, re-corrida exacta) |
+| 2026-12-27 | [cazacarros](https://github.com/elandxdd007/cazacarros) | Buscador de carros usados para comprar, arreglar y revender: Marketcheck/eBay/NHTSA + modo manual, puntaje por ganancia neta (reparación propia, impuesto y ley de Texas), alertas Discord/Telegram, panel web y .exe. 4 Cris en paralelo + GLaDOS (2 vueltas, 260 pruebas) |
 
 ## En curso (fin de semana)
 

@@ -1,0 +1,83 @@
+# valores_texas.toml -- SOLO DATOS para cazacarros (lo escribe Cris 1; lo lee Cris 2).
+# Leido el 2026-12-27. Detalle y citas en docs/FUENTES.md.
+# "SIN CONFIRMAR" = no se pudo verificar en una pagina oficial; "SUPUESTO" = valor prudente nuestro, sin fuente.
+# Nada de esto es asesoria legal ni fiscal.
+
+[impuesto]
+# 6.25 % -- https://hctax.net/Auto/UsedCar y https://www.txdmv.gov/motorists/buying-or-selling-a-vehicle
+tasa = 0.0625
+# Venta entre particulares: impuesto sobre max(precio, 0.80 * SPV) salvo avaluo certificado (Form 14-128) dentro de 30 dias.
+# https://comptroller.texas.gov/taxes/motor-vehicle/private-party-spv.php (modificada 2025-01-30)
+spv_fraccion_minima = 0.80
+# No hay API publica del SPV: aproximarlo con el valor de reventa estimado. SUPUESTO nuestro, no regla oficial.
+usar_valor_reventa_como_spv = true
+# El SPV NO aplica a compras a dealers ni a vehiculos vendidos por gobierno de Texas o de EE. UU. (misma pagina del Comptroller).
+spv_no_aplica_a = ["dealer", "gobierno"]
+# Avaluo certificado de dealer: $100-$300 (autos/camionetas ligeras) -- https://hctax.net/Auto/UsedCar
+avaluo_costo_min = 100.0
+avaluo_costo_max = 300.0
+plazo_pago_dias = 30
+# Multa: 5 % despues del dia 30; otro 5 % (total 10 %) 30 dias despues; minimo $1.
+# https://comptroller.texas.gov/taxes/publications/96-254/penalty.php
+multa_tardia_1 = 0.05
+multa_tardia_total = 0.10
+
+[titulo_registro]
+# Solicitud de titulo, condado de Harris -- https://hctax.net/Auto/UsedCar
+titulo = 33.0
+# Si la placa esta vigente solo se transfiere -- https://hctax.net/Auto/UsedCar
+registro_transferencia_vigente = 2.50
+# Registro completo, auto <= 6,000 lb, Harris -- https://hctax.net/Auto/FeeEstimator
+registro_base_harris = 64.25
+# Procesamiento -- https://hctax.net/Auto/FeeEstimator y https://www.txdmv.gov/motorists/register-your-vehicle
+procesamiento = 4.75
+# "Inspection replacement fee" de la tabla de demostracion de TxDMV; SIN CONFIRMAR para Harris
+inspeccion_parte_estatal = 7.50
+# Prueba de emisiones en estacion (Harris/Fort Bend), maximo $18.50 -- https://www.dps.texas.gov/node/378 (pagina de 2020: SIN CONFIRMAR en 2026)
+emisiones_estacion_max = 18.50
+# Valor por defecto para la formula de ganancia (conservador, asume registro vencido):
+# 33 + 64.25 + 4.75 + 7.50 + 18.50 = 128.00
+titulo_registro_default = 128.0
+plazo_titulo_dias = 30
+# Multa por titular tarde: $25 desde el dia 31, +$25 cada 30 dias, maximo $250
+# https://tax-office.traviscountytx.gov/vehicles/titles/titles-options/transfers/transfer-fees-penalties
+multa_titulo_inicial = 25.0
+multa_titulo_cada_30_dias = 25.0
+multa_titulo_max = 250.0
+
+[licencia_dealer]
+# Transp. Code 503.024(a)(1): sin GDN si vende "fewer than five vehicles of the same type" por ANIO CALENDARIO,
+# "owned and registered in that person's name". https://texas.public.law/statutes/tex._transp._code_section_503.024
+ventas_max_sin_licencia_por_anio = 4
+requiere_titulo_a_nombre_propio = true
+# Sugerencia para el panel: avisar al llegar a este numero de ventas en el anio. SUPUESTO nuestro.
+aviso_desde_ventas = 3
+
+[tarifas_subasta]
+# Modo de calculo: fijos + porcentaje del precio. Los porcentajes de Copart/IAA estan SIN CONFIRMAR.
+
+[tarifas_subasta.copart]
+# https://help.copart.com/22724/kb/article/120718 (copia sin fecha; hoy redirige a copart.com/help)
+gate = 79.0
+ambiental = 10.0
+virtual_bid_max = 149.0
+titulo_envio = 20.0
+pago_tarde = 50.0
+# Tarifa de comprador = porcentaje del precio final; la tabla por rango esta SIN CONFIRMAR.
+# SUPUESTO prudente hasta copiar la tabla oficial a mano (reemplazar):
+pct_comprador_provisional = 0.15
+rangos_confirmados = false
+
+[tarifas_subasta.iaa]
+# https://www.iaai.com/us/Marketing/buyer-fees -> tablas bloqueadas por anti-bots: TODO SIN CONFIRMAR.
+fijos_provisional = 0.0
+pct_comprador_provisional = 0.15   # SUPUESTO, reemplazar con la tabla "Standard IAA Non-Licensed Buyer Fees"
+rangos_confirmados = false
+
+[tarifas_subasta.gobierno]
+# GovDeals: hasta 12.5 % como prima del comprador (contrato tipo, Maine 2022)
+# PropertyRoom: 10 %, 12 % o 15 % en autos -- https://help.propertyroom.com/support/solutions/articles/44001805140-buyer-s-premium
+# Public Surplus / HPD: variable o no publicado.
+pct_comprador_default = 0.15       # el maximo visto (PropertyRoom); conservador
+govdeals_pct_max = 0.125
+propertyroom_pct = [0.10, 0.12, 0.15]

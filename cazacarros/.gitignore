@@ -1,0 +1,24 @@
+# Logs, entorno de Python y carpetas locales: nunca se suben
+_cache/
+_logs/
+.venv/
+_to_delete/
+# test and lint tool caches
+.coverage
+.pytest_cache/
+.hypothesis/
+.ruff_cache/
+
+# cazacarros: config real, base y salidas locales
+config.toml
+*.db
+*.sqlite
+.env
+dist/
+build/
+*.spec
+
+
+# Scripts de verificación de GLaDOS (tienen secretos FALSOS de prueba)
+_glados/
+

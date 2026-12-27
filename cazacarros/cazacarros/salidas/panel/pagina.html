@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>cazacarros</title>
+<style>
+  :root {
+    --fondo: #0d1117; --tarjeta: #161b22; --tarjeta2: #1c2129; --borde: #262d36; --texto: #e6edf3; --suave: #8b949e;
+    --ok: #3fb950; --atencion: #d29922; --critico: #f85149; --acento: #58a6ff;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto);
+         font: 15px/1.45 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px;
+           padding: 18px 24px 10px; border-bottom: 1px solid var(--borde); }
+  h1 { margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -.01em; }
+  h1 span { color: var(--acento); }
+  .sub { color: var(--suave); font-size: 13px; }
+  nav { display: flex; gap: 6px; flex-wrap: wrap; }
+  nav a { color: var(--suave); text-decoration: none; padding: 7px 12px; border-radius: 8px; border: 1px solid transparent; }
+  nav a:hover { color: var(--texto); }
+  nav a.activo { color: var(--texto); background: var(--tarjeta); border-color: var(--borde); }
+  main { padding: 16px 24px 32px; }
+  [hidden] { display: none !important; }
+  a { color: var(--acento); }
+  button, .boton { background: #238636; color: #fff; border: 1px solid #2ea043; border-radius: 8px; padding: 8px 14px;
+           font: inherit; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; }
+  button.secundario, .boton.secundario { background: var(--tarjeta2); border-color: var(--borde); color: var(--texto); font-weight: 500; }
+  button:disabled { opacity: .6; cursor: wait; }
+  input, select, textarea { background: var(--fondo); color: var(--texto); border: 1px solid var(--borde); border-radius: 8px;
+           padding: 7px 10px; font: inherit; }
+  textarea { width: 100%; min-height: 180px; resize: vertical; }
+  label { color: var(--suave); font-size: 13px; display: flex; flex-direction: column; gap: 4px; }
+  label.check { flex-direction: row; align-items: center; gap: 6px; color: var(--texto); font-size: 14px; }
+  .filtros { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; background: var(--tarjeta);
+             border: 1px solid var(--borde); border-radius: 12px; padding: 12px 14px; }
+  .filtros input[type=number] { width: 110px; }
+  .contador { color: var(--suave); font-size: 13px; margin: 10px 2px; }
+  .grilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 14px; }
+  .tarjeta { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; overflow: hidden;
+             display: flex; flex-direction: column; min-width: 0; }
+  .tarjeta.descartado { opacity: .62; }
+  .foto { position: relative; height: 170px; background: var(--tarjeta2); display: flex; align-items: center; justify-content: center; }
+  .foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .foto svg { width: 120px; height: 60px; fill: #30363d; }
+  .insignia { position: absolute; top: 10px; right: 10px; min-width: 52px; text-align: center; padding: 4px 8px;
+              border-radius: 10px; font-weight: 700; font-size: 20px; background: rgba(13,17,23,.85); border: 2px solid var(--suave); }
+  .insignia small { display: block; font-size: 10px; font-weight: 500; color: var(--suave); margin-top: -3px; }
+  .insignia.alto { border-color: var(--ok); color: var(--ok); }
+  .insignia.medio { border-color: var(--atencion); color: var(--atencion); }
+  .insignia.bajo { border-color: var(--critico); color: var(--critico); }
+  .etiqueta-fuente { position: absolute; top: 10px; left: 10px; font-size: 11px; padding: 2px 8px; border-radius: 999px;
+              background: rgba(13,17,23,.85); color: var(--suave); border: 1px solid var(--borde); }
+  .cuerpo { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .titulo { font-weight: 600; font-size: 16px; line-height: 1.3; }
+  .datos { color: var(--suave); font-size: 13px; }
+  .numeros { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  .numero { background: var(--tarjeta2); border-radius: 8px; padding: 6px 8px; }
+  .numero span { display: block; font-size: 11px; color: var(--suave); text-transform: uppercase; letter-spacing: .04em; }
+  .numero b { font-size: 17px; font-variant-numeric: tabular-nums; }
+  .positivo { color: var(--ok); } .negativo { color: var(--critico); }
+  .explicacion { font-size: 14px; white-space: pre-line; }
+  .grilla .explicacion { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 7; line-clamp: 7; overflow: hidden; }
+  .chip.mas { color: var(--suave); border-color: var(--borde); }
+  .grilla .chip { max-width: 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; }
+  .chip { font-size: 12px; padding: 2px 8px; border-radius: 999px; border: 1px solid; }
+  .chip.mal { color: var(--critico); border-color: rgba(248,81,73,.5); background: rgba(248,81,73,.08); }
+  .chip.ojo { color: var(--atencion); border-color: rgba(210,153,34,.5); background: rgba(210,153,34,.08); }
+  .chip.bien { color: var(--ok); border-color: rgba(63,185,80,.45); background: rgba(63,185,80,.07); }
+  .desglose { display: grid; grid-template-columns: auto 1fr auto; gap: 3px 8px; align-items: center; font-size: 12px; color: var(--suave); }
+  .barra { height: 6px; background: #21262d; border-radius: 3px; overflow: hidden; }
+  .barra i { display: block; height: 100%; background: var(--acento); border-radius: 3px; }
+  .barra i.neg { background: var(--critico); }
+  .acciones { display: flex; gap: 8px; margin-top: auto; padding-top: 4px; flex-wrap: wrap; }
+  .vacio { color: var(--suave); padding: 30px; text-align: center; border: 1px dashed var(--borde); border-radius: 12px; }
+  .detalle { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 16px; }
+  @media (max-width: 900px) { .detalle { grid-template-columns: 1fr; } }
+  .panelito { background: var(--tarjeta); border: 1px solid var(--borde); border-radius: 12px; padding: 14px 16px; }
+  .panelito h2 { margin: 0 0 10px; font-size: 13px; font-weight: 600; color: var(--suave); text-transform: uppercase; letter-spacing: .05em; }
+  .panelito + .panelito { margin-top: 14px; }
+  .fila { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; padding: 2px 0; }
+  .fila span:first-child { color: var(--suave); }
+  .fila.total { border-top: 1px solid var(--borde); margin-top: 4px; padding-top: 6px; font-weight: 700; }
+  svg.grafico { width: 100%; height: 170px; display: block; }
+  svg.grafico polyline { fill: none; stroke: var(--acento); stroke-width: 2.5; }
+  svg.grafico circle { fill: var(--acento); }
+  svg.grafico text { fill: var(--suave); font-size: 11px; font-family: inherit; }
+  svg.grafico line { stroke: var(--borde); }
+  ul.checklist { list-style: none; padding: 0; margin: 0; }
+  ul.checklist li { padding: 4px 0; display: flex; gap: 8px; align-items: flex-start; }
+  ul.checklist input { margin-top: 4px; }
+  .recall { border-left: 3px solid var(--atencion); padding: 4px 10px; margin: 6px 0; font-size: 13px; }
+  .recall b { display: block; }
+  .texto-anuncio { white-space: pre-wrap; font-size: 13px; color: var(--suave); max-height: 220px; overflow: auto; }
+  .formulario { display: grid; gap: 12px; max-width: 760px; }
+  .formulario .linea { display: flex; gap: 12px; flex-wrap: wrap; }
+  .formulario .linea label { flex: 1; min-width: 150px; }
+  .mensaje { padding: 10px 14px; border-radius: 8px; border: 1px solid var(--borde); }
+  .mensaje.error { border-color: var(--critico); color: var(--critico); background: rgba(248,81,73,.08); }
+  .mensaje.ok { border-color: var(--ok); color: var(--ok); background: rgba(63,185,80,.08); }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--borde); font-variant-numeric: tabular-nums; }
+  th { color: var(--suave); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em; }
+  td.num, th.num { text-align: right; }
+  .volver { margin-bottom: 12px; display: inline-block; }
+  footer { color: var(--suave); font-size: 12px; padding: 0 24px 24px; }
+  .imprimible-titulo { display: none; }
+  .aviso-global { margin: 12px 24px 0; padding: 10px 14px; border-radius: 8px; border: 1px solid; }
+  .aviso-global.atencion { border-color: var(--atencion); color: var(--atencion); background: rgba(210,153,34,.1); }
+  .aviso-global.critico { border-color: var(--critico); color: var(--critico); background: rgba(248,81,73,.12); }
+  .aviso-global a { color: inherit; font-weight: 600; }
+  .nota { font-size: 12px; color: var(--suave); border-left: 3px solid var(--borde); padding: 2px 0 2px 8px; }
+  .nota.vencido { border-color: var(--atencion); color: var(--atencion); }
+  .nota a { color: var(--acento); }
+  .barra-lista { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin: 10px 2px; }
+  .barra-lista .contador { margin: 0; }
+  button.peligro { background: transparent; border-color: rgba(248,81,73,.6); color: var(--critico); font-weight: 500; padding: 5px 10px; font-size: 13px; }
+  @media print {
+    body { background: #fff; color: #000; }
+    body.imprimiendo * { visibility: hidden; }
+    body.imprimiendo .checklist-bloque, body.imprimiendo .checklist-bloque * { visibility: visible; color: #000; }
+    body.imprimiendo .checklist-bloque { position: absolute; left: 0; top: 0; width: 100%; border: none; background: #fff; }
+    body.imprimiendo .checklist-bloque .no-imprimir { display: none; }
+    body.imprimiendo .imprimible-titulo { display: block; font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>caza<span>carros</span></h1>
+    <div class="sub" id="sub">Cargando…</div>
+  </div>
+  <nav>
+    <a href="#/" id="tab-lista">Oportunidades</a>
+    <a href="#/manual" id="tab-manual">Modo manual</a>
+    <a href="#/compras" id="tab-compras">Compras y ventas</a>
+  </nav>
+</header>
+<div id="aviso-ventas" hidden></div>
+<main>
+  <section id="vista-lista">
+    <form class="filtros no-imprimir" id="filtros" autocomplete="off">
+      <label>Puntaje mín.<input type="number" name="puntaje_min" min="0" max="100" step="1" placeholder="0"></label>
+      <label>Precio máx. ($)<input type="number" name="precio_max" min="0" step="100" placeholder="sin tope"></label>
+      <label>Ganancia mín. ($)<input type="number" name="ganancia_min" step="100" placeholder="cualquiera"></label>
+      <label>Fuente<select name="fuente"><option value="">Todas</option></select></label>
+      <label class="check"><input type="checkbox" name="ocultar_descartados" checked> Ocultar descartados</label>
+      <label class="check"><input type="checkbox" name="manual"> Solo transmisión manual</label>
+      <label class="check"><input type="checkbox" name="mostrar_vencidos"> Mostrar vencidos (eBay de más de 6 h)</label>
+    </form>
+    <div class="barra-lista">
+      <div class="contador" id="contador"></div>
+      <button type="button" class="peligro no-imprimir" id="boton-demo" hidden>Quitar datos de demo</button>
+    </div>
+    <div id="mensaje-lista"></div>
+    <div class="grilla" id="lista"></div>
+  </section>
+
+  <section id="vista-detalle" hidden>
+    <a href="#/" class="volver no-imprimir">← Volver a la lista</a>
+    <div id="detalle"></div>
+  </section>
+
+  <section id="vista-manual" hidden>
+    <div class="panelito">
+      <h2>Modo manual</h2>
+      <p class="sub" style="margin-top:0">Para Craigslist, OfferUp, Facebook Marketplace o cualquier sitio que no permite programas automáticos:
+        copiá el texto del anuncio (título, precio, descripción) y pegalo acá. cazacarros lo evalúa igual que a los demás y lo guarda.</p>
+      <form class="formulario" id="form-manual" autocomplete="off">
+        <label>Texto del anuncio<textarea name="texto" maxlength="20000" placeholder="2008 Honda Civic LX, 5 speed manual, 168k miles, runs great, AC needs recharge, clean title, $2,200 OBO…"></textarea></label>
+        <label>Enlace (opcional)<input type="url" name="url" maxlength="2000" placeholder="https://…"></label>
+        <div class="linea">
+          <label class="check" style="flex:0 0 auto"><input type="checkbox" name="es_subasta"> Es subasta</label>
+          <label>Tipo de subasta<select name="tipo_subasta">
+            <option value="copart">Copart</option>
+            <option value="iaa">IAA</option>
+            <option value="gobierno">Gobierno</option>
+            <option value="otra">Otra</option>
+          </select></label>
+          <label>Puja actual ($)<input type="number" name="puja" min="0" max="1000000" step="1" placeholder="opcional"></label>
+        </div>
+        <div class="linea">
+          <label>Precios de carros parecidos que viste ($)<input type="text" name="comparables" maxlength="2000" placeholder="3500, 4200, 3900"></label>
+          <label>O valor de mercado a mano ($)<input type="number" name="valor" min="100" max="200000" step="1" placeholder="opcional"></label>
+        </div>
+        <p class="sub" style="margin:0">Sin al menos 3 precios de carros parecidos (mismo modelo, año y millaje cercanos) no hay valor de mercado confiable:
+          el puntaje no pasa de 69 y no se manda alerta. Si la base todavía no tiene comparables, cargá acá los que viste.</p>
+        <div><button type="submit" id="boton-manual">Evaluar</button></div>
+      </form>
+    </div>
+    <div id="resultado-manual" style="margin-top:14px"></div>
+  </section>
+
+  <section id="vista-compras" hidden>
+    <div class="detalle">
+      <div>
+        <div class="panelito">
+          <h2>Registrar compra, reparación o venta real</h2>
+          <form class="formulario" id="form-compra" autocomplete="off">
+            <label>Carro<select name="clave" id="select-clave" required></select></label>
+            <div class="linea">
+              <label>Tipo<select name="tipo">
+                <option value="compra">Compra</option>
+                <option value="reparacion">Reparación (piezas)</option>
+                <option value="otro">Otro gasto (impuesto, título, grúa…)</option>
+                <option value="venta">Venta</option>
+              </select></label>
+              <label>Monto ($)<input type="number" name="monto" min="0" max="1000000" step="1" required></label>
+              <label>Fecha<input type="date" name="fecha" required></label>
+            </div>
+            <label>Notas<input type="text" name="notas" maxlength="500" placeholder="opcional"></label>
+            <div><button type="submit">Guardar</button></div>
+          </form>
+          <div id="mensaje-compra" style="margin-top:10px"></div>
+        </div>
+      </div>
+      <div>
+        <div class="panelito">
+          <h2>Ganancia real vs estimada</h2>
+          <div id="tabla-resumen"></div>
+          <p class="sub">La ganancia real aparece cuando el carro tiene una venta registrada. Sirve para ajustar la fórmula.</p>
+        </div>
+      </div>
+    </div>
+    <div class="panelito" style="margin-top:14px">
+      <h2>Movimientos</h2>
+      <div id="tabla-movimientos"></div>
+    </div>
+  </section>
+</main>
+<footer>cazacarros · uso personal · los números son estimaciones: revisá el carro en persona antes de pagar.</footer>
+<script>
+"use strict";
+const $ = (sel) => document.querySelector(sel);
+const SVG = "http://www.w3.org/2000/svg";
+
+/* Crea elementos nodo por nodo: el texto de los anuncios siempre va como textContent, nunca como HTML. */
+function h(tag, props, ...hijos) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v === null || v === undefined || v === false) continue;
+    if (k === "class") e.className = v;
+    else if (k === "text") e.textContent = String(v);
+    else if (k.startsWith("on")) e.addEventListener(k.slice(2), v);
+    else e.setAttribute(k, String(v));
+  }
+  for (const c of hijos.flat()) {
+    if (c === null || c === undefined || c === false) continue;
+    e.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  }
+  return e;
+}
+function s(tag, attrs, ...hijos) {
+  const e = document.createElementNS(SVG, tag);
+  for (const [k, v] of Object.entries(attrs || {})) e.setAttribute(k, String(v));
+  for (const c of hijos) e.append(c instanceof Node ? c : document.createTextNode(String(c)));
+  return e;
+}
+function dinero(x) {
+  if (x === null || x === undefined || Number.isNaN(Number(x))) return "—";
+  const n = Number(x);
+  return (n < 0 ? "-$" : "$") + Math.abs(n).toLocaleString("en-US", { maximumFractionDigits: 0 });
+}
+function millas(x) { return x === null || x === undefined ? null : Number(x).toLocaleString("en-US") + " mi"; }
+function urlSegura(u, soloHttps) {
+  if (typeof u !== "string") return null;
+  try {
+    const p = new URL(u);
+    if (p.protocol === "https:" || (!soloHttps && p.protocol === "http:")) return p.href;
+  } catch (e) { /* no es una URL */ }
+  return null;
+}
+function tituloDe(a) {
+  if (a.titulo) return a.titulo;
+  return [a.anio, a.marca, a.modelo, a.version].filter(Boolean).join(" ") ||
+    (a.fuente ? "Anuncio de " + a.fuente : "Carro sin título");
+}
+let resumen = {};
+function enlaceExterno(url, texto) {
+  const u = urlSegura(url, true);
+  return u ? h("a", { href: u, target: "_blank", rel: "noopener noreferrer", text: texto }) : null;
+}
+function avisoVentas(a) {
+  return h("div", { class: "aviso-global " + a.nivel, role: "alert" },
+    h("b", { text: a.resumen }), " ", a.texto, " ", enlaceExterno(a.enlace, "Ver la ley"));
+}
+function mostrarAvisoVentas(a) {
+  const caja = $("#aviso-ventas");
+  if (!a) { caja.hidden = true; caja.replaceChildren(); return; }
+  caja.replaceChildren(avisoVentas(a));
+  caja.hidden = false;
+}
+/* Notas sobre lo que se guarda de cada fuente (términos de uso). */
+function notas(f) {
+  const a = f.anuncio, salida = [];
+  if (f.vencido) {
+    salida.push(h("div", { class: "nota vencido", text: (a.fuente === "ebay" ? "Dato de eBay de más de 6 h" : "Dato vencido") +
+      ": refrescá con «buscar»." }));
+  }
+  if (f.politica === "solo_evaluacion") {
+    salida.push(h("div", { class: "nota", text: "Los términos de " + (a.fuente || "esta fuente") +
+      " no permiten guardar sus anuncios: acá queda solo nuestra evaluación. Abrí el enlace para ver el anuncio." }));
+  }
+  return salida;
+}
+const NOMBRES = {
+  ganancia: "Ganancia", precio_vs_mercado: "Precio vs mercado", precio_mercado: "Precio vs mercado",
+  facilidad: "Facilidad de reparación", facilidad_reparacion: "Facilidad de reparación", reparacion: "Reparación",
+  riesgo: "Riesgo", distancia: "Distancia", impuesto: "Impuesto TX (6.25 %)", titulo_registro: "Título y registro",
+  tarifas_subasta: "Tarifas de subasta"
+};
+function nombre(k) { return NOMBRES[k] || String(k).replace(/_/g, " "); }
+function claseNivel(p) { return p === null || p === undefined ? "" : p >= 70 ? "alto" : p >= 45 ? "medio" : "bajo"; }
+
+async function api(ruta, opciones) {
+  const r = await fetch(ruta, opciones);
+  let datos = null;
+  try { datos = await r.json(); } catch (e) { /* sin JSON */ }
+  if (!r.ok) throw new Error((datos && datos.error) || ("Error " + r.status));
+  return datos;
+}
+function mensaje(destino, texto, tipo) {
+  destino.replaceChildren(h("div", { class: "mensaje " + (tipo || ""), text: texto }));
+}
+
+/* ---------------------------------------------------------------- piezas */
+function siluetaCarro() {
+  return s("svg", { viewBox: "0 0 120 60", "aria-hidden": "true" },
+    s("path", { d: "M10 42 L16 28 Q20 20 30 19 L52 17 Q60 16 68 21 L82 30 L104 33 Q112 35 112 42 L112 46 L10 46 Z" }),
+    s("circle", { cx: 32, cy: 47, r: 8 }), s("circle", { cx: 92, cy: 47, r: 8 }));
+}
+function foto(a, ev, alto) {
+  const caja = h("div", { class: "foto" });
+  if (alto) caja.style.height = alto;
+  const src = (a.fotos || []).map((f) => urlSegura(f, true)).find(Boolean);
+  if (src) {
+    const img = h("img", { src: src, alt: "", loading: "lazy", referrerpolicy: "no-referrer" });
+    img.addEventListener("error", () => img.replaceWith(siluetaCarro()));
+    caja.append(img);
+  } else {
+    caja.append(siluetaCarro());
+  }
+  if (a.fuente) caja.append(h("span", { class: "etiqueta-fuente", text: a.fuente }));
+  if (ev) {
+    caja.append(h("div", { class: "insignia " + (ev.descartado ? "bajo" : claseNivel(ev.puntaje)) },
+      ev.descartado ? "✕" : String(ev.puntaje ?? "—"), h("small", { text: ev.descartado ? "descartado" : "puntaje" })));
+  }
+  return caja;
+}
+function datosLinea(a) {
+  return [a.anio, millas(a.millaje), a.transmision, a.carroceria,
+          a.distancia_millas != null ? "a " + Math.round(a.distancia_millas) + " mi" : null,
+          a.dias_publicado != null ? a.dias_publicado + " días publicado" : null].filter(Boolean).join(" · ");
+}
+function numeros(a, ev) {
+  const g = ev ? ev.ganancia : null;
+  return h("div", { class: "numeros" },
+    h("div", { class: "numero" }, h("span", { text: "Precio" }), h("b", { text: dinero(a.precio) })),
+    h("div", { class: "numero" }, h("span", { text: "Ganancia est." }),
+      h("b", { class: g == null ? "" : g >= 0 ? "positivo" : "negativo", text: dinero(g) })),
+    h("div", { class: "numero" }, h("span", { text: a.es_subasta ? "Pujá como máximo" : "Ofrecé hasta" }),
+      h("b", { text: dinero(ev ? ev.oferta_sugerida : null) })));
+}
+function chips(ev, maximo) {
+  if (!ev) return null;
+  const todos = [
+    ...(ev.motivos_descarte || []).map((m) => ["mal", m]),
+    ...((ev.recalls || []).length ? [["ojo", ev.recalls.length + " recall(s) NHTSA"]] : []),
+    ...(ev.senales_riesgo || []).map((m) => ["ojo", m]),
+    ...(ev.senales_positivas || []).map((m) => ["bien", m]),
+  ];
+  if (!todos.length) return null;
+  const tope = maximo || todos.length;
+  const c = h("div", { class: "chips" });
+  for (const [clase, m] of todos.slice(0, tope)) c.append(h("span", { class: "chip " + clase, text: m }));
+  if (todos.length > tope) c.append(h("span", { class: "chip mas", text: "+" + (todos.length - tope) + " más en el detalle" }));
+  return c;
+}
+function desglose(ev) {
+  const d = ev && ev.desglose_puntaje;
+  if (!d || !Object.keys(d).length) return null;
+  const tope = Math.max(1, ...Object.values(d).map((v) => Math.abs(Number(v) || 0)));
+  const g = h("div", { class: "desglose" });
+  for (const [k, v] of Object.entries(d)) {
+    const n = Number(v) || 0;
+    const barra = h("div", { class: "barra" }, h("i", { class: n < 0 ? "neg" : "" }));
+    barra.firstChild.style.width = Math.round(Math.abs(n) / tope * 100) + "%";
+    g.append(h("span", { text: nombre(k) }), barra, h("span", { text: (Math.round(n * 10) / 10).toString() }));
+  }
+  return g;
+}
+function tarjeta(f) {
+  const a = f.anuncio, ev = f.evaluacion;
+  const enlace = urlSegura(a.url);
+  return h("article", { class: "tarjeta" + (ev && ev.descartado ? " descartado" : "") },
+    foto(a, ev),
+    h("div", { class: "cuerpo" },
+      h("div", { class: "titulo", text: tituloDe(a) }),
+      h("div", { class: "datos", text: datosLinea(a) }),
+      ...notas(f),
+      numeros(a, ev),
+      ev && ev.explicacion ? h("div", { class: "explicacion", text: ev.explicacion }) : h("div", { class: "datos", text: "Sin evaluar todavía." }),
+      chips(ev, 4),
+      desglose(ev),
+      h("div", { class: "acciones" },
+        h("a", { class: "boton secundario", href: "#/carro/" + encodeURIComponent(f.clave), text: "Ver detalle" }),
+        enlace ? h("a", { class: "boton secundario", href: enlace, target: "_blank", rel: "noopener noreferrer", text: "Abrir anuncio ↗" }) : null)));
+}
+
+/* ---------------------------------------------------------------- gráfico de precios */
+function grafico(historial) {
+  const pts = (historial || []).filter((p) => p.precio != null);
+  if (pts.length === 0) return h("p", { class: "sub", text: "Sin historial de precios todavía." });
+  const W = 600, H = 170, M = { i: 56, d: 16, a: 14, b: 28 };
+  const precios = pts.map((p) => p.precio);
+  let min = Math.min(...precios), max = Math.max(...precios);
+  if (min === max) { min -= 100; max += 100; }
+  const x = (i) => M.i + (pts.length === 1 ? (W - M.i - M.d) / 2 : i * (W - M.i - M.d) / (pts.length - 1));
+  const y = (v) => M.a + (max - v) * (H - M.a - M.b) / (max - min);
+  const svg = s("svg", { class: "grafico", viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Historial de precios" });
+  for (const v of [max, (max + min) / 2, min]) {
+    svg.append(s("line", { x1: M.i, x2: W - M.d, y1: y(v), y2: y(v) }));
+    svg.append(s("text", { x: 4, y: y(v) + 4 }, dinero(v)));
+  }
+  svg.append(s("polyline", { points: pts.map((p, i) => `${x(i)},${y(p.precio)}`).join(" ") }));
+  pts.forEach((p, i) => {
+    const c = s("circle", { cx: x(i), cy: y(p.precio), r: 4 });
+    c.append(s("title", {}, `${(p.fecha || "").slice(0, 10)}: ${dinero(p.precio)}`));
+    svg.append(c);
+    if (i === 0 || i === pts.length - 1 || pts.length <= 6) {
+      svg.append(s("text", { x: x(i), y: H - 8, "text-anchor": "middle" }, (p.fecha || "").slice(5, 10)));
+    }
+  });
+  return svg;
+}
+
+/* ---------------------------------------------------------------- vistas */
+const vistas = ["lista", "detalle", "manual", "compras"];
+function mostrar(nombreVista) {
+  for (const v of vistas) $("#vista-" + v).hidden = v !== nombreVista;
+  $("#tab-lista").className = nombreVista === "lista" || nombreVista === "detalle" ? "activo" : "";
+  $("#tab-manual").className = nombreVista === "manual" ? "activo" : "";
+  $("#tab-compras").className = nombreVista === "compras" ? "activo" : "";
+}
+
+let pedidoLista = 0;
+async function cargarLista() {
+  const form = $("#filtros");
+  const q = new URLSearchParams();
+  for (const el of form.elements) {
+    if (!el.name) continue;
+    if (el.type === "checkbox") { if (el.checked) q.set(el.name, "1"); }
+    else if (el.value !== "") q.set(el.name, el.value);
+  }
+  const yo = ++pedidoLista;
+  try {
+    const d = await api("/api/anuncios?" + q.toString());
+    if (yo !== pedidoLista) return;
+    const sel = form.elements.fuente, actual = sel.value;
+    sel.replaceChildren(h("option", { value: "", text: "Todas" }), ...d.fuentes.map((f) => h("option", { value: f, text: f })));
+    sel.value = d.fuentes.includes(actual) ? actual : "";
+    const verVencidos = form.elements.mostrar_vencidos.checked;
+    $("#contador").textContent = `${d.mostrados} de ${d.total} anuncios` +
+      (d.vencidos && !verVencidos ? ` · ${d.vencidos} vencidos ocultos` : "");
+    const botonDemo = $("#boton-demo");
+    botonDemo.hidden = !d.demo;
+    botonDemo.textContent = `Quitar datos de demo (${d.demo})`;
+    botonDemo.dataset.cantidad = String(d.demo || 0);
+    const lista = $("#lista");
+    if (!d.anuncios.length) {
+      lista.replaceChildren(h("div", { class: "vacio", text: d.total ? "Ningún carro pasa estos filtros." :
+        "Todavía no hay anuncios. Corré «python -m cazacarros buscar», usá el Modo manual o cargá la demo." }));
+    } else {
+      lista.replaceChildren(...d.anuncios.map(tarjeta));
+    }
+  } catch (e) {
+    mensaje($("#lista"), "No se pudo leer la lista: " + e.message, "error");
+  }
+}
+
+function menos(v) { return v === null || v === undefined ? "—" : "− " + dinero(v); }
+function filaDato(etiqueta, valor, clase) {
+  return h("div", { class: "fila" + (clase ? " " + clase : "") }, h("span", { text: etiqueta }), h("span", { text: valor }));
+}
+function vistaDetalle(f, destino) {
+  const a = f.anuncio, ev = f.evaluacion || {};
+  const enlace = urlSegura(a.url);
+  const costos = ev.costos || {};
+  const cuentas = h("div", { class: "panelito" }, h("h2", { text: "Las cuentas" }),
+    filaDato("Valor de reventa (mediana de " + (ev.n_comparables ?? 0) + " comparables)", dinero(ev.valor_reventa)),
+    filaDato("Precio pedido", menos(a.precio)),
+    filaDato("Reparación estimada", menos(ev.reparacion_estimada)),
+    ...Object.entries(costos).map(([k, v]) => filaDato(nombre(k), menos(v))),
+    filaDato("Ganancia estimada", dinero(ev.ganancia), "total"),
+    filaDato(a.es_subasta ? "Puja máxima" : "Oferta sugerida", dinero(ev.oferta_sugerida)));
+
+  const checklist = h("ul", { class: "checklist" },
+    ...(ev.checklist || []).map((item) => h("li", {}, h("input", { type: "checkbox" }), h("span", { text: item }))));
+  const bloqueChecklist = h("div", { class: "panelito checklist-bloque" },
+    h("div", { class: "imprimible-titulo", text: "Inspección en persona — " + tituloDe(a) + " — " + dinero(a.precio) }),
+    h("h2", { text: "Qué revisar en persona" }),
+    (ev.checklist || []).length ? checklist : h("p", { class: "sub", text: "Sin lista todavía." }),
+    h("div", { class: "acciones no-imprimir", style: "margin-top:10px" },
+      h("button", { type: "button", class: "secundario", text: "Imprimir checklist", onclick: () => {
+        document.body.classList.add("imprimiendo"); window.print(); } })));
+
+  const recalls = (ev.recalls || []);
+  const bloqueRecalls = h("div", { class: "panelito" }, h("h2", { text: "Recalls (NHTSA)" }),
+    recalls.length ? h("div", {}, ...recalls.map((r) => h("div", { class: "recall" },
+      h("b", { text: [r.campania || r.NHTSACampaignNumber || r.numero || "", r.componente || r.Component || ""].filter(Boolean).join(" · ") || "Recall" }),
+      h("span", { text: String(r.resumen || r.Summary || r.descripcion || "").slice(0, 400) }))))
+      : h("p", { class: "sub", text: a.vin ? "Sin recalls registrados para este modelo y año." : "Sin VIN: no se consultaron recalls." }),
+    h("div", { class: "nota", style: "margin-top:8px" },
+      "La API pública de recalls es por modelo y año, no por VIN: confirmá recalls abiertos del VIN en ",
+      enlaceExterno((resumen.aviso_recalls || {}).enlace || "https://www.nhtsa.gov/recalls", "nhtsa.gov/recalls"), "."));
+
+  const vin = ev.vin_decodificado || {};
+  const bloqueVin = Object.keys(vin).length ? h("div", { class: "panelito" }, h("h2", { text: "VIN decodificado" }),
+    ...Object.entries(vin).slice(0, 14).map(([k, v]) => filaDato(nombre(k), String(v)))) : null;
+
+  destino.replaceChildren(h("div", { class: "detalle" },
+    h("div", {},
+      h("div", { class: "tarjeta" }, foto(a, ev, "280px"),
+        h("div", { class: "cuerpo" },
+          h("div", { class: "titulo", style: "font-size:20px", text: tituloDe(a) }),
+          h("div", { class: "datos", text: datosLinea(a) + (a.vin ? " · VIN " + a.vin : "") }),
+          ...notas(f),
+          numeros(a, ev),
+          h("div", { class: "explicacion", text: ev.explicacion || "Sin evaluar." }),
+          chips(ev), desglose(ev),
+          h("div", { class: "acciones no-imprimir" },
+            enlace ? h("a", { class: "boton secundario", href: enlace, target: "_blank", rel: "noopener noreferrer", text: "Abrir anuncio ↗" }) : null,
+            h("a", { class: "boton secundario", href: "#/compras/" + encodeURIComponent(f.clave), text: "Registrar compra / venta" })))),
+      h("div", { class: "panelito", style: "margin-top:14px" }, h("h2", { text: "Historial de precios" }), grafico(f.historial)),
+      a.texto ? h("div", { class: "panelito" }, h("h2", { text: "Texto del anuncio" }), h("div", { class: "texto-anuncio", text: a.texto })) : null),
+    h("div", {}, cuentas, bloqueChecklist, bloqueRecalls, bloqueVin)));
+}
+async function cargarDetalle(clave) {
+  const destino = $("#detalle");
+  destino.replaceChildren(h("p", { class: "sub", text: "Cargando…" }));
+  try {
+    vistaDetalle(await api("/api/anuncio?clave=" + encodeURIComponent(clave)), destino);
+  } catch (e) {
+    mensaje(destino, e.message, "error");
+  }
+}
+
+async function cargarCompras(claveElegida) {
+  const form = $("#form-compra");
+  if (!form.elements.fecha.value) form.elements.fecha.value = new Date().toISOString().slice(0, 10);
+  try {
+    const [lista, t] = await Promise.all([api("/api/anuncios"), api("/api/transacciones")]);
+    const sel = $("#select-clave");
+    const previo = claveElegida || sel.value;
+    sel.replaceChildren(...lista.anuncios.map((f) =>
+      h("option", { value: f.clave, text: tituloDe(f.anuncio) + " — " + dinero(f.anuncio.precio) + " (" + f.clave + ")" })));
+    if (previo) sel.value = previo;
+
+    const res = t.resumen;
+    $("#tabla-resumen").replaceChildren(res.length ? h("table", {},
+      h("thead", {}, h("tr", {}, ...["Carro", "Compra", "Reparación", "Otros", "Venta", "Ganancia real", "Estimada", "Diferencia"]
+        .map((x, i) => h("th", { class: i ? "num" : "", text: x })))),
+      h("tbody", {}, ...res.map((r) => h("tr", {},
+        h("td", { text: r.titulo || r.clave }),
+        ...[r.compra, r.reparacion, r.otro, r.venta].map((v) => h("td", { class: "num", text: dinero(v) })),
+        h("td", { class: "num " + (r.ganancia_real == null ? "" : r.ganancia_real >= 0 ? "positivo" : "negativo"),
+                  text: r.ganancia_real == null ? "sin vender" : dinero(r.ganancia_real) }),
+        h("td", { class: "num", text: dinero(r.ganancia_estimada) }),
+        h("td", { class: "num", text: r.diferencia == null ? "—" : dinero(r.diferencia) })))))
+      : h("p", { class: "sub", text: "Todavía no registraste compras ni ventas." }));
+
+    $("#tabla-movimientos").replaceChildren(t.transacciones.length ? h("table", {},
+      h("thead", {}, h("tr", {}, ...["Fecha", "Carro", "Tipo", "Monto", "Notas"].map((x, i) => h("th", { class: i === 3 ? "num" : "", text: x })))),
+      h("tbody", {}, ...t.transacciones.map((m) => h("tr", {},
+        h("td", { text: m.fecha }), h("td", { text: m.clave }), h("td", { text: m.tipo }),
+        h("td", { class: "num", text: dinero(m.monto) }), h("td", { text: m.notas })))))
+      : h("p", { class: "sub", text: "Sin movimientos." }));
+  } catch (e) {
+    mensaje($("#mensaje-compra"), "No se pudo leer: " + e.message, "error");
+  }
+}
+
+/* ---------------------------------------------------------------- formularios */
+let espera = null;
+$("#filtros").addEventListener("input", () => { clearTimeout(espera); espera = setTimeout(cargarLista, 250); });
+$("#filtros").addEventListener("submit", (e) => e.preventDefault());
+
+$("#boton-demo").addEventListener("click", async () => {
+  const n = Number($("#boton-demo").dataset.cantidad || 0);
+  if (!window.confirm(`¿Borrar los ${n} anuncios ficticios de la demo? Tus compras y ventas registradas no se tocan.`)) return;
+  try {
+    const r = await api("/api/limpiar-demo", { method: "POST", headers: { "Content-Type": "application/json" },
+                                               body: JSON.stringify({ confirmar: true }) });
+    mensaje($("#mensaje-lista"), `Listo: se borraron ${r.borrados} anuncios de demo.`, "ok");
+  } catch (err) {
+    mensaje($("#mensaje-lista"), err.message, "error");
+  }
+  cargarLista();
+});
+
+$("#form-manual").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const form = e.target, boton = $("#boton-manual"), destino = $("#resultado-manual");
+  const el = form.elements;
+  const datos = { texto: el.texto.value, url: el.url.value.trim(), es_subasta: el.es_subasta.checked,
+                  tipo_subasta: el.tipo_subasta.value, puja: el.puja.value, comparables: el.comparables.value,
+                  valor: el.valor.value };
+  if (!datos.texto.trim() && !datos.url) { mensaje(destino, "Pegá el texto del anuncio o el enlace.", "error"); return; }
+  boton.disabled = true; boton.textContent = "Evaluando…";
+  try {
+    const f = await api("/api/manual", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(datos) });
+    destino.replaceChildren(h("div", { class: "mensaje ok", text: "Evaluado y guardado. También aparece en la lista." }));
+    const caja = h("div", { style: "margin-top:12px" });
+    destino.append(caja);
+    vistaDetalle(f, caja);
+  } catch (err) {
+    mensaje(destino, err.message, "error");
+  } finally {
+    boton.disabled = false; boton.textContent = "Evaluar";
+  }
+});
+
+$("#form-compra").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const f = e.target.elements;
+  const datos = { clave: f.clave.value, tipo: f.tipo.value, monto: Number(f.monto.value), fecha: f.fecha.value, notas: f.notas.value };
+  try {
+    const r = await api("/api/transaccion", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(datos) });
+    mensaje($("#mensaje-compra"), "Guardado.", "ok");
+    if (r.aviso) $("#mensaje-compra").append(avisoVentas(r.aviso));
+    cargarResumen();
+    f.monto.value = ""; f.notas.value = "";
+    cargarCompras(datos.clave);
+  } catch (err) {
+    mensaje($("#mensaje-compra"), err.message, "error");
+  }
+});
+
+window.addEventListener("afterprint", () => document.body.classList.remove("imprimiendo"));
+
+/* ---------------------------------------------------------------- rutas */
+function ruta() {
+  const r = location.hash.replace(/^#/, "") || "/";
+  if (r.startsWith("/carro/")) { mostrar("detalle"); cargarDetalle(decodeURIComponent(r.slice(7))); }
+  else if (r === "/manual") { mostrar("manual"); }
+  else if (r.startsWith("/compras")) { mostrar("compras"); cargarCompras(r.length > 9 ? decodeURIComponent(r.slice(9)) : null); }
+  else { mostrar("lista"); cargarLista(); }
+  window.scrollTo(0, 0);
+}
+window.addEventListener("hashchange", ruta);
+
+async function cargarResumen() {
+  try {
+    const r = await api("/api/resumen");
+    resumen = r;
+    mostrarAvisoVentas(r.aviso_ventas);
+    const partes = [];
+    if (r.zip) partes.push("cerca de " + r.zip + (r.radio_millas ? " (" + r.radio_millas + " mi)" : ""));
+    if (r.precio_max) partes.push("compra hasta " + dinero(r.precio_max));
+    if (r.reparacion_max) partes.push("reparación hasta " + dinero(r.reparacion_max));
+    if (r.ganancia_min) partes.push("ganancia mín. " + dinero(r.ganancia_min));
+    const canales = Object.entries(r.canales || {}).filter(([, v]) => v).map(([k]) => k);
+    partes.push(canales.length ? "alertas: " + canales.join(" y ") : "alertas: sin configurar");
+    $("#sub").textContent = "Carros para comprar, arreglar y revender · " + partes.join(" · ");
+  } catch (e) {
+    $("#sub").textContent = "No se pudo leer la configuración: " + e.message;
+  }
+}
+(async () => {
+  await cargarResumen();
+  ruta();
+})();
+</script>
+</body>
+</html>

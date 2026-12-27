@@ -1,0 +1,39 @@
+{
+ "_nota": "ejemplo según docs (https://developer.ebay.com/api-docs/buy/browse/resources/item_summary/methods/search): estructura y nombres de campos de la documentación oficial; valores inventados, NO es una respuesta real",
+ "href": "https://api.ebay.com/buy/browse/v1/item_summary/search?category_ids=6001&limit=50&offset=0",
+ "total": 2,
+ "limit": 50,
+ "offset": 0,
+ "itemSummaries": [
+  {
+   "itemId": "v1|110000000001|0",
+   "title": "2006 Toyota Corolla CE 5-speed manual runs good",
+   "price": {"value": "2100.00", "currency": "USD"},
+   "buyingOptions": ["FIXED_PRICE", "BEST_OFFER"],
+   "itemWebUrl": "https://www.ebay.com/itm/110000000001",
+   "image": {"imageUrl": "https://i.ebayimg.example/corolla1.jpg"},
+   "additionalImages": [{"imageUrl": "https://i.ebayimg.example/corolla2.jpg"}],
+   "itemLocation": {"postalCode": "770**", "country": "US", "city": "Houston", "stateOrProvince": "Texas"},
+   "seller": {"username": "vendedor_houston", "feedbackPercentage": "100.0", "feedbackScore": 12, "sellerAccountType": "INDIVIDUAL"},
+   "condition": "Used",
+   "itemCreationDate": "2026-12-20T15:00:00.000Z",
+   "shortDescription": "Clean title in hand. Needs AC recharge. Interior dirty.",
+   "distanceFromPickupLocation": {"value": "12", "unitOfMeasure": "MILE"}
+  },
+  {
+   "itemId": "v1|110000000002|0",
+   "title": "2004 Ford Focus ZX3 hatchback NO RESERVE",
+   "price": {"value": "2400.00", "currency": "USD"},
+   "currentBidPrice": {"value": "875.00", "currency": "USD"},
+   "bidCount": 6,
+   "buyingOptions": ["AUCTION"],
+   "itemWebUrl": "https://www.ebay.com/itm/110000000002",
+   "image": {"imageUrl": "https://i.ebayimg.example/focus.jpg"},
+   "itemLocation": {"postalCode": "770**", "country": "US", "stateOrProvince": "Texas"},
+   "seller": {"username": "lote_houston", "sellerAccountType": "BUSINESS"},
+   "itemCreationDate": "2026-12-24T09:30:00.000Z",
+   "itemEndDate": "2026-12-31T09:30:00.000Z",
+   "distanceFromPickupLocation": {"value": "40", "unitOfMeasure": "KILOMETER"}
+  }
+ ]
+}

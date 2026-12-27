@@ -1,0 +1,106 @@
+# cazacarros — configuración de ejemplo (se sube a GitHub).
+# Para usarla: copiala como config.toml (ese NO se sube) y cambiá lo que quieras.
+# Los secretos (claves de API, webhooks) NO van acá: van en variables de entorno o en .env.
+# OJO con TOML: las claves sueltas van ANTES de las secciones [entre corchetes].
+
+# --- Búsqueda ---
+zip = "77001"                 # código postal de ejemplo (Houston, TX): poné el tuyo en config.toml
+radio_millas = 50
+precio_max = 2500             # compra máxima (USD)
+reparacion_max = 600          # reparación máxima estimada (USD, piezas + imprevistos)
+ganancia_min = 800            # ganancia neta mínima para considerarlo oportunidad
+carrocerias = ["sedan", "cupe", "hatchback"]   # sin pickups, SUV ni vans
+descartar_motor_transmision = true             # motor o transmisión dañados = descartado
+
+# --- Costos de Texas (fuentes y citas en docs/FUENTES.md y docs/valores_texas.toml) ---
+impuesto_tx = 0.0625          # impuesto de venta de vehículos de motor (6.25 %)
+# En ventas entre particulares Texas cobra sobre el MAYOR entre el precio y el 80 % del
+# "standard presumptive value" (SPV). No hay API del SPV: se aproxima con el valor de reventa
+# estimado (supuesto prudente). No se aplica a compras a dealers ni en subastas.
+# Si el carro está peor que el SPV, un avalúo certificado ($100-$300) puede bajar la base.
+usar_valor_presuntivo = true
+fraccion_valor_presuntivo = 0.80
+# Harris/Fort Bend: título 33 + registro 64.25 + procesamiento 4.75 + inspección 7.50 + emisiones 18.50
+titulo_registro = 128.0
+# En Texas, vender 5 o más carros por año exige licencia de dealer (GDN); hasta 4, con el título a tu nombre.
+ventas_max_sin_licencia = 4
+
+# --- Alertas y puntaje ---
+puntaje_alerta_min = 70       # avisar desde este puntaje (y con ganancia >= ganancia_min)
+tope_puntaje_bajo_minimo = 50 # si la ganancia no llega al mínimo, el puntaje no pasa de acá
+tope_puntaje_pocos_comparables = 69  # con menos de comparables_min comparables, el valor es poco confiable
+
+# --- Valor de mercado ---
+comparables_min = 3           # con menos comparables el valor es poco confiable (puntaje máximo 69)
+anios_comparables = 2         # comparables: mismo modelo, año +- 2
+margen_millaje_comparables = 40000   # comparables: millaje +- 40,000 (si el anuncio dice el millaje)
+factor_reventa = 1.0          # 1.0 = revender a la mediana de anuncios; 0.95 = más conservador
+
+# --- Detección de estafas y señales ---
+fraccion_precio_estafa = 0.25 # precio < 25 % del mercado = sospecha de estafa (descartado)
+precio_min_creible = 300      # precios menores son de relleno ($1, $123) o estafa
+dias_motivado = 21            # publicado hace 21+ días = vendedor probablemente motivado
+millaje_alto = 200000
+
+# --- Reparación (mano de obra propia) ---
+reparacion_base = 50.0        # siempre: limpieza/detallado, aceite y filtros
+reparacion_imprevistos = 0.15 # +15 % sobre las piezas por lo que aparezca
+tarifa_hora = 0.0             # 0 = mano de obra propia; poné tu valor/hora si querés contarla
+
+# --- Oferta sugerida ---
+descuento_oferta = 0.85       # primera oferta = 85 % del precio pedido...
+descuento_oferta_motivado = 0.80   # ...o 80 % si el vendedor está apurado / lleva mucho publicado
+
+# --- Archivos (relativos a la carpeta del proyecto) ---
+db = "cazacarros.db"
+tabla_fallas = "cazacarros/datos/fallas.csv"
+modelos_faciles = "cazacarros/datos/modelos_faciles.csv"
+
+# Qué se guarda de cada fuente en la base, según sus términos de uso (ver docs/FUENTES.md):
+#   "completo"        -> todo (manual, craigslist pegado, demo...)
+#   "solo_evaluacion" -> solo clave, url, fuente, fecha y NUESTRA evaluación; nada de texto, fotos, precio,
+#                        historial ni datos_extra, y no se usa como comparable (Marketcheck §7.1)
+#   "6h" / "2d"       -> se guarda, pero vence: el panel lo marca "vencido" y `purgar_vencidos()` lo borra
+#                        (eBay: no mostrar datos de más de 6 horas)
+[retencion]
+predeterminada = "completo"
+marketcheck = "solo_evaluacion"
+ebay = "6h"
+
+# Tarifas de subasta (solo si el anuncio es de subasta): porcentaje del precio + cargos fijos.
+# Opcional: tramos = [[precio_hasta, tarifa], ...] si se copia la tabla oficial (gana sobre el porcentaje).
+# Porcentajes SIN CONFIRMAR (Copart/IAA esconden la tabla): 15 % es un supuesto prudente de Cris 1.
+# La tabla se elige por datos_extra["tipo_subasta"] o por la fuente ("copart", "iaa", "gobierno");
+# si no coincide ninguna, se usa la general.
+[tarifas_subasta]
+tramos = []
+porcentaje = 0.15
+fijo = 258.0          # como Copart, para no quedarse corto
+
+[tarifas_subasta.copart]
+tramos = []
+porcentaje = 0.15
+fijo = 258.0          # gate 79 + ambiental 10 + virtual bid hasta 149 + envío de título 20
+
+[tarifas_subasta.iaa]
+tramos = []
+porcentaje = 0.15
+fijo = 0.0
+
+[tarifas_subasta.gobierno]
+tramos = []
+porcentaje = 0.15     # GovDeals hasta 12.5 %, PropertyRoom 10-15 %
+fijo = 0.0
+
+[tarifas_subasta.ebay]
+tramos = []
+porcentaje = 0.0      # eBay Motors no cobra prima al comprador (paga el vendedor)
+fijo = 0.0
+
+# Puntaje 0-100: pesos relativos (se normalizan, no hace falta que sumen 100).
+[pesos_puntaje]
+ganancia = 40          # ganancia neta contra 2x la ganancia mínima
+precio_mercado = 20    # precio contra la mediana de comparables
+facilidad = 15         # modelo fácil + dificultad de las fallas detectadas
+riesgo = 15            # señales positivas suman, señales de riesgo restan
+distancia = 10         # más cerca = mejor
