@@ -1,0 +1,37 @@
+# Entornos y cachés de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+.ruff_cache/
+.hypothesis/
+# Medios y salidas (no se suben)
+*.mp4
+*.mov
+*.mkv
+*.mp3
+*.wav
+*.m4a
+salida/
+reportes/
+_logs/
+*.log
+# Modelos, binarios y paquetes
+models/
+*.safetensors
+*.bin
+*.gguf
+*.exe
+*.dll
+*.zip
+build/
+dist/
+# Secretos
+.env
+*.key
+# Copias de seguridad
+*.bak-*
+_to_delete/

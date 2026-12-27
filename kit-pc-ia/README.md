@@ -18,3 +18,7 @@ hacer y pedirte que escribas **SI**.
 La guía completa está en `producto/Guia - Automatiza tu PC con IA.pdf`.
 
 **Probado en:** Windows 11 con PowerShell 5.1 (13/12/2026).
+
+## Licencia
+
+© 2026 elandxdd007. Todos los derechos reservados. El código está publicado para que se pueda ver; para usarlo en un producto, consultá antes.
