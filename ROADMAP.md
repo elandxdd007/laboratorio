@@ -54,6 +54,9 @@ Si se terminan, se agregan ideas nuevas del mismo tipo: útiles para creadores o
 6. Gestor de gastos personal sin internet: cargar gastos, categorías y un resumen mensual con gráfico, guardado en un archivo local
 7. Editor rápido para creadores, parte 1: una sola ventana que encadena las herramientas de video ya hechas
 
+- Investigación: "Misma nota, distinta memoria": repetir con varias semillas el test de interferencia LoRA en SmolLM2-360M (https://huggingface.co/blog/TiGa-RCE/same-score-different-memory) y medir cuánto olvida cada modelo
+- Investigación: "¿Min-p sirve?": reproducir en modelos chicos el análisis crítico del muestreo min-p aceptado en MLRC 2026 (https://blog.neurips.cc/2026/11/04/mlrc-2026-announcing-the-accepted-papers/)
+
 Las investigaciones van en Markdown con fuentes enlazadas y mediciones propias reproducibles; nada inventado.
 
 ## Reglas para todo lo que se sube (el repositorio es público)
